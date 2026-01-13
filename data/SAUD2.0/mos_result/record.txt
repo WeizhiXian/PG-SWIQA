@@ -1,0 +1,2513 @@
+Epoch   1/2000,  Loss: 1962.7155,  Time: 79.6726 seconds
+Epoch   2/2000,  Loss: 305.2922,  Time: 78.0735 seconds
+Epoch   3/2000,  Loss: 289.9199,  Time: 77.7000 seconds
+Epoch   4/2000,  Loss: 273.8779,  Time: 77.7186 seconds
+Epoch   5/2000,  Loss: 263.2165,  Time: 77.8387 seconds
+Epoch   6/2000,  Loss: 262.1285,  Time: 78.8718 seconds
+Epoch   7/2000,  Loss: 246.1748,  Time: 77.9676 seconds
+Epoch   8/2000,  Loss: 241.5498,  Time: 77.7821 seconds
+Epoch   9/2000,  Loss: 239.7609,  Time: 77.7900 seconds
+Epoch  10/2000,  Loss: 233.5641,  Time: 77.7443 seconds
+SROCC: 0.78876390900918, KROCC: 0.5883867932175466, PLCC: 0.8038640167586342, RMSE: 13.316746711730957
+
+Epoch  11/2000,  Loss: 238.4691,  Time: 78.2565 seconds
+Epoch  12/2000,  Loss: 235.2228,  Time: 77.9569 seconds
+Epoch  13/2000,  Loss: 221.3170,  Time: 77.8554 seconds
+Epoch  14/2000,  Loss: 218.1997,  Time: 77.8631 seconds
+Epoch  15/2000,  Loss: 222.2176,  Time: 77.9813 seconds
+Epoch  16/2000,  Loss: 217.1234,  Time: 77.9340 seconds
+Epoch  17/2000,  Loss: 213.4842,  Time: 77.9728 seconds
+Epoch  18/2000,  Loss: 212.1094,  Time: 77.9243 seconds
+Epoch  19/2000,  Loss: 208.5319,  Time: 78.1926 seconds
+Epoch  20/2000,  Loss: 214.9892,  Time: 78.1871 seconds
+SROCC: 0.8199263177848335, KROCC: 0.6198994353928875, PLCC: 0.8284731986081819, RMSE: 12.652972221374512
+
+Epoch  21/2000,  Loss: 212.6489,  Time: 78.7388 seconds
+Epoch  22/2000,  Loss: 201.9925,  Time: 78.2335 seconds
+Epoch  23/2000,  Loss: 200.3858,  Time: 78.1985 seconds
+Epoch  24/2000,  Loss: 206.2155,  Time: 78.0613 seconds
+Epoch  25/2000,  Loss: 193.1580,  Time: 78.3001 seconds
+Epoch  26/2000,  Loss: 201.8865,  Time: 78.2028 seconds
+Epoch  27/2000,  Loss: 193.2190,  Time: 78.0801 seconds
+Epoch  28/2000,  Loss: 196.7160,  Time: 78.4167 seconds
+Epoch  29/2000,  Loss: 195.3557,  Time: 78.0917 seconds
+Epoch  30/2000,  Loss: 200.2994,  Time: 78.5338 seconds
+SROCC: 0.8306837266295337, KROCC: 0.6314534908343157, PLCC: 0.8355125281997767, RMSE: 12.12557315826416
+
+Epoch  31/2000,  Loss: 191.9872,  Time: 78.9432 seconds
+Epoch  32/2000,  Loss: 183.2378,  Time: 78.0057 seconds
+Epoch  33/2000,  Loss: 182.8721,  Time: 82.5303 seconds
+Epoch  34/2000,  Loss: 181.6824,  Time: 78.4143 seconds
+Epoch  35/2000,  Loss: 182.0306,  Time: 78.5028 seconds
+Epoch  36/2000,  Loss: 180.2670,  Time: 78.3511 seconds
+Epoch  37/2000,  Loss: 171.6765,  Time: 97.8011 seconds
+Epoch  38/2000,  Loss: 171.1993,  Time: 92.4967 seconds
+Epoch   1/2000,  Loss: 2142.3601,  Time: 90.1710 seconds
+Epoch   2/2000,  Loss: 375.9556,  Time: 40.0790 seconds
+Epoch   3/2000,  Loss: 298.5566,  Time: 40.1702 seconds
+Epoch   4/2000,  Loss: 269.8098,  Time: 40.1113 seconds
+Epoch   5/2000,  Loss: 244.0160,  Time: 40.0668 seconds
+Epoch   6/2000,  Loss: 227.8768,  Time: 39.5744 seconds
+Epoch   7/2000,  Loss: 197.8560,  Time: 40.0904 seconds
+Epoch   8/2000,  Loss: 187.8274,  Time: 40.3355 seconds
+Epoch   9/2000,  Loss: 161.0512,  Time: 39.8838 seconds
+Epoch  10/2000,  Loss: 153.2453,  Time: 39.9070 seconds
+SROCC: -0.010322997875210235, KROCC: -0.008456733350201919, PLCC: -0.026741600941484, RMSE: 28.825950622558594
+
+Epoch   1/2000,  Loss: 2090.5405,  Time: 81.7330 seconds
+Epoch   1/2000,  Loss: 2143.7630,  Time: 86.2947 seconds
+Epoch   2/2000,  Loss: 422.6585,  Time: 38.8166 seconds
+Epoch   3/2000,  Loss: 383.6359,  Time: 39.2024 seconds
+Epoch   4/2000,  Loss: 323.8065,  Time: 38.9565 seconds
+Epoch   5/2000,  Loss: 260.1168,  Time: 39.0004 seconds
+Epoch   6/2000,  Loss: 231.6968,  Time: 40.0062 seconds
+Epoch   7/2000,  Loss: 229.9010,  Time: 38.5805 seconds
+Epoch   8/2000,  Loss: 214.0703,  Time: 39.2762 seconds
+Epoch   9/2000,  Loss: 204.6674,  Time: 39.2956 seconds
+Epoch  10/2000,  Loss: 198.1624,  Time: 38.7139 seconds
+SROCC: 0.44017555476919973, KROCC: 0.3044249999213633, PLCC: 0.5154359049873709, RMSE: 31.18829287563958
+
+Epoch  11/2000,  Loss: 186.4786,  Time: 39.1097 seconds
+Epoch  12/2000,  Loss: 176.8886,  Time: 38.1093 seconds
+Epoch  13/2000,  Loss: 175.4471,  Time: 37.7663 seconds
+Epoch  14/2000,  Loss: 171.5374,  Time: 37.4270 seconds
+Epoch  15/2000,  Loss: 169.2145,  Time: 37.0100 seconds
+Epoch  16/2000,  Loss: 165.4752,  Time: 36.6006 seconds
+Epoch  17/2000,  Loss: 154.1838,  Time: 38.1562 seconds
+Epoch  18/2000,  Loss: 155.9550,  Time: 38.8064 seconds
+Epoch  19/2000,  Loss: 151.1662,  Time: 38.6423 seconds
+Epoch  20/2000,  Loss: 145.3030,  Time: 38.3134 seconds
+SROCC: 0.20709326326751892, KROCC: 0.13577755212268636, PLCC: 0.1998545245559605, RMSE: 24.341863560500006
+
+Epoch  21/2000,  Loss: 143.0195,  Time: 38.6275 seconds
+Epoch  22/2000,  Loss: 132.1918,  Time: 39.0633 seconds
+Epoch  23/2000,  Loss: 135.3040,  Time: 38.5471 seconds
+Epoch  24/2000,  Loss: 131.9625,  Time: 37.6688 seconds
+Epoch  25/2000,  Loss: 129.2641,  Time: 36.7216 seconds
+Epoch  26/2000,  Loss: 123.7538,  Time: 37.4556 seconds
+Epoch  27/2000,  Loss: 124.7672,  Time: 37.6981 seconds
+Epoch  28/2000,  Loss: 121.3189,  Time: 38.6964 seconds
+Epoch  29/2000,  Loss: 116.8764,  Time: 38.5747 seconds
+Epoch  30/2000,  Loss: 115.2750,  Time: 38.9914 seconds
+SROCC: 0.2279650094917808, KROCC: 0.1558405429720337, PLCC: 0.3417991041073605, RMSE: 24.534725860083924
+
+Epoch  31/2000,  Loss: 113.0833,  Time: 39.2942 seconds
+Epoch  32/2000,  Loss: 113.9970,  Time: 39.3715 seconds
+Epoch  33/2000,  Loss: 111.9966,  Time: 38.6769 seconds
+Epoch  34/2000,  Loss: 104.3365,  Time: 37.5741 seconds
+Epoch  35/2000,  Loss: 105.5585,  Time: 38.1299 seconds
+Epoch  36/2000,  Loss: 108.7926,  Time: 38.1331 seconds
+Epoch  37/2000,  Loss: 100.7883,  Time: 37.6178 seconds
+Epoch  38/2000,  Loss: 102.5988,  Time: 38.3496 seconds
+Epoch  39/2000,  Loss: 98.9794,  Time: 38.9293 seconds
+Epoch  40/2000,  Loss: 99.0530,  Time: 38.9596 seconds
+SROCC: 0.30848072535484655, KROCC: 0.21087891249196924, PLCC: 0.4379171166309294, RMSE: 46.99491985457669
+
+Epoch  41/2000,  Loss: 93.7880,  Time: 39.1166 seconds
+Epoch  42/2000,  Loss: 93.0637,  Time: 38.9802 seconds
+Epoch  43/2000,  Loss: 92.1390,  Time: 39.0999 seconds
+Epoch  44/2000,  Loss: 91.2352,  Time: 38.7464 seconds
+Epoch  45/2000,  Loss: 89.5177,  Time: 38.0538 seconds
+Epoch  46/2000,  Loss: 89.9116,  Time: 38.1447 seconds
+Epoch  47/2000,  Loss: 84.1981,  Time: 39.0586 seconds
+Epoch  48/2000,  Loss: 82.7356,  Time: 38.7437 seconds
+Epoch   1/2000,  Loss: 1811.6609,  Time: 80.3019 seconds
+Epoch   2/2000,  Loss: 304.6762,  Time: 78.9639 seconds
+Epoch   3/2000,  Loss: 291.6408,  Time: 78.9984 seconds
+Epoch   4/2000,  Loss: 275.2102,  Time: 78.4063 seconds
+Epoch   5/2000,  Loss: 264.0913,  Time: 78.7399 seconds
+Epoch   6/2000,  Loss: 255.8770,  Time: 78.6445 seconds
+Epoch   7/2000,  Loss: 253.9501,  Time: 78.6478 seconds
+Epoch   8/2000,  Loss: 243.9015,  Time: 78.6671 seconds
+Epoch   9/2000,  Loss: 246.8626,  Time: 78.8437 seconds
+Epoch  10/2000,  Loss: 240.8878,  Time: 78.5258 seconds
+SROCC: 0.7586078015526351, KROCC: 0.5565261373240904, PLCC: 0.7750473805646865, RMSE: 13.956280708312988
+
+Epoch  11/2000,  Loss: 236.5718,  Time: 78.4425 seconds
+Epoch  12/2000,  Loss: 231.1841,  Time: 79.4048 seconds
+Epoch  13/2000,  Loss: 221.7661,  Time: 79.3246 seconds
+Epoch  14/2000,  Loss: 232.4913,  Time: 78.6575 seconds
+Epoch  15/2000,  Loss: 222.7985,  Time: 78.4770 seconds
+Epoch  16/2000,  Loss: 222.4271,  Time: 78.6220 seconds
+Epoch  17/2000,  Loss: 219.0070,  Time: 78.4994 seconds
+Epoch  18/2000,  Loss: 220.4590,  Time: 78.6956 seconds
+Epoch  19/2000,  Loss: 207.5470,  Time: 78.6404 seconds
+Epoch  20/2000,  Loss: 211.2328,  Time: 79.0022 seconds
+SROCC: 0.7864369050261156, KROCC: 0.5849762587800166, PLCC: 0.8029239282351569, RMSE: 13.08696460723877
+
+Epoch  21/2000,  Loss: 212.5106,  Time: 79.2267 seconds
+Epoch  22/2000,  Loss: 202.6985,  Time: 78.5625 seconds
+Epoch  23/2000,  Loss: 198.8915,  Time: 78.5579 seconds
+Epoch  24/2000,  Loss: 200.4033,  Time: 78.5117 seconds
+Epoch  25/2000,  Loss: 199.3187,  Time: 78.7437 seconds
+Epoch  26/2000,  Loss: 198.8882,  Time: 78.6344 seconds
+Epoch  27/2000,  Loss: 190.5252,  Time: 78.4364 seconds
+Epoch  28/2000,  Loss: 197.9358,  Time: 78.6145 seconds
+Epoch  29/2000,  Loss: 190.2324,  Time: 79.0606 seconds
+Epoch  30/2000,  Loss: 186.7042,  Time: 78.7993 seconds
+SROCC: 0.8344590384470602, KROCC: 0.6384833679402449, PLCC: 0.8357190910963367, RMSE: 12.237900733947754
+
+Epoch  31/2000,  Loss: 190.3583,  Time: 78.4663 seconds
+Epoch  32/2000,  Loss: 183.5164,  Time: 78.7558 seconds
+Epoch  33/2000,  Loss: 186.4196,  Time: 78.6965 seconds
+Epoch  34/2000,  Loss: 179.3416,  Time: 78.5390 seconds
+Epoch  35/2000,  Loss: 175.0896,  Time: 79.0247 seconds
+Epoch  36/2000,  Loss: 174.6250,  Time: 78.4701 seconds
+Epoch  37/2000,  Loss: 176.7219,  Time: 78.5431 seconds
+Epoch  38/2000,  Loss: 174.1934,  Time: 78.7241 seconds
+Epoch  39/2000,  Loss: 169.6198,  Time: 78.5360 seconds
+Epoch  40/2000,  Loss: 180.5944,  Time: 79.2458 seconds
+SROCC: 0.8440965925619934, KROCC: 0.6427639366730631, PLCC: 0.8472113280250377, RMSE: 13.615508079528809
+
+Epoch  41/2000,  Loss: 165.8664,  Time: 78.4931 seconds
+Epoch  42/2000,  Loss: 168.7063,  Time: 78.6767 seconds
+Epoch  43/2000,  Loss: 176.5620,  Time: 79.1760 seconds
+Epoch  44/2000,  Loss: 170.7804,  Time: 78.6770 seconds
+Epoch  45/2000,  Loss: 163.1161,  Time: 78.6823 seconds
+Epoch  46/2000,  Loss: 167.8247,  Time: 78.5193 seconds
+Epoch  47/2000,  Loss: 165.1045,  Time: 78.5818 seconds
+Epoch  48/2000,  Loss: 162.0355,  Time: 78.9030 seconds
+Epoch  49/2000,  Loss: 166.8527,  Time: 78.6405 seconds
+Epoch  50/2000,  Loss: 158.2534,  Time: 78.4963 seconds
+SROCC: 0.8407854228506226, KROCC: 0.6395100084086849, PLCC: 0.8302348797105945, RMSE: 13.355935096740723
+
+Epoch  51/2000,  Loss: 159.8123,  Time: 78.8383 seconds
+Epoch  52/2000,  Loss: 151.7931,  Time: 78.6714 seconds
+Epoch  53/2000,  Loss: 158.3612,  Time: 79.0435 seconds
+Epoch  54/2000,  Loss: 156.3448,  Time: 78.6918 seconds
+Epoch  55/2000,  Loss: 152.6892,  Time: 78.6252 seconds
+Epoch  56/2000,  Loss: 154.5813,  Time: 78.7138 seconds
+Epoch  57/2000,  Loss: 151.2752,  Time: 78.5833 seconds
+Epoch  58/2000,  Loss: 155.3021,  Time: 78.6464 seconds
+Epoch  59/2000,  Loss: 150.3421,  Time: 78.7337 seconds
+Epoch  60/2000,  Loss: 147.3581,  Time: 78.5238 seconds
+SROCC: 0.835561314913543, KROCC: 0.6390227892033236, PLCC: 0.8252766315549859, RMSE: 12.653217315673828
+
+Epoch  61/2000,  Loss: 150.9424,  Time: 78.6862 seconds
+Epoch  62/2000,  Loss: 143.6537,  Time: 78.4182 seconds
+Epoch  63/2000,  Loss: 147.1887,  Time: 78.8113 seconds
+Epoch  64/2000,  Loss: 143.8336,  Time: 79.1658 seconds
+Epoch  65/2000,  Loss: 138.5080,  Time: 78.4522 seconds
+Epoch  66/2000,  Loss: 146.5394,  Time: 78.9409 seconds
+Epoch  67/2000,  Loss: 141.3802,  Time: 78.6381 seconds
+Epoch  68/2000,  Loss: 141.2365,  Time: 78.5960 seconds
+Epoch  69/2000,  Loss: 142.9301,  Time: 78.5587 seconds
+Epoch  70/2000,  Loss: 144.6011,  Time: 78.7665 seconds
+SROCC: 0.8605621083769718, KROCC: 0.6699264073719626, PLCC: 0.8659711215787547, RMSE: 11.032588958740234
+
+Epoch  71/2000,  Loss: 138.7070,  Time: 78.4801 seconds
+Epoch  72/2000,  Loss: 141.1392,  Time: 78.7484 seconds
+Epoch  73/2000,  Loss: 142.1662,  Time: 78.6211 seconds
+Epoch  74/2000,  Loss: 137.6376,  Time: 78.5509 seconds
+Epoch  75/2000,  Loss: 136.2986,  Time: 78.6297 seconds
+Epoch  76/2000,  Loss: 137.1665,  Time: 78.7562 seconds
+Epoch  77/2000,  Loss: 140.3456,  Time: 78.5546 seconds
+Epoch  78/2000,  Loss: 133.7456,  Time: 78.4333 seconds
+Epoch  79/2000,  Loss: 137.8306,  Time: 78.9581 seconds
+Epoch  80/2000,  Loss: 137.7429,  Time: 79.2445 seconds
+SROCC: 0.8609303838435508, KROCC: 0.6665506743062442, PLCC: 0.8510710320414172, RMSE: 11.651168823242188
+
+Epoch  81/2000,  Loss: 133.9408,  Time: 78.4951 seconds
+Epoch  82/2000,  Loss: 132.4475,  Time: 78.6469 seconds
+Epoch  83/2000,  Loss: 129.8674,  Time: 78.5692 seconds
+Epoch  84/2000,  Loss: 140.4971,  Time: 78.6387 seconds
+Epoch  85/2000,  Loss: 133.3881,  Time: 78.8171 seconds
+Epoch  86/2000,  Loss: 126.6642,  Time: 79.0328 seconds
+Epoch  87/2000,  Loss: 127.9608,  Time: 78.5128 seconds
+Epoch  88/2000,  Loss: 127.9937,  Time: 78.5167 seconds
+Epoch  89/2000,  Loss: 123.8151,  Time: 78.5821 seconds
+Epoch  90/2000,  Loss: 126.1118,  Time: 78.5453 seconds
+SROCC: 0.863093541051561, KROCC: 0.6716490752766333, PLCC: 0.8598139584900781, RMSE: 11.412434577941895
+
+Epoch  91/2000,  Loss: 135.0434,  Time: 78.6196 seconds
+Epoch  92/2000,  Loss: 128.2695,  Time: 78.5263 seconds
+Epoch  93/2000,  Loss: 127.8650,  Time: 78.4760 seconds
+Epoch  94/2000,  Loss: 123.4630,  Time: 78.4892 seconds
+Epoch  95/2000,  Loss: 126.6034,  Time: 78.5763 seconds
+Epoch  96/2000,  Loss: 125.3740,  Time: 78.7391 seconds
+Epoch  97/2000,  Loss: 123.2518,  Time: 78.5441 seconds
+Epoch  98/2000,  Loss: 117.1150,  Time: 78.5179 seconds
+Epoch  99/2000,  Loss: 122.4219,  Time: 79.2470 seconds
+Epoch 100/2000,  Loss: 118.2491,  Time: 79.3408 seconds
+SROCC: 0.8632774617692545, KROCC: 0.6781569318053896, PLCC: 0.8419794789621475, RMSE: 13.70095157623291
+
+Epoch 101/2000,  Loss: 120.4110,  Time: 78.9376 seconds
+Epoch 102/2000,  Loss: 117.2804,  Time: 79.2239 seconds
+Epoch 103/2000,  Loss: 116.7275,  Time: 78.9176 seconds
+Epoch 104/2000,  Loss: 116.9475,  Time: 78.9588 seconds
+Epoch 105/2000,  Loss: 124.0132,  Time: 79.0851 seconds
+Epoch 106/2000,  Loss: 116.9383,  Time: 78.9611 seconds
+Epoch 107/2000,  Loss: 120.8608,  Time: 79.0459 seconds
+Epoch 108/2000,  Loss: 114.0950,  Time: 79.1309 seconds
+Epoch 109/2000,  Loss: 115.3248,  Time: 78.9377 seconds
+Epoch 110/2000,  Loss: 112.4297,  Time: 79.0163 seconds
+SROCC: 0.8734986793298944, KROCC: 0.6883711344320739, PLCC: 0.8780008817735668, RMSE: 10.746346473693848
+
+Epoch 111/2000,  Loss: 122.1163,  Time: 79.0557 seconds
+Epoch 112/2000,  Loss: 116.1730,  Time: 78.9104 seconds
+Epoch 113/2000,  Loss: 121.7092,  Time: 78.9959 seconds
+Epoch 114/2000,  Loss: 111.3037,  Time: 78.9534 seconds
+Epoch 115/2000,  Loss: 115.4021,  Time: 79.0888 seconds
+Epoch 116/2000,  Loss: 115.4750,  Time: 79.3437 seconds
+Epoch 117/2000,  Loss: 112.6275,  Time: 79.0813 seconds
+Epoch 118/2000,  Loss: 111.7581,  Time: 79.0104 seconds
+Epoch 119/2000,  Loss: 114.5999,  Time: 78.9685 seconds
+Epoch 120/2000,  Loss: 111.3930,  Time: 79.0128 seconds
+SROCC: 0.8781504086322645, KROCC: 0.6952096039930395, PLCC: 0.8817710442020021, RMSE: 11.37629508972168
+
+Epoch 121/2000,  Loss: 110.9864,  Time: 78.9699 seconds
+Epoch 122/2000,  Loss: 109.3911,  Time: 78.9988 seconds
+Epoch 123/2000,  Loss: 108.9992,  Time: 78.9909 seconds
+Epoch 124/2000,  Loss: 106.4943,  Time: 79.0057 seconds
+Epoch 125/2000,  Loss: 111.2351,  Time: 78.9483 seconds
+Epoch 126/2000,  Loss: 105.7767,  Time: 78.9820 seconds
+Epoch 127/2000,  Loss: 111.7695,  Time: 78.9412 seconds
+Epoch 128/2000,  Loss: 110.8856,  Time: 78.9272 seconds
+Epoch 129/2000,  Loss: 111.1671,  Time: 78.9274 seconds
+Epoch 130/2000,  Loss: 107.3162,  Time: 78.8927 seconds
+SROCC: 0.8814096031083697, KROCC: 0.701769662579513, PLCC: 0.8655941379083549, RMSE: 11.208871841430664
+
+Epoch 131/2000,  Loss: 104.8824,  Time: 78.9319 seconds
+Epoch 132/2000,  Loss: 106.8149,  Time: 78.9528 seconds
+Epoch 133/2000,  Loss: 108.9078,  Time: 78.8353 seconds
+Epoch 134/2000,  Loss: 107.5261,  Time: 78.9948 seconds
+Epoch 135/2000,  Loss: 106.1122,  Time: 79.0144 seconds
+Epoch 136/2000,  Loss: 103.7278,  Time: 79.1812 seconds
+Epoch 137/2000,  Loss: 105.8105,  Time: 78.7988 seconds
+Epoch 138/2000,  Loss: 113.1956,  Time: 78.8458 seconds
+Epoch 139/2000,  Loss: 104.6010,  Time: 78.9320 seconds
+Epoch 140/2000,  Loss: 108.0109,  Time: 78.9639 seconds
+SROCC: 0.8859194584647901, KROCC: 0.7062764402291063, PLCC: 0.8791797324649886, RMSE: 10.485556602478027
+
+Epoch 141/2000,  Loss: 102.2266,  Time: 78.9081 seconds
+Epoch 142/2000,  Loss: 102.0191,  Time: 78.8557 seconds
+Epoch 143/2000,  Loss: 96.3884,  Time: 78.9198 seconds
+Epoch 144/2000,  Loss: 103.0628,  Time: 78.8869 seconds
+Epoch 145/2000,  Loss: 102.5162,  Time: 78.8681 seconds
+Epoch 146/2000,  Loss: 102.9541,  Time: 78.8735 seconds
+Epoch 147/2000,  Loss: 99.0692,  Time: 78.8634 seconds
+Epoch 148/2000,  Loss: 99.1857,  Time: 78.8631 seconds
+Epoch 149/2000,  Loss: 96.6479,  Time: 78.8992 seconds
+Epoch 150/2000,  Loss: 100.2694,  Time: 78.9581 seconds
+SROCC: 0.8851391246351192, KROCC: 0.7069898683512427, PLCC: 0.8761810986715155, RMSE: 10.732431411743164
+
+Epoch 151/2000,  Loss: 102.3577,  Time: 78.8115 seconds
+Epoch 152/2000,  Loss: 98.9034,  Time: 78.8210 seconds
+Epoch 153/2000,  Loss: 97.5851,  Time: 78.8778 seconds
+Epoch 154/2000,  Loss: 98.8221,  Time: 78.8840 seconds
+Epoch 155/2000,  Loss: 97.2644,  Time: 78.8846 seconds
+Epoch 156/2000,  Loss: 95.2659,  Time: 78.9089 seconds
+Epoch 157/2000,  Loss: 97.1923,  Time: 78.8743 seconds
+Epoch 158/2000,  Loss: 102.7899,  Time: 79.0558 seconds
+Epoch 159/2000,  Loss: 100.3891,  Time: 78.8227 seconds
+Epoch 160/2000,  Loss: 97.0729,  Time: 78.9673 seconds
+SROCC: 0.889808106677379, KROCC: 0.7115662487444588, PLCC: 0.8850288841396816, RMSE: 10.96915340423584
+
+Epoch 161/2000,  Loss: 94.1092,  Time: 78.9497 seconds
+Epoch 162/2000,  Loss: 95.4629,  Time: 78.8481 seconds
+Epoch 163/2000,  Loss: 98.9195,  Time: 78.9601 seconds
+Epoch 164/2000,  Loss: 96.3840,  Time: 78.9384 seconds
+Epoch 165/2000,  Loss: 98.0852,  Time: 78.8234 seconds
+Epoch 166/2000,  Loss: 92.9389,  Time: 78.8048 seconds
+Epoch 167/2000,  Loss: 96.7677,  Time: 78.8577 seconds
+Epoch 168/2000,  Loss: 93.2918,  Time: 78.8580 seconds
+Epoch 169/2000,  Loss: 95.1450,  Time: 78.9063 seconds
+Epoch 170/2000,  Loss: 93.8054,  Time: 78.8459 seconds
+SROCC: 0.8785888343902822, KROCC: 0.698219922654737, PLCC: 0.8878887699789316, RMSE: 10.476234436035156
+
+Epoch 171/2000,  Loss: 98.2863,  Time: 79.0765 seconds
+Epoch 172/2000,  Loss: 97.2711,  Time: 78.8706 seconds
+Epoch 173/2000,  Loss: 94.4037,  Time: 78.8767 seconds
+Epoch 174/2000,  Loss: 91.6167,  Time: 78.8612 seconds
+Epoch 175/2000,  Loss: 92.3091,  Time: 78.8780 seconds
+Epoch 176/2000,  Loss: 99.3500,  Time: 78.8682 seconds
+Epoch 177/2000,  Loss: 91.0523,  Time: 78.9311 seconds
+Epoch 178/2000,  Loss: 93.0130,  Time: 78.9101 seconds
+Epoch 179/2000,  Loss: 92.6553,  Time: 78.8813 seconds
+Epoch 180/2000,  Loss: 92.2812,  Time: 78.9340 seconds
+SROCC: 0.8845778680497097, KROCC: 0.704292762035849, PLCC: 0.8808628606161755, RMSE: 10.445127487182617
+
+Epoch 181/2000,  Loss: 92.7871,  Time: 78.9216 seconds
+Epoch 182/2000,  Loss: 90.9419,  Time: 78.8527 seconds
+Epoch 183/2000,  Loss: 93.3309,  Time: 78.9254 seconds
+Epoch 184/2000,  Loss: 92.7547,  Time: 78.9680 seconds
+Epoch 185/2000,  Loss: 88.3014,  Time: 78.9798 seconds
+Epoch 186/2000,  Loss: 89.2041,  Time: 78.9302 seconds
+Epoch 187/2000,  Loss: 91.9848,  Time: 78.8121 seconds
+Epoch 188/2000,  Loss: 93.5120,  Time: 78.8310 seconds
+Epoch 189/2000,  Loss: 88.8631,  Time: 78.9341 seconds
+Epoch 190/2000,  Loss: 88.5366,  Time: 78.8994 seconds
+SROCC: 0.8904436368505533, KROCC: 0.7179000984141575, PLCC: 0.8912072639958134, RMSE: 10.0811767578125
+
+Epoch 191/2000,  Loss: 86.7947,  Time: 78.8686 seconds
+Epoch 192/2000,  Loss: 86.8276,  Time: 78.8523 seconds
+Epoch 193/2000,  Loss: 84.9735,  Time: 79.0770 seconds
+Epoch 194/2000,  Loss: 88.5683,  Time: 78.8388 seconds
+Epoch 195/2000,  Loss: 85.4844,  Time: 78.8704 seconds
+Epoch 196/2000,  Loss: 89.0947,  Time: 78.8968 seconds
+Epoch 197/2000,  Loss: 83.3048,  Time: 78.8400 seconds
+Epoch 198/2000,  Loss: 81.6002,  Time: 78.8014 seconds
+Epoch 199/2000,  Loss: 87.0709,  Time: 78.8621 seconds
+Epoch 200/2000,  Loss: 85.5391,  Time: 78.9177 seconds
+SROCC: 0.8893259522767473, KROCC: 0.7160904270799578, PLCC: 0.8892633197905742, RMSE: 10.520756721496582
+
+Epoch 201/2000,  Loss: 85.1921,  Time: 78.8774 seconds
+Epoch 202/2000,  Loss: 82.3151,  Time: 78.8224 seconds
+Epoch 203/2000,  Loss: 86.3777,  Time: 78.9070 seconds
+Epoch 204/2000,  Loss: 83.7623,  Time: 79.0444 seconds
+Epoch 205/2000,  Loss: 85.8417,  Time: 78.8908 seconds
+Epoch 206/2000,  Loss: 83.3509,  Time: 78.8830 seconds
+Epoch 207/2000,  Loss: 84.1940,  Time: 78.8677 seconds
+Epoch 208/2000,  Loss: 85.1190,  Time: 78.8337 seconds
+Epoch 209/2000,  Loss: 90.0768,  Time: 78.8828 seconds
+Epoch 210/2000,  Loss: 82.7279,  Time: 78.8624 seconds
+SROCC: 0.8964361970134173, KROCC: 0.7259566159885268, PLCC: 0.8971573957067527, RMSE: 9.903571128845215
+
+Epoch 211/2000,  Loss: 84.6741,  Time: 78.9211 seconds
+Epoch 212/2000,  Loss: 82.3479,  Time: 78.9898 seconds
+Epoch 213/2000,  Loss: 82.2013,  Time: 78.9692 seconds
+Epoch 214/2000,  Loss: 87.3162,  Time: 78.8521 seconds
+Epoch 215/2000,  Loss: 81.4525,  Time: 78.8792 seconds
+Epoch 216/2000,  Loss: 79.6854,  Time: 78.8568 seconds
+Epoch 217/2000,  Loss: 92.2207,  Time: 78.8833 seconds
+Epoch 218/2000,  Loss: 81.9745,  Time: 78.8391 seconds
+Epoch 219/2000,  Loss: 83.5291,  Time: 78.8436 seconds
+Epoch 220/2000,  Loss: 80.4867,  Time: 79.0268 seconds
+SROCC: 0.9030697127393582, KROCC: 0.7321686608568849, PLCC: 0.9113546755039534, RMSE: 9.067886352539062
+
+Epoch 221/2000,  Loss: 82.6876,  Time: 78.8341 seconds
+Epoch 222/2000,  Loss: 75.8299,  Time: 78.8831 seconds
+Epoch 223/2000,  Loss: 82.0635,  Time: 78.8563 seconds
+Epoch 224/2000,  Loss: 79.4694,  Time: 78.8108 seconds
+Epoch 225/2000,  Loss: 85.9240,  Time: 78.9240 seconds
+Epoch 226/2000,  Loss: 82.8471,  Time: 78.8791 seconds
+Epoch 227/2000,  Loss: 81.3709,  Time: 78.8671 seconds
+Epoch 228/2000,  Loss: 78.3409,  Time: 78.8876 seconds
+Epoch 229/2000,  Loss: 79.3713,  Time: 78.9014 seconds
+Epoch 230/2000,  Loss: 80.2428,  Time: 78.8437 seconds
+SROCC: 0.8952232968468232, KROCC: 0.7248081707187463, PLCC: 0.8921868705651889, RMSE: 10.368987083435059
+
+Epoch 231/2000,  Loss: 80.4177,  Time: 78.8832 seconds
+Epoch 232/2000,  Loss: 82.8072,  Time: 78.8788 seconds
+Epoch 233/2000,  Loss: 78.6339,  Time: 78.8593 seconds
+Epoch 234/2000,  Loss: 80.4488,  Time: 78.8600 seconds
+Epoch 235/2000,  Loss: 84.1813,  Time: 79.2455 seconds
+Epoch 236/2000,  Loss: 75.9988,  Time: 79.0577 seconds
+Epoch 237/2000,  Loss: 75.9980,  Time: 78.9311 seconds
+Epoch 238/2000,  Loss: 79.6492,  Time: 78.9137 seconds
+Epoch 239/2000,  Loss: 84.5935,  Time: 78.8544 seconds
+Epoch 240/2000,  Loss: 79.0533,  Time: 78.9635 seconds
+SROCC: 0.8954584874990947, KROCC: 0.7243905542570078, PLCC: 0.8991050360625795, RMSE: 9.868847846984863
+
+Epoch 241/2000,  Loss: 76.7417,  Time: 78.9130 seconds
+Epoch 242/2000,  Loss: 75.8657,  Time: 78.8309 seconds
+Epoch 243/2000,  Loss: 73.3945,  Time: 78.8572 seconds
+Epoch 244/2000,  Loss: 76.1011,  Time: 78.9341 seconds
+Epoch 245/2000,  Loss: 77.2812,  Time: 78.8969 seconds
+Epoch 246/2000,  Loss: 75.7815,  Time: 78.8125 seconds
+Epoch 247/2000,  Loss: 78.2762,  Time: 78.8436 seconds
+Epoch 248/2000,  Loss: 78.6894,  Time: 78.9597 seconds
+Epoch 249/2000,  Loss: 79.5478,  Time: 78.9828 seconds
+Epoch 250/2000,  Loss: 72.6003,  Time: 78.8174 seconds
+SROCC: 0.895185264863607, KROCC: 0.7236945268207773, PLCC: 0.8941993520412802, RMSE: 10.700337409973145
+
+Epoch 251/2000,  Loss: 79.7184,  Time: 78.8019 seconds
+Epoch 252/2000,  Loss: 75.5874,  Time: 78.8582 seconds
+Epoch 253/2000,  Loss: 73.7734,  Time: 78.8603 seconds
+Epoch 254/2000,  Loss: 74.9689,  Time: 78.8507 seconds
+Epoch 255/2000,  Loss: 75.1081,  Time: 78.8376 seconds
+Epoch 256/2000,  Loss: 71.5597,  Time: 78.7800 seconds
+Epoch 257/2000,  Loss: 73.4044,  Time: 78.9337 seconds
+Epoch 258/2000,  Loss: 73.1508,  Time: 78.8522 seconds
+Epoch 259/2000,  Loss: 74.4423,  Time: 78.9150 seconds
+Epoch 260/2000,  Loss: 78.3873,  Time: 78.9412 seconds
+SROCC: 0.8985716847329248, KROCC: 0.7278010886945379, PLCC: 0.9023940251454848, RMSE: 9.588953018188477
+
+Epoch 261/2000,  Loss: 75.5915,  Time: 78.8047 seconds
+Epoch 262/2000,  Loss: 76.2404,  Time: 78.8705 seconds
+Epoch 263/2000,  Loss: 75.1895,  Time: 78.8995 seconds
+Epoch 264/2000,  Loss: 74.5951,  Time: 79.1092 seconds
+Epoch 265/2000,  Loss: 72.1124,  Time: 79.2124 seconds
+Epoch 266/2000,  Loss: 75.7996,  Time: 78.8801 seconds
+Epoch 267/2000,  Loss: 70.1353,  Time: 78.8778 seconds
+Epoch 268/2000,  Loss: 73.1265,  Time: 78.8476 seconds
+Epoch 269/2000,  Loss: 71.5082,  Time: 78.8629 seconds
+Epoch 270/2000,  Loss: 70.0278,  Time: 78.8707 seconds
+SROCC: 0.8975966336596547, KROCC: 0.7268092495979093, PLCC: 0.9008909779702722, RMSE: 9.610458374023438
+
+Epoch 271/2000,  Loss: 73.8175,  Time: 78.9430 seconds
+Epoch 272/2000,  Loss: 69.5282,  Time: 79.0025 seconds
+Epoch 273/2000,  Loss: 69.7210,  Time: 78.8825 seconds
+Epoch 274/2000,  Loss: 74.2369,  Time: 78.8967 seconds
+Epoch 275/2000,  Loss: 70.7521,  Time: 78.9081 seconds
+Epoch 276/2000,  Loss: 72.3945,  Time: 78.8694 seconds
+Epoch 277/2000,  Loss: 73.3891,  Time: 78.8726 seconds
+Epoch 278/2000,  Loss: 74.0414,  Time: 78.8687 seconds
+Epoch 279/2000,  Loss: 68.2286,  Time: 78.8747 seconds
+Epoch 280/2000,  Loss: 73.7944,  Time: 78.8641 seconds
+SROCC: 0.8957442970391566, KROCC: 0.7235379206476253, PLCC: 0.8972298757799406, RMSE: 10.553520202636719
+
+Epoch 281/2000,  Loss: 70.1814,  Time: 78.8710 seconds
+Epoch 282/2000,  Loss: 71.6227,  Time: 78.8880 seconds
+Epoch 283/2000,  Loss: 72.1490,  Time: 78.8193 seconds
+Epoch 284/2000,  Loss: 71.2299,  Time: 78.8251 seconds
+Epoch 285/2000,  Loss: 67.4160,  Time: 78.8355 seconds
+Epoch 286/2000,  Loss: 70.9639,  Time: 78.8354 seconds
+Epoch 287/2000,  Loss: 66.1028,  Time: 78.9271 seconds
+Epoch 288/2000,  Loss: 69.9582,  Time: 78.9124 seconds
+Epoch 289/2000,  Loss: 71.7259,  Time: 78.8167 seconds
+Epoch 290/2000,  Loss: 68.9537,  Time: 78.8322 seconds
+SROCC: 0.8976920120141398, KROCC: 0.7262524276489247, PLCC: 0.9003093691726969, RMSE: 9.848892211914062
+
+Epoch 291/2000,  Loss: 66.1273,  Time: 79.0267 seconds
+Epoch 292/2000,  Loss: 69.4482,  Time: 78.7831 seconds
+Epoch 293/2000,  Loss: 68.8554,  Time: 78.7386 seconds
+Epoch 294/2000,  Loss: 67.8386,  Time: 78.7694 seconds
+Epoch 295/2000,  Loss: 71.6198,  Time: 79.0140 seconds
+Epoch 296/2000,  Loss: 65.8003,  Time: 79.3972 seconds
+Epoch 297/2000,  Loss: 68.8873,  Time: 78.5728 seconds
+Epoch 298/2000,  Loss: 72.0626,  Time: 78.4060 seconds
+Epoch 299/2000,  Loss: 66.0057,  Time: 78.3844 seconds
+Epoch 300/2000,  Loss: 66.0357,  Time: 78.2718 seconds
+SROCC: 0.8846188297434732, KROCC: 0.7078947040183424, PLCC: 0.8901510006890888, RMSE: 10.818593978881836
+
+Epoch 301/2000,  Loss: 71.0104,  Time: 78.3965 seconds
+Epoch 302/2000,  Loss: 64.7899,  Time: 78.3767 seconds
+Epoch 303/2000,  Loss: 64.5775,  Time: 78.2390 seconds
+Epoch 304/2000,  Loss: 69.3057,  Time: 78.3248 seconds
+Epoch 305/2000,  Loss: 68.5293,  Time: 78.3668 seconds
+Epoch 306/2000,  Loss: 65.5828,  Time: 78.3049 seconds
+Epoch 307/2000,  Loss: 63.6379,  Time: 78.3174 seconds
+Epoch 308/2000,  Loss: 66.6395,  Time: 78.2662 seconds
+Epoch 309/2000,  Loss: 67.3264,  Time: 78.3516 seconds
+Epoch 310/2000,  Loss: 65.8173,  Time: 78.3756 seconds
+SROCC: 0.8935114235708997, KROCC: 0.7199881807228493, PLCC: 0.8984150827411096, RMSE: 9.97570514678955
+
+Epoch 311/2000,  Loss: 67.0512,  Time: 78.3006 seconds
+Epoch 312/2000,  Loss: 69.5604,  Time: 78.2433 seconds
+Epoch 313/2000,  Loss: 62.5498,  Time: 78.2261 seconds
+Epoch 314/2000,  Loss: 64.6337,  Time: 78.1959 seconds
+Epoch 315/2000,  Loss: 67.8585,  Time: 78.2625 seconds
+Epoch 316/2000,  Loss: 64.5807,  Time: 78.2631 seconds
+Epoch 317/2000,  Loss: 62.8492,  Time: 78.2919 seconds
+Epoch 318/2000,  Loss: 63.5983,  Time: 78.2528 seconds
+Epoch 319/2000,  Loss: 64.2367,  Time: 78.2211 seconds
+Epoch 320/2000,  Loss: 64.2441,  Time: 78.1750 seconds
+SROCC: 0.8939710626034362, KROCC: 0.7194487594597705, PLCC: 0.8992925131815241, RMSE: 9.675848007202148
+
+Epoch 321/2000,  Loss: 67.8924,  Time: 78.2396 seconds
+Epoch 322/2000,  Loss: 67.0180,  Time: 78.1949 seconds
+Epoch 323/2000,  Loss: 66.7300,  Time: 78.3660 seconds
+Epoch 324/2000,  Loss: 63.0077,  Time: 78.2451 seconds
+Epoch 325/2000,  Loss: 63.9537,  Time: 78.2440 seconds
+Epoch 326/2000,  Loss: 63.7149,  Time: 78.4004 seconds
+Epoch 327/2000,  Loss: 63.4591,  Time: 78.3360 seconds
+Epoch 328/2000,  Loss: 66.2879,  Time: 78.2128 seconds
+Epoch 329/2000,  Loss: 67.0349,  Time: 78.1268 seconds
+Epoch 330/2000,  Loss: 62.6536,  Time: 78.2921 seconds
+SROCC: 0.9060064762935601, KROCC: 0.7383633050393374, PLCC: 0.9123659936540517, RMSE: 9.24269962310791
+
+Epoch 331/2000,  Loss: 62.7694,  Time: 78.3607 seconds
+Epoch 332/2000,  Loss: 65.2200,  Time: 78.1664 seconds
+Epoch 333/2000,  Loss: 65.0707,  Time: 78.4642 seconds
+Epoch 334/2000,  Loss: 59.7749,  Time: 78.3566 seconds
+Epoch 335/2000,  Loss: 64.0362,  Time: 78.2489 seconds
+Epoch 336/2000,  Loss: 63.7675,  Time: 78.3999 seconds
+Epoch 337/2000,  Loss: 66.2805,  Time: 78.7415 seconds
+Epoch 338/2000,  Loss: 63.4160,  Time: 78.3266 seconds
+Epoch 339/2000,  Loss: 65.7412,  Time: 78.2385 seconds
+Epoch 340/2000,  Loss: 64.7314,  Time: 78.9313 seconds
+SROCC: 0.8992433480028496, KROCC: 0.7295585579710201, PLCC: 0.9075748103254513, RMSE: 10.047593116760254
+
+Epoch 341/2000,  Loss: 62.0595,  Time: 78.3375 seconds
+Epoch 342/2000,  Loss: 59.0093,  Time: 78.2387 seconds
+Epoch 343/2000,  Loss: 63.7333,  Time: 78.2185 seconds
+Epoch 344/2000,  Loss: 63.3545,  Time: 78.1959 seconds
+Epoch 345/2000,  Loss: 65.3006,  Time: 78.5426 seconds
+Epoch 346/2000,  Loss: 60.5324,  Time: 78.6222 seconds
+Epoch 347/2000,  Loss: 62.4825,  Time: 78.3707 seconds
+Epoch 348/2000,  Loss: 59.4039,  Time: 78.1449 seconds
+Epoch 349/2000,  Loss: 62.8286,  Time: 78.2714 seconds
+Epoch 350/2000,  Loss: 60.7602,  Time: 78.3238 seconds
+SROCC: 0.8965329859692772, KROCC: 0.7243731535711021, PLCC: 0.9028055699925804, RMSE: 9.471420288085938
+
+Epoch 351/2000,  Loss: 59.4513,  Time: 78.3724 seconds
+Epoch 352/2000,  Loss: 59.9757,  Time: 78.3272 seconds
+Epoch 353/2000,  Loss: 59.4205,  Time: 78.3811 seconds
+Epoch 354/2000,  Loss: 61.0657,  Time: 78.3147 seconds
+Epoch 355/2000,  Loss: 61.4731,  Time: 78.1989 seconds
+Epoch 356/2000,  Loss: 66.0519,  Time: 78.2880 seconds
+Epoch 357/2000,  Loss: 61.1521,  Time: 78.2754 seconds
+Epoch 358/2000,  Loss: 60.6740,  Time: 78.2093 seconds
+Epoch 359/2000,  Loss: 59.4767,  Time: 78.1900 seconds
+Epoch 360/2000,  Loss: 58.0595,  Time: 78.3052 seconds
+SROCC: 0.8975890923676902, KROCC: 0.7273834722327995, PLCC: 0.906421754551042, RMSE: 9.336669921875
+
+Epoch 361/2000,  Loss: 61.7915,  Time: 78.3432 seconds
+Epoch 362/2000,  Loss: 57.3761,  Time: 78.1646 seconds
+Epoch 363/2000,  Loss: 59.5934,  Time: 78.2767 seconds
+Epoch 364/2000,  Loss: 57.3091,  Time: 78.2791 seconds
+Epoch 365/2000,  Loss: 62.5263,  Time: 78.3120 seconds
+Epoch 366/2000,  Loss: 59.2696,  Time: 78.6072 seconds
+Epoch 367/2000,  Loss: 61.5815,  Time: 78.5325 seconds
+Epoch 368/2000,  Loss: 58.1841,  Time: 78.3022 seconds
+Epoch 369/2000,  Loss: 60.8929,  Time: 78.2844 seconds
+Epoch 370/2000,  Loss: 58.1026,  Time: 78.2313 seconds
+SROCC: 0.8890163252750138, KROCC: 0.7135325262518103, PLCC: 0.8962349719252709, RMSE: 10.437627792358398
+
+Epoch 371/2000,  Loss: 60.2024,  Time: 78.8311 seconds
+Epoch 372/2000,  Loss: 61.0012,  Time: 78.2311 seconds
+Epoch 373/2000,  Loss: 57.3830,  Time: 78.2024 seconds
+Epoch 374/2000,  Loss: 56.6748,  Time: 78.1612 seconds
+Epoch 375/2000,  Loss: 62.5033,  Time: 78.1758 seconds
+Epoch 376/2000,  Loss: 57.6425,  Time: 78.3568 seconds
+Epoch 377/2000,  Loss: 58.8434,  Time: 78.3820 seconds
+Epoch 378/2000,  Loss: 60.4521,  Time: 78.3792 seconds
+Epoch 379/2000,  Loss: 58.0769,  Time: 78.3088 seconds
+Epoch 380/2000,  Loss: 55.4546,  Time: 78.2288 seconds
+SROCC: 0.9021572164116631, KROCC: 0.7316640409656178, PLCC: 0.9066269310139203, RMSE: 9.544987678527832
+
+Epoch 381/2000,  Loss: 60.2862,  Time: 78.2442 seconds
+Epoch 382/2000,  Loss: 58.4490,  Time: 78.2062 seconds
+Epoch 383/2000,  Loss: 56.3603,  Time: 78.2478 seconds
+Epoch 384/2000,  Loss: 56.3333,  Time: 78.2934 seconds
+Epoch 385/2000,  Loss: 57.2060,  Time: 78.2922 seconds
+Epoch 386/2000,  Loss: 53.6896,  Time: 78.2716 seconds
+Epoch 387/2000,  Loss: 58.6659,  Time: 78.2671 seconds
+Epoch 388/2000,  Loss: 54.2162,  Time: 78.1649 seconds
+Epoch 389/2000,  Loss: 53.7126,  Time: 78.1764 seconds
+Epoch 390/2000,  Loss: 60.3350,  Time: 78.2780 seconds
+SROCC: 0.9024409100496629, KROCC: 0.7342219417937653, PLCC: 0.9071966545189929, RMSE: 9.333888053894043
+
+Epoch 391/2000,  Loss: 57.5753,  Time: 78.4275 seconds
+Epoch 392/2000,  Loss: 58.6974,  Time: 78.3296 seconds
+Epoch 393/2000,  Loss: 60.0815,  Time: 78.3196 seconds
+Epoch 394/2000,  Loss: 55.4951,  Time: 78.2240 seconds
+Epoch 395/2000,  Loss: 53.8498,  Time: 78.3907 seconds
+Epoch 396/2000,  Loss: 58.0143,  Time: 78.4513 seconds
+Epoch 397/2000,  Loss: 56.6609,  Time: 78.2123 seconds
+Epoch 398/2000,  Loss: 56.9700,  Time: 78.1785 seconds
+Epoch 399/2000,  Loss: 57.0845,  Time: 78.2662 seconds
+Epoch 400/2000,  Loss: 53.2437,  Time: 78.3389 seconds
+SROCC: 0.9041007538364217, KROCC: 0.73535298637764, PLCC: 0.9134096709091991, RMSE: 9.91209602355957
+
+Epoch 401/2000,  Loss: 56.5831,  Time: 78.4121 seconds
+Epoch 402/2000,  Loss: 55.1310,  Time: 78.3013 seconds
+Epoch 403/2000,  Loss: 54.8940,  Time: 78.4289 seconds
+Epoch 404/2000,  Loss: 56.5587,  Time: 78.2129 seconds
+Epoch 405/2000,  Loss: 54.7646,  Time: 78.2409 seconds
+Epoch 406/2000,  Loss: 53.5338,  Time: 78.1402 seconds
+Epoch 407/2000,  Loss: 55.0921,  Time: 78.2563 seconds
+Epoch 408/2000,  Loss: 53.6254,  Time: 78.3898 seconds
+Epoch 409/2000,  Loss: 54.4377,  Time: 78.2830 seconds
+Epoch 410/2000,  Loss: 53.1680,  Time: 78.9987 seconds
+SROCC: 0.8973112038968861, KROCC: 0.7257652084435634, PLCC: 0.9058663540431878, RMSE: 9.400372505187988
+
+Epoch 411/2000,  Loss: 54.8697,  Time: 78.7969 seconds
+Epoch 412/2000,  Loss: 53.7387,  Time: 78.3405 seconds
+Epoch 413/2000,  Loss: 55.9091,  Time: 78.1808 seconds
+Epoch 414/2000,  Loss: 52.6049,  Time: 78.2165 seconds
+Epoch 415/2000,  Loss: 52.0337,  Time: 78.3240 seconds
+Epoch 416/2000,  Loss: 51.9665,  Time: 78.2801 seconds
+Epoch 417/2000,  Loss: 56.0132,  Time: 78.2773 seconds
+Epoch 418/2000,  Loss: 54.0304,  Time: 78.2152 seconds
+Epoch 419/2000,  Loss: 51.7505,  Time: 78.2041 seconds
+Epoch 420/2000,  Loss: 53.8588,  Time: 78.1715 seconds
+SROCC: 0.8988642217564656, KROCC: 0.727122461944213, PLCC: 0.9040234763319701, RMSE: 9.379363059997559
+
+Epoch 421/2000,  Loss: 52.4694,  Time: 79.2005 seconds
+Epoch 422/2000,  Loss: 52.5530,  Time: 78.2878 seconds
+Epoch 423/2000,  Loss: 54.0277,  Time: 78.2592 seconds
+Epoch 424/2000,  Loss: 55.1307,  Time: 78.2590 seconds
+Epoch 425/2000,  Loss: 51.9402,  Time: 78.2625 seconds
+Epoch 426/2000,  Loss: 52.4768,  Time: 78.3427 seconds
+Epoch 427/2000,  Loss: 51.3311,  Time: 78.3918 seconds
+Epoch 428/2000,  Loss: 50.7810,  Time: 78.3428 seconds
+Epoch 429/2000,  Loss: 54.0801,  Time: 78.3503 seconds
+Epoch 430/2000,  Loss: 55.1625,  Time: 78.2129 seconds
+SROCC: 0.8994951403482229, KROCC: 0.7313682293052198, PLCC: 0.9082396628777727, RMSE: 9.379474639892578
+
+Epoch 431/2000,  Loss: 55.3259,  Time: 78.6071 seconds
+Epoch 432/2000,  Loss: 52.8422,  Time: 78.3778 seconds
+Epoch 433/2000,  Loss: 52.9817,  Time: 78.4302 seconds
+Epoch 434/2000,  Loss: 51.0482,  Time: 78.3057 seconds
+Epoch 435/2000,  Loss: 51.5243,  Time: 78.1774 seconds
+Epoch 436/2000,  Loss: 52.0032,  Time: 78.1816 seconds
+Epoch 437/2000,  Loss: 51.0629,  Time: 78.3135 seconds
+Epoch 438/2000,  Loss: 52.1807,  Time: 78.1831 seconds
+Epoch 439/2000,  Loss: 51.0236,  Time: 78.7888 seconds
+Epoch 440/2000,  Loss: 51.4332,  Time: 78.6571 seconds
+SROCC: 0.9039970203814867, KROCC: 0.7357706028393783, PLCC: 0.9112385776964917, RMSE: 9.734330177307129
+
+Epoch 441/2000,  Loss: 50.9064,  Time: 79.1681 seconds
+Epoch 442/2000,  Loss: 50.8832,  Time: 78.7683 seconds
+Epoch 443/2000,  Loss: 57.4219,  Time: 78.6220 seconds
+Epoch 444/2000,  Loss: 52.1220,  Time: 78.8479 seconds
+Epoch 445/2000,  Loss: 55.8005,  Time: 78.5508 seconds
+Epoch 446/2000,  Loss: 54.5038,  Time: 78.2240 seconds
+Epoch 447/2000,  Loss: 49.9420,  Time: 78.1655 seconds
+Epoch 448/2000,  Loss: 51.0185,  Time: 78.1510 seconds
+Epoch 449/2000,  Loss: 48.6361,  Time: 78.1856 seconds
+Epoch 450/2000,  Loss: 48.5473,  Time: 78.3268 seconds
+SROCC: 0.9047290682410257, KROCC: 0.7344829520823517, PLCC: 0.9073161911753754, RMSE: 9.638208389282227
+
+Epoch 451/2000,  Loss: 51.0197,  Time: 78.2245 seconds
+Epoch 452/2000,  Loss: 50.7041,  Time: 78.1686 seconds
+Epoch 453/2000,  Loss: 52.9754,  Time: 78.2615 seconds
+Epoch 454/2000,  Loss: 53.5372,  Time: 78.2250 seconds
+Epoch 455/2000,  Loss: 50.0525,  Time: 78.1745 seconds
+Epoch 456/2000,  Loss: 49.8157,  Time: 78.1630 seconds
+Epoch 457/2000,  Loss: 49.1075,  Time: 78.2328 seconds
+Epoch 458/2000,  Loss: 47.7684,  Time: 78.3573 seconds
+Epoch 459/2000,  Loss: 48.5318,  Time: 78.1718 seconds
+Epoch 460/2000,  Loss: 50.0324,  Time: 78.4873 seconds
+SROCC: 0.9005853181952233, KROCC: 0.7300979792340989, PLCC: 0.9056715746330052, RMSE: 9.607743263244629
+
+Epoch 461/2000,  Loss: 48.0055,  Time: 78.8267 seconds
+Epoch 462/2000,  Loss: 50.3144,  Time: 78.4062 seconds
+Epoch 463/2000,  Loss: 47.7238,  Time: 78.3557 seconds
+Epoch 464/2000,  Loss: 51.2338,  Time: 78.2117 seconds
+Epoch 465/2000,  Loss: 50.1607,  Time: 78.1545 seconds
+Epoch 466/2000,  Loss: 50.0463,  Time: 78.1746 seconds
+Epoch 467/2000,  Loss: 51.8050,  Time: 78.1756 seconds
+Epoch 468/2000,  Loss: 48.0655,  Time: 78.2949 seconds
+Epoch 469/2000,  Loss: 50.3066,  Time: 78.5472 seconds
+Epoch 470/2000,  Loss: 49.5805,  Time: 78.2018 seconds
+SROCC: 0.8996341388375239, KROCC: 0.7307940066703296, PLCC: 0.9093872974737366, RMSE: 9.308199882507324
+
+Epoch 471/2000,  Loss: 46.7619,  Time: 78.4591 seconds
+Epoch 472/2000,  Loss: 49.9116,  Time: 78.3043 seconds
+Epoch 473/2000,  Loss: 49.0172,  Time: 78.2437 seconds
+Epoch 474/2000,  Loss: 49.9306,  Time: 78.3543 seconds
+Epoch 475/2000,  Loss: 47.5126,  Time: 78.1378 seconds
+Epoch 476/2000,  Loss: 46.5631,  Time: 78.2911 seconds
+Epoch 477/2000,  Loss: 50.0229,  Time: 78.1808 seconds
+Epoch 478/2000,  Loss: 50.8389,  Time: 78.2154 seconds
+Epoch 479/2000,  Loss: 45.4443,  Time: 79.1543 seconds
+Epoch 480/2000,  Loss: 47.3787,  Time: 97.4175 seconds
+SROCC: 0.9079246771474743, KROCC: 0.7412170175278829, PLCC: 0.9156970663602332, RMSE: 9.002399444580078
+
+Epoch 481/2000,  Loss: 47.6577,  Time: 79.1404 seconds
+Epoch 482/2000,  Loss: 48.1752,  Time: 78.3452 seconds
+Epoch 483/2000,  Loss: 46.2820,  Time: 78.2943 seconds
+Epoch 484/2000,  Loss: 45.8876,  Time: 78.2545 seconds
+Epoch 485/2000,  Loss: 50.7588,  Time: 79.6301 seconds
+Epoch 486/2000,  Loss: 47.0491,  Time: 78.6568 seconds
+Epoch 487/2000,  Loss: 47.2319,  Time: 78.9487 seconds
+Epoch 488/2000,  Loss: 48.1830,  Time: 78.8223 seconds
+Epoch 489/2000,  Loss: 48.1660,  Time: 79.3606 seconds
+Epoch 490/2000,  Loss: 50.9132,  Time: 78.7312 seconds
+SROCC: 0.8974505821634805, KROCC: 0.7262176262771133, PLCC: 0.8988468790048102, RMSE: 9.644335746765137
+
+Epoch 491/2000,  Loss: 49.7246,  Time: 78.8886 seconds
+Epoch 492/2000,  Loss: 46.3799,  Time: 78.7157 seconds
+Epoch 493/2000,  Loss: 49.3388,  Time: 78.5231 seconds
+Epoch 494/2000,  Loss: 47.4174,  Time: 78.5724 seconds
+Epoch 495/2000,  Loss: 44.9398,  Time: 78.5099 seconds
+Epoch 496/2000,  Loss: 49.1320,  Time: 78.5449 seconds
+Epoch 497/2000,  Loss: 49.6621,  Time: 78.6063 seconds
+Epoch 498/2000,  Loss: 45.6786,  Time: 78.5913 seconds
+Epoch 499/2000,  Loss: 44.7204,  Time: 78.5839 seconds
+Epoch 500/2000,  Loss: 47.0478,  Time: 78.5539 seconds
+SROCC: 0.9079290717132953, KROCC: 0.7418434422204905, PLCC: 0.9173756667844604, RMSE: 8.76445198059082
+
+Epoch 501/2000,  Loss: 47.4024,  Time: 78.5963 seconds
+Epoch 502/2000,  Loss: 45.2252,  Time: 78.5123 seconds
+Epoch 503/2000,  Loss: 46.0585,  Time: 78.5453 seconds
+Epoch 504/2000,  Loss: 44.8933,  Time: 78.5421 seconds
+Epoch 505/2000,  Loss: 46.6442,  Time: 78.5408 seconds
+Epoch 506/2000,  Loss: 48.1431,  Time: 78.5021 seconds
+Epoch 507/2000,  Loss: 46.3858,  Time: 78.5611 seconds
+Epoch 508/2000,  Loss: 46.8057,  Time: 78.5573 seconds
+Epoch 509/2000,  Loss: 46.1133,  Time: 78.5479 seconds
+Epoch 510/2000,  Loss: 47.2832,  Time: 78.5858 seconds
+SROCC: 0.8915271957218727, KROCC: 0.7212236294221586, PLCC: 0.9024526048548669, RMSE: 9.457427978515625
+
+Epoch 511/2000,  Loss: 48.6931,  Time: 78.6346 seconds
+Epoch 512/2000,  Loss: 49.3688,  Time: 78.5734 seconds
+Epoch 513/2000,  Loss: 47.9997,  Time: 78.5887 seconds
+Epoch 514/2000,  Loss: 47.3186,  Time: 78.9927 seconds
+Epoch 515/2000,  Loss: 43.2407,  Time: 78.7566 seconds
+Epoch 516/2000,  Loss: 43.2659,  Time: 78.6244 seconds
+Epoch 517/2000,  Loss: 46.1625,  Time: 78.6331 seconds
+Epoch 518/2000,  Loss: 46.4514,  Time: 78.5643 seconds
+Epoch 519/2000,  Loss: 44.2004,  Time: 78.5852 seconds
+Epoch 520/2000,  Loss: 44.2312,  Time: 78.6227 seconds
+SROCC: 0.8855498266507357, KROCC: 0.7121056700075376, PLCC: 0.8967177803908243, RMSE: 9.809532165527344
+
+Epoch 521/2000,  Loss: 47.7137,  Time: 78.8264 seconds
+Epoch 522/2000,  Loss: 44.9379,  Time: 78.5662 seconds
+Epoch 523/2000,  Loss: 45.5140,  Time: 78.6345 seconds
+Epoch 524/2000,  Loss: 42.0032,  Time: 78.5882 seconds
+Epoch 525/2000,  Loss: 45.8598,  Time: 78.6287 seconds
+Epoch 526/2000,  Loss: 44.6172,  Time: 78.5710 seconds
+Epoch 527/2000,  Loss: 43.6833,  Time: 78.5231 seconds
+Epoch 528/2000,  Loss: 46.6902,  Time: 78.5353 seconds
+Epoch 529/2000,  Loss: 46.5859,  Time: 78.5934 seconds
+Epoch 530/2000,  Loss: 44.1186,  Time: 78.6581 seconds
+SROCC: 0.9021441954758972, KROCC: 0.7317684450810524, PLCC: 0.9111362913345205, RMSE: 9.027701377868652
+
+Epoch 531/2000,  Loss: 45.1356,  Time: 78.6498 seconds
+Epoch 532/2000,  Loss: 45.5698,  Time: 78.7634 seconds
+Epoch 533/2000,  Loss: 43.0000,  Time: 78.8483 seconds
+Epoch 534/2000,  Loss: 43.6875,  Time: 78.7598 seconds
+Epoch 535/2000,  Loss: 46.7829,  Time: 78.7306 seconds
+Epoch 536/2000,  Loss: 44.2320,  Time: 78.6272 seconds
+Epoch 537/2000,  Loss: 43.8518,  Time: 78.5668 seconds
+Epoch 538/2000,  Loss: 44.7572,  Time: 78.6329 seconds
+Epoch 539/2000,  Loss: 44.1977,  Time: 78.6599 seconds
+Epoch 540/2000,  Loss: 43.8988,  Time: 78.6073 seconds
+SROCC: 0.8979643665872435, KROCC: 0.7275400784059514, PLCC: 0.9066929197842022, RMSE: 9.319778442382812
+
+Epoch 541/2000,  Loss: 42.7567,  Time: 78.6147 seconds
+Epoch 542/2000,  Loss: 45.1235,  Time: 78.6924 seconds
+Epoch 543/2000,  Loss: 46.2716,  Time: 79.0174 seconds
+Epoch 544/2000,  Loss: 45.2507,  Time: 78.6181 seconds
+Epoch 545/2000,  Loss: 42.8566,  Time: 78.8443 seconds
+Epoch 546/2000,  Loss: 45.6267,  Time: 78.6454 seconds
+Epoch 547/2000,  Loss: 42.1441,  Time: 78.5323 seconds
+Epoch 548/2000,  Loss: 44.1174,  Time: 78.6344 seconds
+Epoch 549/2000,  Loss: 45.6626,  Time: 79.0276 seconds
+Epoch 550/2000,  Loss: 40.5982,  Time: 78.6583 seconds
+SROCC: 0.9043758753583755, KROCC: 0.7377368803467299, PLCC: 0.9133237202904567, RMSE: 9.024689674377441
+
+Epoch 551/2000,  Loss: 42.1230,  Time: 79.3570 seconds
+Epoch 552/2000,  Loss: 46.6391,  Time: 78.5672 seconds
+Epoch 553/2000,  Loss: 44.5060,  Time: 79.2086 seconds
+Epoch 554/2000,  Loss: 45.4719,  Time: 78.9549 seconds
+Epoch 555/2000,  Loss: 40.8964,  Time: 79.0050 seconds
+Epoch 556/2000,  Loss: 43.1494,  Time: 78.8074 seconds
+Epoch 557/2000,  Loss: 41.5980,  Time: 78.9575 seconds
+Epoch 558/2000,  Loss: 41.5312,  Time: 78.5935 seconds
+Epoch 559/2000,  Loss: 42.9441,  Time: 78.4962 seconds
+Epoch 560/2000,  Loss: 44.1043,  Time: 78.6998 seconds
+SROCC: 0.8968783120365689, KROCC: 0.7255041981549768, PLCC: 0.9053518243713787, RMSE: 9.353314399719238
+
+Epoch 561/2000,  Loss: 42.9557,  Time: 78.6465 seconds
+Epoch 562/2000,  Loss: 43.4372,  Time: 78.6988 seconds
+Epoch 563/2000,  Loss: 41.5957,  Time: 78.7170 seconds
+Epoch 564/2000,  Loss: 39.2498,  Time: 78.6303 seconds
+Epoch 565/2000,  Loss: 43.4571,  Time: 78.9087 seconds
+Epoch 566/2000,  Loss: 45.0320,  Time: 79.4918 seconds
+Epoch 567/2000,  Loss: 42.6667,  Time: 78.6162 seconds
+Epoch 568/2000,  Loss: 39.8230,  Time: 78.5313 seconds
+Epoch 569/2000,  Loss: 40.4471,  Time: 78.6197 seconds
+Epoch 570/2000,  Loss: 40.9506,  Time: 78.8604 seconds
+SROCC: 0.902002375783847, KROCC: 0.7330908972098905, PLCC: 0.9059397953224424, RMSE: 9.402596473693848
+
+Epoch 571/2000,  Loss: 41.6184,  Time: 78.6313 seconds
+Epoch 572/2000,  Loss: 40.6550,  Time: 78.5759 seconds
+Epoch 573/2000,  Loss: 39.5307,  Time: 78.6959 seconds
+Epoch 574/2000,  Loss: 42.4594,  Time: 78.5527 seconds
+Epoch 575/2000,  Loss: 39.2851,  Time: 78.6307 seconds
+Epoch 576/2000,  Loss: 39.6958,  Time: 78.7722 seconds
+Epoch 577/2000,  Loss: 39.3684,  Time: 78.7766 seconds
+Epoch 578/2000,  Loss: 42.7386,  Time: 78.5916 seconds
+Epoch 579/2000,  Loss: 44.0094,  Time: 78.6964 seconds
+Epoch 580/2000,  Loss: 39.7436,  Time: 78.7493 seconds
+SROCC: 0.9089738390468121, KROCC: 0.742696075829873, PLCC: 0.9167949091956917, RMSE: 9.003263473510742
+
+Epoch 581/2000,  Loss: 40.4430,  Time: 79.4095 seconds
+Epoch 582/2000,  Loss: 39.5389,  Time: 79.3455 seconds
+Epoch 583/2000,  Loss: 40.7889,  Time: 79.4024 seconds
+Epoch 584/2000,  Loss: 42.6292,  Time: 79.0269 seconds
+Epoch 585/2000,  Loss: 41.7517,  Time: 79.3828 seconds
+Epoch 586/2000,  Loss: 40.9814,  Time: 79.0512 seconds
+Epoch 587/2000,  Loss: 40.2920,  Time: 78.4813 seconds
+Epoch 588/2000,  Loss: 41.1450,  Time: 78.4165 seconds
+Epoch 589/2000,  Loss: 41.2517,  Time: 78.6682 seconds
+Epoch 590/2000,  Loss: 41.6701,  Time: 78.8358 seconds
+SROCC: 0.9052150746684883, KROCC: 0.7376324762312952, PLCC: 0.9116368314608103, RMSE: 9.11707878112793
+
+Epoch 591/2000,  Loss: 40.2468,  Time: 79.1164 seconds
+Epoch 592/2000,  Loss: 41.2794,  Time: 78.9403 seconds
+Epoch 593/2000,  Loss: 41.8050,  Time: 78.6405 seconds
+Epoch 594/2000,  Loss: 40.1581,  Time: 78.6873 seconds
+Epoch 595/2000,  Loss: 42.0071,  Time: 78.7845 seconds
+Epoch 596/2000,  Loss: 41.3367,  Time: 78.9780 seconds
+Epoch 597/2000,  Loss: 41.9411,  Time: 78.3673 seconds
+Epoch 598/2000,  Loss: 37.9114,  Time: 79.0063 seconds
+Epoch 599/2000,  Loss: 40.7471,  Time: 79.5831 seconds
+Epoch 600/2000,  Loss: 37.2855,  Time: 79.6781 seconds
+SROCC: 0.905622250180668, KROCC: 0.7370756542823108, PLCC: 0.9131699100924062, RMSE: 8.96303939819336
+
+Epoch 601/2000,  Loss: 39.5054,  Time: 79.1778 seconds
+Epoch 602/2000,  Loss: 40.9610,  Time: 79.1704 seconds
+Epoch 603/2000,  Loss: 40.4018,  Time: 79.0448 seconds
+Epoch 604/2000,  Loss: 36.6963,  Time: 79.1855 seconds
+Epoch 605/2000,  Loss: 39.6687,  Time: 78.9789 seconds
+Epoch 606/2000,  Loss: 37.9515,  Time: 79.4166 seconds
+Epoch 607/2000,  Loss: 39.4245,  Time: 79.2378 seconds
+Epoch 608/2000,  Loss: 40.4623,  Time: 79.1776 seconds
+Epoch 609/2000,  Loss: 39.3802,  Time: 79.2144 seconds
+Epoch 610/2000,  Loss: 40.1838,  Time: 79.0280 seconds
+SROCC: 0.9082320797393476, KROCC: 0.7406601955788985, PLCC: 0.9180251638844664, RMSE: 8.782395362854004
+
+Epoch 611/2000,  Loss: 39.4045,  Time: 79.2563 seconds
+Epoch 612/2000,  Loss: 35.9627,  Time: 79.6901 seconds
+Epoch 613/2000,  Loss: 37.5626,  Time: 78.9528 seconds
+Epoch 614/2000,  Loss: 39.5074,  Time: 79.0067 seconds
+Epoch 615/2000,  Loss: 39.7803,  Time: 79.2443 seconds
+Epoch 616/2000,  Loss: 37.4342,  Time: 79.3665 seconds
+Epoch 617/2000,  Loss: 39.5164,  Time: 79.1362 seconds
+Epoch 618/2000,  Loss: 38.5837,  Time: 79.1609 seconds
+Epoch 619/2000,  Loss: 41.7514,  Time: 79.8439 seconds
+Epoch 620/2000,  Loss: 38.4255,  Time: 79.7675 seconds
+SROCC: 0.9014132869482377, KROCC: 0.7354921918648861, PLCC: 0.9138532524910356, RMSE: 9.239032745361328
+
+Epoch 621/2000,  Loss: 37.8742,  Time: 79.1376 seconds
+Epoch 622/2000,  Loss: 38.7021,  Time: 79.4788 seconds
+Epoch 623/2000,  Loss: 41.4654,  Time: 79.5007 seconds
+Epoch 624/2000,  Loss: 39.9031,  Time: 79.4517 seconds
+Epoch 625/2000,  Loss: 37.9004,  Time: 79.2657 seconds
+Epoch 626/2000,  Loss: 37.7652,  Time: 79.2425 seconds
+Epoch 627/2000,  Loss: 39.6875,  Time: 79.5062 seconds
+Epoch 628/2000,  Loss: 37.3622,  Time: 79.3376 seconds
+Epoch 629/2000,  Loss: 38.8155,  Time: 79.3756 seconds
+Epoch 630/2000,  Loss: 38.5895,  Time: 79.2928 seconds
+SROCC: 0.8994597125521597, KROCC: 0.7302023833495335, PLCC: 0.9109071431274788, RMSE: 9.053853988647461
+
+Epoch 631/2000,  Loss: 38.3599,  Time: 79.3213 seconds
+Epoch 632/2000,  Loss: 39.2055,  Time: 79.4146 seconds
+Epoch 633/2000,  Loss: 37.8386,  Time: 79.4937 seconds
+Epoch 634/2000,  Loss: 36.7356,  Time: 79.6521 seconds
+Epoch 635/2000,  Loss: 36.0649,  Time: 79.3018 seconds
+Epoch 636/2000,  Loss: 39.8142,  Time: 79.6802 seconds
+Epoch 637/2000,  Loss: 38.6843,  Time: 79.8942 seconds
+Epoch 638/2000,  Loss: 36.6517,  Time: 79.4842 seconds
+Epoch 639/2000,  Loss: 38.0844,  Time: 79.5720 seconds
+Epoch 640/2000,  Loss: 38.9268,  Time: 79.5255 seconds
+SROCC: 0.9070733249639801, KROCC: 0.7377890824044472, PLCC: 0.9178755579397362, RMSE: 8.76245403289795
+
+Epoch 641/2000,  Loss: 35.7736,  Time: 79.6764 seconds
+Epoch 642/2000,  Loss: 39.6905,  Time: 79.6886 seconds
+Epoch 643/2000,  Loss: 38.3284,  Time: 79.1000 seconds
+Epoch 644/2000,  Loss: 35.5475,  Time: 78.7614 seconds
+Epoch 645/2000,  Loss: 36.4385,  Time: 78.6962 seconds
+Epoch 646/2000,  Loss: 35.6675,  Time: 78.7035 seconds
+Epoch 647/2000,  Loss: 36.7690,  Time: 78.6741 seconds
+Epoch 648/2000,  Loss: 36.0743,  Time: 78.6555 seconds
+Epoch 649/2000,  Loss: 37.3400,  Time: 78.6988 seconds
+Epoch 650/2000,  Loss: 36.4614,  Time: 79.0011 seconds
+SROCC: 0.9105434043455939, KROCC: 0.7440011272728053, PLCC: 0.9182664921482174, RMSE: 8.758407592773438
+
+Epoch 651/2000,  Loss: 35.9581,  Time: 78.6715 seconds
+Epoch 652/2000,  Loss: 35.4795,  Time: 78.6696 seconds
+Epoch 653/2000,  Loss: 38.1504,  Time: 78.7478 seconds
+Epoch 654/2000,  Loss: 38.5339,  Time: 78.7645 seconds
+Epoch 655/2000,  Loss: 34.8495,  Time: 78.6560 seconds
+Epoch 656/2000,  Loss: 34.1144,  Time: 78.7183 seconds
+Epoch 657/2000,  Loss: 35.4299,  Time: 78.5813 seconds
+Epoch 658/2000,  Loss: 36.4440,  Time: 78.6358 seconds
+Epoch 659/2000,  Loss: 35.8526,  Time: 78.7387 seconds
+Epoch 660/2000,  Loss: 35.2846,  Time: 78.6179 seconds
+SROCC: 0.9030139397311608, KROCC: 0.7373192638849915, PLCC: 0.9138776768011296, RMSE: 9.028022766113281
+
+Epoch 661/2000,  Loss: 34.6734,  Time: 78.6396 seconds
+Epoch 662/2000,  Loss: 37.2962,  Time: 78.6500 seconds
+Epoch 663/2000,  Loss: 35.3137,  Time: 78.8348 seconds
+Epoch 664/2000,  Loss: 37.2857,  Time: 79.3885 seconds
+Epoch 665/2000,  Loss: 36.2225,  Time: 79.6245 seconds
+Epoch 666/2000,  Loss: 36.5284,  Time: 79.4602 seconds
+Epoch 667/2000,  Loss: 36.4297,  Time: 79.6955 seconds
+Epoch 668/2000,  Loss: 39.5969,  Time: 79.6107 seconds
+Epoch 669/2000,  Loss: 37.8712,  Time: 79.5883 seconds
+Epoch 670/2000,  Loss: 35.1365,  Time: 79.8745 seconds
+SROCC: 0.906096863289335, KROCC: 0.7402425791171601, PLCC: 0.9122598122336971, RMSE: 9.266467094421387
+
+Epoch 671/2000,  Loss: 36.0376,  Time: 79.2961 seconds
+Epoch 672/2000,  Loss: 37.1908,  Time: 79.5326 seconds
+Epoch 673/2000,  Loss: 37.7930,  Time: 79.7793 seconds
+Epoch 674/2000,  Loss: 35.7549,  Time: 79.2533 seconds
+Epoch 675/2000,  Loss: 35.5277,  Time: 79.2820 seconds
+Epoch 676/2000,  Loss: 35.2699,  Time: 79.6161 seconds
+Epoch 677/2000,  Loss: 34.8685,  Time: 79.4825 seconds
+Epoch 678/2000,  Loss: 35.0631,  Time: 79.4345 seconds
+Epoch 679/2000,  Loss: 36.0461,  Time: 79.3358 seconds
+Epoch 680/2000,  Loss: 37.2232,  Time: 79.9538 seconds
+SROCC: 0.9023354404699591, KROCC: 0.7325340752609061, PLCC: 0.912322388927876, RMSE: 8.987272262573242
+
+Epoch 681/2000,  Loss: 34.3931,  Time: 79.1013 seconds
+Epoch 682/2000,  Loss: 35.7209,  Time: 79.3229 seconds
+Epoch 683/2000,  Loss: 33.4679,  Time: 79.5282 seconds
+Epoch 684/2000,  Loss: 34.1808,  Time: 79.6454 seconds
+Epoch 685/2000,  Loss: 35.4376,  Time: 79.4244 seconds
+Epoch 686/2000,  Loss: 35.1502,  Time: 79.4000 seconds
+Epoch 687/2000,  Loss: 36.4901,  Time: 79.2339 seconds
+Epoch 688/2000,  Loss: 36.9892,  Time: 79.4181 seconds
+Epoch 689/2000,  Loss: 33.7493,  Time: 79.3922 seconds
+Epoch 690/2000,  Loss: 35.1867,  Time: 79.9137 seconds
+SROCC: 0.9026071439962742, KROCC: 0.7347439623709383, PLCC: 0.9128041346454921, RMSE: 8.944803237915039
+
+Epoch 691/2000,  Loss: 34.8860,  Time: 79.6108 seconds
+Epoch 692/2000,  Loss: 33.9806,  Time: 79.3761 seconds
+Epoch 693/2000,  Loss: 34.3384,  Time: 79.4709 seconds
+Epoch 694/2000,  Loss: 34.3645,  Time: 79.6190 seconds
+Epoch 695/2000,  Loss: 35.8425,  Time: 79.8911 seconds
+Epoch 696/2000,  Loss: 35.3327,  Time: 79.6541 seconds
+Epoch 697/2000,  Loss: 35.9696,  Time: 80.1548 seconds
+Epoch 698/2000,  Loss: 33.0786,  Time: 80.0088 seconds
+Epoch 699/2000,  Loss: 35.6922,  Time: 79.5728 seconds
+Epoch 700/2000,  Loss: 33.3448,  Time: 79.7153 seconds
+SROCC: 0.9142751502822035, KROCC: 0.7464546239855182, PLCC: 0.9220784502592847, RMSE: 8.511512756347656
+
+Epoch 701/2000,  Loss: 36.2549,  Time: 79.5171 seconds
+Epoch 702/2000,  Loss: 32.7371,  Time: 79.7141 seconds
+Epoch 703/2000,  Loss: 35.2724,  Time: 79.2624 seconds
+Epoch 704/2000,  Loss: 36.9251,  Time: 78.9038 seconds
+Epoch 705/2000,  Loss: 35.0548,  Time: 79.0091 seconds
+Epoch 706/2000,  Loss: 36.5239,  Time: 78.9733 seconds
+Epoch 707/2000,  Loss: 33.0355,  Time: 99.3234 seconds
+Epoch 708/2000,  Loss: 32.2637,  Time: 79.5694 seconds
+Epoch 709/2000,  Loss: 33.3717,  Time: 79.0300 seconds
+Epoch 710/2000,  Loss: 35.1449,  Time: 78.8049 seconds
+SROCC: 0.9005024182375136, KROCC: 0.7318554485105812, PLCC: 0.9095267874361876, RMSE: 9.109469413757324
+
+Epoch 711/2000,  Loss: 35.4180,  Time: 78.9834 seconds
+Epoch 712/2000,  Loss: 34.0740,  Time: 79.3736 seconds
+Epoch 713/2000,  Loss: 32.2423,  Time: 79.8684 seconds
+Epoch 714/2000,  Loss: 35.1310,  Time: 79.3814 seconds
+Epoch 715/2000,  Loss: 32.7948,  Time: 79.6397 seconds
+Epoch 716/2000,  Loss: 34.3882,  Time: 79.6606 seconds
+Epoch 717/2000,  Loss: 34.4283,  Time: 79.5563 seconds
+Epoch 718/2000,  Loss: 33.1970,  Time: 79.7465 seconds
+Epoch 719/2000,  Loss: 35.4380,  Time: 79.8729 seconds
+Epoch 720/2000,  Loss: 33.9663,  Time: 79.2290 seconds
+SROCC: 0.9076332252019139, KROCC: 0.7438967231573708, PLCC: 0.9161388406672912, RMSE: 9.011445999145508
+
+Epoch 721/2000,  Loss: 33.8007,  Time: 78.9907 seconds
+Epoch 722/2000,  Loss: 33.7115,  Time: 79.2297 seconds
+Epoch 723/2000,  Loss: 34.1785,  Time: 79.5208 seconds
+Epoch 724/2000,  Loss: 33.1883,  Time: 79.3323 seconds
+Epoch 725/2000,  Loss: 30.4146,  Time: 79.1674 seconds
+Epoch 726/2000,  Loss: 35.5139,  Time: 79.3237 seconds
+Epoch 727/2000,  Loss: 32.7370,  Time: 79.3646 seconds
+Epoch 728/2000,  Loss: 35.4891,  Time: 79.2788 seconds
+Epoch 729/2000,  Loss: 32.4932,  Time: 79.0994 seconds
+Epoch 730/2000,  Loss: 31.8860,  Time: 78.9500 seconds
+SROCC: 0.9047869571512849, KROCC: 0.7373366645708972, PLCC: 0.9149661727020073, RMSE: 8.9637451171875
+
+Epoch 731/2000,  Loss: 31.1986,  Time: 79.2780 seconds
+Epoch 732/2000,  Loss: 32.2475,  Time: 78.9548 seconds
+Epoch 733/2000,  Loss: 34.2693,  Time: 78.8403 seconds
+Epoch 734/2000,  Loss: 32.4676,  Time: 78.7422 seconds
+Epoch 735/2000,  Loss: 32.1479,  Time: 78.9910 seconds
+Epoch 736/2000,  Loss: 31.9310,  Time: 79.0816 seconds
+Epoch 737/2000,  Loss: 33.4291,  Time: 79.1321 seconds
+Epoch 738/2000,  Loss: 32.7381,  Time: 78.9055 seconds
+Epoch 739/2000,  Loss: 34.1464,  Time: 78.9029 seconds
+Epoch 740/2000,  Loss: 34.3786,  Time: 78.7970 seconds
+SROCC: 0.902919917724151, KROCC: 0.7349527706018074, PLCC: 0.9136556390295676, RMSE: 9.011774063110352
+
+Epoch 741/2000,  Loss: 32.3202,  Time: 78.7910 seconds
+Epoch 742/2000,  Loss: 31.2848,  Time: 79.2268 seconds
+Epoch 743/2000,  Loss: 31.4581,  Time: 78.9690 seconds
+Epoch 744/2000,  Loss: 30.9994,  Time: 78.9110 seconds
+Epoch 745/2000,  Loss: 33.5888,  Time: 78.9510 seconds
+Epoch 746/2000,  Loss: 31.9004,  Time: 78.8833 seconds
+Epoch 747/2000,  Loss: 32.5341,  Time: 78.8942 seconds
+Epoch 748/2000,  Loss: 30.8667,  Time: 79.0010 seconds
+Epoch 749/2000,  Loss: 30.7422,  Time: 79.0401 seconds
+Epoch 750/2000,  Loss: 32.4730,  Time: 79.0291 seconds
+SROCC: 0.9043718063159487, KROCC: 0.7375628734876721, PLCC: 0.914441583079903, RMSE: 8.912128448486328
+
+Epoch 751/2000,  Loss: 32.1559,  Time: 78.9503 seconds
+Epoch 752/2000,  Loss: 32.2656,  Time: 79.0215 seconds
+Epoch 753/2000,  Loss: 34.5388,  Time: 78.8405 seconds
+Epoch 754/2000,  Loss: 29.9265,  Time: 78.9863 seconds
+Epoch 755/2000,  Loss: 32.6013,  Time: 78.9534 seconds
+Epoch 756/2000,  Loss: 32.7987,  Time: 78.8619 seconds
+Epoch 757/2000,  Loss: 31.5096,  Time: 79.7459 seconds
+Epoch 758/2000,  Loss: 30.5926,  Time: 79.1686 seconds
+Epoch 759/2000,  Loss: 30.9660,  Time: 78.9737 seconds
+Epoch 760/2000,  Loss: 33.2080,  Time: 79.5468 seconds
+SROCC: 0.9123686682704789, KROCC: 0.7448189595103764, PLCC: 0.9220431290643625, RMSE: 8.597224235534668
+
+Epoch 761/2000,  Loss: 31.4277,  Time: 78.7565 seconds
+Epoch 762/2000,  Loss: 29.8398,  Time: 78.7810 seconds
+Epoch 763/2000,  Loss: 31.5586,  Time: 78.8406 seconds
+Epoch 764/2000,  Loss: 30.6115,  Time: 78.7920 seconds
+Epoch 765/2000,  Loss: 30.4656,  Time: 79.6083 seconds
+Epoch 766/2000,  Loss: 31.8183,  Time: 79.7668 seconds
+Epoch 767/2000,  Loss: 31.2004,  Time: 79.0045 seconds
+Epoch 768/2000,  Loss: 32.7456,  Time: 79.6980 seconds
+Epoch 769/2000,  Loss: 31.5319,  Time: 78.7896 seconds
+Epoch 770/2000,  Loss: 29.9451,  Time: 80.1104 seconds
+SROCC: 0.9060530803928223, KROCC: 0.7388853256165103, PLCC: 0.915796351218701, RMSE: 8.85669994354248
+
+Epoch 771/2000,  Loss: 31.7231,  Time: 78.9638 seconds
+Epoch 772/2000,  Loss: 28.9973,  Time: 78.7886 seconds
+Epoch 773/2000,  Loss: 31.4931,  Time: 78.6737 seconds
+Epoch 774/2000,  Loss: 29.3186,  Time: 78.7848 seconds
+Epoch 775/2000,  Loss: 30.7572,  Time: 78.7186 seconds
+Epoch 776/2000,  Loss: 30.3155,  Time: 79.4344 seconds
+Epoch 777/2000,  Loss: 29.8201,  Time: 78.8915 seconds
+Epoch 778/2000,  Loss: 29.6009,  Time: 79.1571 seconds
+Epoch 779/2000,  Loss: 30.5161,  Time: 80.3976 seconds
+Epoch 780/2000,  Loss: 33.5458,  Time: 78.8790 seconds
+SROCC: 0.9018290888303623, KROCC: 0.7314900341065601, PLCC: 0.9122765472411107, RMSE: 8.971060752868652
+
+Epoch 781/2000,  Loss: 33.3468,  Time: 78.9261 seconds
+Epoch 782/2000,  Loss: 34.1827,  Time: 78.9907 seconds
+Epoch 783/2000,  Loss: 31.9165,  Time: 78.9706 seconds
+Epoch 784/2000,  Loss: 29.2030,  Time: 79.0589 seconds
+Epoch 785/2000,  Loss: 29.4638,  Time: 78.9098 seconds
+Epoch 786/2000,  Loss: 29.3892,  Time: 78.9152 seconds
+Epoch 787/2000,  Loss: 29.2440,  Time: 78.8704 seconds
+Epoch 788/2000,  Loss: 30.3192,  Time: 78.7524 seconds
+Epoch 789/2000,  Loss: 30.8960,  Time: 78.9642 seconds
+Epoch 790/2000,  Loss: 30.6877,  Time: 78.8756 seconds
+SROCC: 0.9110508410631711, KROCC: 0.7457411958633818, PLCC: 0.921454238833298, RMSE: 8.597314834594727
+
+Epoch 791/2000,  Loss: 29.7604,  Time: 78.7548 seconds
+Epoch 792/2000,  Loss: 30.0620,  Time: 78.8320 seconds
+Epoch 793/2000,  Loss: 29.8599,  Time: 78.9395 seconds
+Epoch 794/2000,  Loss: 29.0791,  Time: 79.3614 seconds
+Epoch 795/2000,  Loss: 30.8255,  Time: 78.8175 seconds
+Epoch 796/2000,  Loss: 30.2613,  Time: 78.8871 seconds
+Epoch 797/2000,  Loss: 30.5130,  Time: 78.8617 seconds
+Epoch 798/2000,  Loss: 28.6109,  Time: 78.8383 seconds
+Epoch 799/2000,  Loss: 28.8769,  Time: 78.8232 seconds
+Epoch 800/2000,  Loss: 28.8124,  Time: 78.8203 seconds
+SROCC: 0.9103126082591432, KROCC: 0.7391637365910027, PLCC: 0.9181922253778159, RMSE: 9.360529899597168
+
+Epoch 801/2000,  Loss: 29.8065,  Time: 79.0967 seconds
+Epoch 802/2000,  Loss: 29.0759,  Time: 78.9403 seconds
+Epoch 803/2000,  Loss: 27.2357,  Time: 78.7940 seconds
+Epoch 804/2000,  Loss: 30.1093,  Time: 78.8344 seconds
+Epoch 805/2000,  Loss: 29.2264,  Time: 78.7717 seconds
+Epoch 806/2000,  Loss: 29.5208,  Time: 79.0836 seconds
+Epoch 807/2000,  Loss: 29.4927,  Time: 78.9285 seconds
+Epoch 808/2000,  Loss: 31.2527,  Time: 79.0157 seconds
+Epoch 809/2000,  Loss: 29.9997,  Time: 79.4762 seconds
+Epoch 810/2000,  Loss: 28.2733,  Time: 79.6372 seconds
+SROCC: 0.9146686538118289, KROCC: 0.7473072575949007, PLCC: 0.9218730933569556, RMSE: 8.812213897705078
+
+Epoch 811/2000,  Loss: 28.1517,  Time: 79.6336 seconds
+Epoch 812/2000,  Loss: 31.0973,  Time: 79.4133 seconds
+Epoch 813/2000,  Loss: 29.9153,  Time: 79.5069 seconds
+Epoch 814/2000,  Loss: 31.3456,  Time: 79.5000 seconds
+Epoch 815/2000,  Loss: 29.6957,  Time: 79.5420 seconds
+Epoch 816/2000,  Loss: 29.4111,  Time: 79.5075 seconds
+Epoch 817/2000,  Loss: 29.3085,  Time: 79.4767 seconds
+Epoch 818/2000,  Loss: 30.5591,  Time: 79.1576 seconds
+Epoch 819/2000,  Loss: 27.1134,  Time: 79.2227 seconds
+Epoch 820/2000,  Loss: 29.9026,  Time: 78.9057 seconds
+SROCC: 0.9076032770496525, KROCC: 0.7408864044956734, PLCC: 0.9171310040125596, RMSE: 8.773767471313477
+
+Epoch 821/2000,  Loss: 27.6856,  Time: 78.9492 seconds
+Epoch 822/2000,  Loss: 26.5300,  Time: 78.9395 seconds
+Epoch 823/2000,  Loss: 29.1478,  Time: 78.9355 seconds
+Epoch 824/2000,  Loss: 30.5573,  Time: 79.1923 seconds
+Epoch 825/2000,  Loss: 30.9605,  Time: 79.1068 seconds
+Epoch 826/2000,  Loss: 30.1756,  Time: 78.9546 seconds
+Epoch 827/2000,  Loss: 28.9245,  Time: 78.9710 seconds
+Epoch 828/2000,  Loss: 28.1917,  Time: 78.9597 seconds
+Epoch 829/2000,  Loss: 27.6666,  Time: 80.7394 seconds
+Epoch 830/2000,  Loss: 29.2938,  Time: 81.7282 seconds
+SROCC: 0.907099855120603, KROCC: 0.7362056199870225, PLCC: 0.9176998910502465, RMSE: 8.806770324707031
+
+Epoch 831/2000,  Loss: 28.5212,  Time: 79.7288 seconds
+Epoch 832/2000,  Loss: 28.1691,  Time: 79.6947 seconds
+Epoch 833/2000,  Loss: 25.9393,  Time: 79.2217 seconds
+Epoch 834/2000,  Loss: 26.5344,  Time: 79.6705 seconds
+Epoch 835/2000,  Loss: 27.6106,  Time: 79.9202 seconds
+Epoch 836/2000,  Loss: 28.3685,  Time: 79.7246 seconds
+Epoch 837/2000,  Loss: 27.2354,  Time: 79.8340 seconds
+Epoch 838/2000,  Loss: 30.1583,  Time: 79.0055 seconds
+Epoch 839/2000,  Loss: 28.6807,  Time: 79.0951 seconds
+Epoch 840/2000,  Loss: 27.8175,  Time: 78.9453 seconds
+SROCC: 0.9059605774949854, KROCC: 0.7377542810326356, PLCC: 0.914471874715843, RMSE: 8.931032180786133
+
+Epoch 841/2000,  Loss: 29.2332,  Time: 79.1796 seconds
+Epoch 842/2000,  Loss: 31.5726,  Time: 79.1143 seconds
+Epoch 843/2000,  Loss: 27.5388,  Time: 78.9525 seconds
+Epoch 844/2000,  Loss: 28.9255,  Time: 78.9427 seconds
+Epoch 845/2000,  Loss: 28.1058,  Time: 78.8327 seconds
+Epoch 846/2000,  Loss: 30.3056,  Time: 79.0087 seconds
+Epoch 847/2000,  Loss: 29.1333,  Time: 79.8631 seconds
+Epoch 848/2000,  Loss: 28.6897,  Time: 79.3411 seconds
+Epoch 849/2000,  Loss: 26.9201,  Time: 79.2912 seconds
+Epoch 850/2000,  Loss: 29.9558,  Time: 83.0655 seconds
+SROCC: 0.9084164344882331, KROCC: 0.7383111029816201, PLCC: 0.9160809152150209, RMSE: 9.024303436279297
+
+Epoch 851/2000,  Loss: 29.2731,  Time: 81.9648 seconds
+Epoch 852/2000,  Loss: 29.8652,  Time: 79.7222 seconds
+Epoch 853/2000,  Loss: 27.6883,  Time: 79.6472 seconds
+Epoch 854/2000,  Loss: 26.6225,  Time: 79.5531 seconds
+Epoch 855/2000,  Loss: 33.4693,  Time: 79.4766 seconds
+Epoch 856/2000,  Loss: 27.0791,  Time: 79.5392 seconds
+Epoch 857/2000,  Loss: 26.0018,  Time: 79.4836 seconds
+Epoch 858/2000,  Loss: 27.2328,  Time: 79.2543 seconds
+Epoch 859/2000,  Loss: 26.5096,  Time: 79.1075 seconds
+Epoch 860/2000,  Loss: 27.5786,  Time: 78.9110 seconds
+SROCC: 0.9059547180738906, KROCC: 0.7391811372769084, PLCC: 0.9166411223793003, RMSE: 9.06920337677002
+
+Epoch 861/2000,  Loss: 28.1523,  Time: 79.1334 seconds
+Epoch 862/2000,  Loss: 29.0346,  Time: 78.8655 seconds
+Epoch 863/2000,  Loss: 27.4214,  Time: 78.8714 seconds
+Epoch 864/2000,  Loss: 26.7666,  Time: 79.0115 seconds
+Epoch 865/2000,  Loss: 26.0885,  Time: 78.9290 seconds
+Epoch 866/2000,  Loss: 25.6047,  Time: 78.9013 seconds
+Epoch 867/2000,  Loss: 26.0903,  Time: 79.1881 seconds
+Epoch 868/2000,  Loss: 26.8480,  Time: 79.0532 seconds
+Epoch 869/2000,  Loss: 27.0045,  Time: 79.4893 seconds
+Epoch 870/2000,  Loss: 28.0472,  Time: 79.8612 seconds
+SROCC: 0.9100252253560099, KROCC: 0.7386765173856412, PLCC: 0.9171392492944067, RMSE: 8.8499116897583
+
+Epoch 871/2000,  Loss: 26.2332,  Time: 79.6841 seconds
+Epoch 872/2000,  Loss: 26.7989,  Time: 79.4961 seconds
+Epoch 873/2000,  Loss: 25.3689,  Time: 79.4864 seconds
+Epoch 874/2000,  Loss: 25.2520,  Time: 79.6784 seconds
+Epoch 875/2000,  Loss: 27.8538,  Time: 79.6153 seconds
+Epoch 876/2000,  Loss: 26.5635,  Time: 79.4381 seconds
+Epoch 877/2000,  Loss: 26.2089,  Time: 79.7326 seconds
+Epoch 878/2000,  Loss: 26.3414,  Time: 79.3317 seconds
+Epoch 879/2000,  Loss: 26.9943,  Time: 79.0995 seconds
+Epoch 880/2000,  Loss: 27.0205,  Time: 78.7173 seconds
+SROCC: 0.9050120023244391, KROCC: 0.7386417160138297, PLCC: 0.913997873440284, RMSE: 8.944104194641113
+
+Epoch 881/2000,  Loss: 27.7121,  Time: 78.7533 seconds
+Epoch 882/2000,  Loss: 27.4521,  Time: 78.6718 seconds
+Epoch 883/2000,  Loss: 27.3315,  Time: 78.7306 seconds
+Epoch 884/2000,  Loss: 26.1076,  Time: 78.6729 seconds
+Epoch 885/2000,  Loss: 25.8267,  Time: 79.0176 seconds
+Epoch 886/2000,  Loss: 27.8637,  Time: 78.6413 seconds
+Epoch 887/2000,  Loss: 27.7853,  Time: 78.6137 seconds
+Epoch 888/2000,  Loss: 28.2161,  Time: 79.3368 seconds
+Epoch 889/2000,  Loss: 26.8917,  Time: 79.7420 seconds
+Epoch 890/2000,  Loss: 27.4573,  Time: 79.6349 seconds
+SROCC: 0.9003289685223319, KROCC: 0.7342567431655768, PLCC: 0.9099575173997765, RMSE: 9.145777702331543
+
+Epoch 891/2000,  Loss: 26.4489,  Time: 80.0011 seconds
+Epoch 892/2000,  Loss: 25.3804,  Time: 79.8426 seconds
+Epoch 893/2000,  Loss: 26.2563,  Time: 79.8922 seconds
+Epoch 894/2000,  Loss: 25.2778,  Time: 79.6828 seconds
+Epoch 895/2000,  Loss: 27.4451,  Time: 79.7323 seconds
+Epoch 896/2000,  Loss: 28.8122,  Time: 79.9383 seconds
+Epoch 897/2000,  Loss: 25.5502,  Time: 80.0587 seconds
+Epoch 898/2000,  Loss: 24.8347,  Time: 79.2062 seconds
+Epoch 899/2000,  Loss: 26.4480,  Time: 78.9601 seconds
+Epoch 900/2000,  Loss: 26.9184,  Time: 78.9072 seconds
+SROCC: 0.9109974552265309, KROCC: 0.7427656785734961, PLCC: 0.919619917358723, RMSE: 8.605452537536621
+
+Epoch 901/2000,  Loss: 24.3305,  Time: 79.1343 seconds
+Epoch 902/2000,  Loss: 27.1829,  Time: 78.8602 seconds
+Epoch 903/2000,  Loss: 26.9066,  Time: 78.8407 seconds
+Epoch 904/2000,  Loss: 26.4864,  Time: 78.8873 seconds
+Epoch 905/2000,  Loss: 25.8952,  Time: 79.0232 seconds
+Epoch 906/2000,  Loss: 24.4643,  Time: 78.9352 seconds
+Epoch 907/2000,  Loss: 25.6542,  Time: 78.9419 seconds
+Epoch 908/2000,  Loss: 24.7741,  Time: 79.1600 seconds
+Epoch 909/2000,  Loss: 25.0138,  Time: 79.6061 seconds
+Epoch 910/2000,  Loss: 24.7587,  Time: 79.6630 seconds
+SROCC: 0.9068532168956372, KROCC: 0.7398249626554216, PLCC: 0.9166473496360863, RMSE: 8.860730171203613
+
+Epoch 911/2000,  Loss: 25.5725,  Time: 79.6272 seconds
+Epoch 912/2000,  Loss: 24.7954,  Time: 79.8747 seconds
+Epoch 913/2000,  Loss: 25.0172,  Time: 79.4907 seconds
+Epoch 914/2000,  Loss: 26.4791,  Time: 79.6122 seconds
+Epoch 915/2000,  Loss: 25.3754,  Time: 79.6480 seconds
+Epoch 916/2000,  Loss: 26.2817,  Time: 79.5733 seconds
+Epoch 917/2000,  Loss: 25.1175,  Time: 79.7276 seconds
+Epoch 918/2000,  Loss: 24.4784,  Time: 79.5692 seconds
+Epoch 919/2000,  Loss: 27.8982,  Time: 79.2185 seconds
+Epoch 920/2000,  Loss: 26.3888,  Time: 79.1560 seconds
+SROCC: 0.9050511193856358, KROCC: 0.7360142124420591, PLCC: 0.9153317237261634, RMSE: 8.823387145996094
+
+Epoch 921/2000,  Loss: 26.0964,  Time: 79.1796 seconds
+Epoch 922/2000,  Loss: 23.6735,  Time: 79.1305 seconds
+Epoch 923/2000,  Loss: 24.2341,  Time: 79.1529 seconds
+Epoch 924/2000,  Loss: 25.3911,  Time: 79.1726 seconds
+Epoch 925/2000,  Loss: 24.3362,  Time: 79.2542 seconds
+Epoch 926/2000,  Loss: 22.4599,  Time: 78.9443 seconds
+Epoch 927/2000,  Loss: 24.9344,  Time: 79.0502 seconds
+Epoch 928/2000,  Loss: 25.5258,  Time: 78.9906 seconds
+Epoch 929/2000,  Loss: 26.3555,  Time: 78.9037 seconds
+Epoch 930/2000,  Loss: 24.7614,  Time: 78.9047 seconds
+SROCC: 0.9129940529645354, KROCC: 0.7475508671975815, PLCC: 0.9229170263629825, RMSE: 8.512554168701172
+
+Epoch 931/2000,  Loss: 24.6173,  Time: 79.0126 seconds
+Epoch 932/2000,  Loss: 26.3058,  Time: 78.9200 seconds
+Epoch 933/2000,  Loss: 23.7626,  Time: 78.8777 seconds
+Epoch 934/2000,  Loss: 25.9747,  Time: 78.8868 seconds
+Epoch 935/2000,  Loss: 24.0866,  Time: 78.7675 seconds
+Epoch 936/2000,  Loss: 25.8634,  Time: 78.8545 seconds
+Epoch 937/2000,  Loss: 24.6864,  Time: 82.3219 seconds
+Epoch 938/2000,  Loss: 24.9216,  Time: 78.9100 seconds
+Epoch 939/2000,  Loss: 23.3967,  Time: 78.9423 seconds
+Epoch 940/2000,  Loss: 24.6135,  Time: 78.8761 seconds
+SROCC: 0.9121335861260053, KROCC: 0.744766757452659, PLCC: 0.9231065059106754, RMSE: 8.50028133392334
+
+Epoch 941/2000,  Loss: 24.1021,  Time: 78.9102 seconds
+Epoch 942/2000,  Loss: 25.2068,  Time: 79.2392 seconds
+Epoch 943/2000,  Loss: 24.5430,  Time: 79.0502 seconds
+Epoch 944/2000,  Loss: 21.8801,  Time: 78.8972 seconds
+Epoch 945/2000,  Loss: 24.5843,  Time: 79.0738 seconds
+Epoch 946/2000,  Loss: 25.2164,  Time: 78.8664 seconds
+Epoch 947/2000,  Loss: 22.1606,  Time: 79.4763 seconds
+Epoch 948/2000,  Loss: 26.3582,  Time: 79.2138 seconds
+Epoch 949/2000,  Loss: 24.8099,  Time: 79.1739 seconds
+Epoch 950/2000,  Loss: 25.7086,  Time: 79.3487 seconds
+SROCC: 0.9102180979670424, KROCC: 0.7425220689708153, PLCC: 0.9204884166691071, RMSE: 8.737401962280273
+
+Epoch 951/2000,  Loss: 23.7555,  Time: 78.9177 seconds
+Epoch 952/2000,  Loss: 25.3717,  Time: 79.1567 seconds
+Epoch 953/2000,  Loss: 25.9976,  Time: 78.9006 seconds
+Epoch 954/2000,  Loss: 23.7813,  Time: 78.8391 seconds
+Epoch 955/2000,  Loss: 23.9080,  Time: 78.9883 seconds
+Epoch 956/2000,  Loss: 25.2324,  Time: 78.9269 seconds
+Epoch 957/2000,  Loss: 24.3887,  Time: 78.8453 seconds
+Epoch 958/2000,  Loss: 24.9263,  Time: 78.8485 seconds
+Epoch 959/2000,  Loss: 22.0839,  Time: 78.8737 seconds
+Epoch 960/2000,  Loss: 23.6489,  Time: 78.8363 seconds
+SROCC: 0.9067505685186825, KROCC: 0.74262647308625, PLCC: 0.9168775427963113, RMSE: 8.914549827575684
+
+Epoch 961/2000,  Loss: 25.8288,  Time: 78.9594 seconds
+Epoch 962/2000,  Loss: 25.5942,  Time: 78.8829 seconds
+Epoch 963/2000,  Loss: 24.0592,  Time: 78.8818 seconds
+Epoch 964/2000,  Loss: 23.7672,  Time: 78.9141 seconds
+Epoch 965/2000,  Loss: 24.8975,  Time: 79.2214 seconds
+Epoch 966/2000,  Loss: 24.1670,  Time: 78.8787 seconds
+Epoch 967/2000,  Loss: 24.8860,  Time: 78.8568 seconds
+Epoch 968/2000,  Loss: 24.5442,  Time: 78.8852 seconds
+Epoch 969/2000,  Loss: 22.7057,  Time: 78.9283 seconds
+Epoch 970/2000,  Loss: 23.8840,  Time: 78.8310 seconds
+SROCC: 0.9100422068264047, KROCC: 0.7422436579963231, PLCC: 0.9196271693475777, RMSE: 8.665696144104004
+
+Epoch 971/2000,  Loss: 23.2022,  Time: 78.9066 seconds
+Epoch 972/2000,  Loss: 24.3602,  Time: 78.8633 seconds
+Epoch 973/2000,  Loss: 24.0690,  Time: 78.7941 seconds
+Epoch 974/2000,  Loss: 23.1178,  Time: 79.0838 seconds
+Epoch 975/2000,  Loss: 24.2208,  Time: 78.8459 seconds
+Epoch 976/2000,  Loss: 23.4145,  Time: 79.1511 seconds
+Epoch 977/2000,  Loss: 25.7354,  Time: 79.4199 seconds
+Epoch 978/2000,  Loss: 24.0026,  Time: 79.0905 seconds
+Epoch 979/2000,  Loss: 22.7996,  Time: 78.9004 seconds
+Epoch 980/2000,  Loss: 22.5629,  Time: 78.8329 seconds
+SROCC: 0.9123081751730663, KROCC: 0.7476204699412045, PLCC: 0.9203006257205039, RMSE: 8.59614372253418
+
+Epoch 981/2000,  Loss: 22.7922,  Time: 78.8861 seconds
+Epoch 982/2000,  Loss: 25.0169,  Time: 78.9269 seconds
+Epoch 983/2000,  Loss: 24.5465,  Time: 78.8605 seconds
+Epoch 984/2000,  Loss: 23.2196,  Time: 78.9951 seconds
+Epoch 985/2000,  Loss: 22.6175,  Time: 79.0459 seconds
+Epoch 986/2000,  Loss: 24.8960,  Time: 78.8772 seconds
+Epoch 987/2000,  Loss: 24.6769,  Time: 78.8647 seconds
+Epoch 988/2000,  Loss: 25.2783,  Time: 78.8835 seconds
+Epoch 989/2000,  Loss: 23.3762,  Time: 78.8434 seconds
+Epoch 990/2000,  Loss: 23.8508,  Time: 78.8893 seconds
+SROCC: 0.9049769543056693, KROCC: 0.7322034622286965, PLCC: 0.915249712947982, RMSE: 8.871225357055664
+
+Epoch 991/2000,  Loss: 22.1879,  Time: 79.0451 seconds
+Epoch 992/2000,  Loss: 23.6227,  Time: 79.0033 seconds
+Epoch 993/2000,  Loss: 23.7691,  Time: 78.9214 seconds
+Epoch 994/2000,  Loss: 22.7987,  Time: 78.9189 seconds
+Epoch 995/2000,  Loss: 24.1105,  Time: 79.0612 seconds
+Epoch 996/2000,  Loss: 24.4210,  Time: 79.4746 seconds
+Epoch 997/2000,  Loss: 24.8118,  Time: 78.6878 seconds
+Epoch 998/2000,  Loss: 23.2939,  Time: 78.5801 seconds
+Epoch 999/2000,  Loss: 21.8479,  Time: 78.7683 seconds
+Epoch 1000/2000,  Loss: 22.3585,  Time: 79.1719 seconds
+SROCC: 0.9096512532300333, KROCC: 0.7417912401627732, PLCC: 0.9189059726909794, RMSE: 8.725443840026855
+
+Epoch 1001/2000,  Loss: 22.9424,  Time: 79.0705 seconds
+Epoch 1002/2000,  Loss: 22.0528,  Time: 78.6742 seconds
+Epoch 1003/2000,  Loss: 23.7815,  Time: 78.6301 seconds
+Epoch 1004/2000,  Loss: 22.5781,  Time: 78.6507 seconds
+Epoch 1005/2000,  Loss: 23.1809,  Time: 79.1679 seconds
+Epoch 1006/2000,  Loss: 23.3379,  Time: 79.4076 seconds
+Epoch 1007/2000,  Loss: 23.6658,  Time: 79.1131 seconds
+Epoch 1008/2000,  Loss: 22.7735,  Time: 78.8941 seconds
+Epoch 1009/2000,  Loss: 22.3728,  Time: 78.8747 seconds
+Epoch 1010/2000,  Loss: 22.3261,  Time: 78.8761 seconds
+SROCC: 0.911383580225889, KROCC: 0.7428526820030249, PLCC: 0.918438925020221, RMSE: 8.881790161132812
+
+Epoch 1011/2000,  Loss: 21.4682,  Time: 78.8718 seconds
+Epoch 1012/2000,  Loss: 21.3187,  Time: 78.8811 seconds
+Epoch 1013/2000,  Loss: 21.1760,  Time: 78.8750 seconds
+Epoch 1014/2000,  Loss: 22.0956,  Time: 78.8917 seconds
+Epoch 1015/2000,  Loss: 21.2019,  Time: 78.9596 seconds
+Epoch 1016/2000,  Loss: 22.2862,  Time: 78.8792 seconds
+Epoch 1017/2000,  Loss: 25.0865,  Time: 78.9749 seconds
+Epoch 1018/2000,  Loss: 22.5017,  Time: 78.8725 seconds
+Epoch 1019/2000,  Loss: 21.9999,  Time: 78.9249 seconds
+Epoch 1020/2000,  Loss: 20.9395,  Time: 78.7646 seconds
+SROCC: 0.9145529302452097, KROCC: 0.7502131721411636, PLCC: 0.9237885391379911, RMSE: 8.577460289001465
+
+Epoch 1021/2000,  Loss: 23.0791,  Time: 78.8096 seconds
+Epoch 1022/2000,  Loss: 22.7796,  Time: 78.9205 seconds
+Epoch 1023/2000,  Loss: 23.5765,  Time: 78.8749 seconds
+Epoch 1024/2000,  Loss: 24.2951,  Time: 78.8486 seconds
+Epoch 1025/2000,  Loss: 20.8294,  Time: 78.7562 seconds
+Epoch 1026/2000,  Loss: 22.3706,  Time: 78.8276 seconds
+Epoch 1027/2000,  Loss: 23.1001,  Time: 78.8780 seconds
+Epoch 1028/2000,  Loss: 22.3274,  Time: 78.8423 seconds
+Epoch 1029/2000,  Loss: 22.0857,  Time: 78.8269 seconds
+Epoch 1030/2000,  Loss: 22.5531,  Time: 78.8685 seconds
+SROCC: 0.9137582733861962, KROCC: 0.7470462473063143, PLCC: 0.9224844227379891, RMSE: 8.785123825073242
+
+Epoch 1031/2000,  Loss: 23.5198,  Time: 79.0046 seconds
+Epoch 1032/2000,  Loss: 23.0307,  Time: 78.9940 seconds
+Epoch 1033/2000,  Loss: 21.1325,  Time: 78.9142 seconds
+Epoch 1034/2000,  Loss: 21.5316,  Time: 78.8440 seconds
+Epoch 1035/2000,  Loss: 21.6814,  Time: 78.9965 seconds
+Epoch 1036/2000,  Loss: 20.8230,  Time: 78.9397 seconds
+Epoch 1037/2000,  Loss: 21.4792,  Time: 78.8249 seconds
+Epoch 1038/2000,  Loss: 22.3560,  Time: 78.8407 seconds
+Epoch 1039/2000,  Loss: 21.0810,  Time: 78.8883 seconds
+Epoch 1040/2000,  Loss: 20.3345,  Time: 79.2128 seconds
+SROCC: 0.8915333264124625, KROCC: 0.7242687494556675, PLCC: 0.908450299923287, RMSE: 9.256003379821777
+
+Epoch 1041/2000,  Loss: 20.9575,  Time: 79.3600 seconds
+Epoch 1042/2000,  Loss: 21.1298,  Time: 78.8521 seconds
+Epoch 1043/2000,  Loss: 24.0439,  Time: 80.4945 seconds
+Epoch 1044/2000,  Loss: 23.4794,  Time: 78.8469 seconds
+Epoch 1045/2000,  Loss: 24.0122,  Time: 78.8267 seconds
+Epoch 1046/2000,  Loss: 23.1765,  Time: 78.8386 seconds
+Epoch 1047/2000,  Loss: 24.2185,  Time: 78.8632 seconds
+Epoch 1048/2000,  Loss: 22.2966,  Time: 78.7945 seconds
+Epoch 1049/2000,  Loss: 22.0293,  Time: 78.8933 seconds
+Epoch 1050/2000,  Loss: 21.4196,  Time: 78.8348 seconds
+SROCC: 0.9071580153003574, KROCC: 0.7374584693722376, PLCC: 0.9171019827814804, RMSE: 8.944474220275879
+
+Epoch 1051/2000,  Loss: 21.8971,  Time: 78.8153 seconds
+Epoch 1052/2000,  Loss: 21.1452,  Time: 78.9095 seconds
+Epoch 1053/2000,  Loss: 21.4086,  Time: 78.9003 seconds
+Epoch 1054/2000,  Loss: 20.2192,  Time: 78.8173 seconds
+Epoch 1055/2000,  Loss: 21.6226,  Time: 78.8374 seconds
+Epoch 1056/2000,  Loss: 22.8268,  Time: 79.1339 seconds
+Epoch 1057/2000,  Loss: 20.1755,  Time: 78.9258 seconds
+Epoch 1058/2000,  Loss: 21.3124,  Time: 79.1521 seconds
+Epoch 1059/2000,  Loss: 22.4054,  Time: 79.0304 seconds
+Epoch 1060/2000,  Loss: 19.9881,  Time: 78.8501 seconds
+SROCC: 0.9062676003095657, KROCC: 0.7381370961225625, PLCC: 0.9161630022503156, RMSE: 8.851125717163086
+
+Epoch 1061/2000,  Loss: 21.7927,  Time: 79.2906 seconds
+Epoch 1062/2000,  Loss: 20.3666,  Time: 79.2599 seconds
+Epoch 1063/2000,  Loss: 20.6304,  Time: 79.1501 seconds
+Epoch 1064/2000,  Loss: 22.0374,  Time: 79.0525 seconds
+Epoch 1065/2000,  Loss: 20.4114,  Time: 79.0986 seconds
+Epoch 1066/2000,  Loss: 20.6294,  Time: 79.0833 seconds
+Epoch 1067/2000,  Loss: 20.1773,  Time: 78.8508 seconds
+Epoch 1068/2000,  Loss: 22.2671,  Time: 78.8051 seconds
+Epoch 1069/2000,  Loss: 21.9989,  Time: 78.8440 seconds
+Epoch 1070/2000,  Loss: 20.3286,  Time: 78.8909 seconds
+SROCC: 0.909970537425793, KROCC: 0.7427134765157787, PLCC: 0.9195412896650206, RMSE: 8.668996810913086
+
+Epoch 1071/2000,  Loss: 18.7836,  Time: 78.8233 seconds
+Epoch 1072/2000,  Loss: 21.5322,  Time: 78.9717 seconds
+Epoch 1073/2000,  Loss: 20.2044,  Time: 79.1033 seconds
+Epoch 1074/2000,  Loss: 21.1912,  Time: 78.8212 seconds
+Epoch 1075/2000,  Loss: 21.4246,  Time: 78.8800 seconds
+Epoch 1076/2000,  Loss: 20.6794,  Time: 79.0070 seconds
+Epoch 1077/2000,  Loss: 20.6342,  Time: 79.3303 seconds
+Epoch 1078/2000,  Loss: 22.4620,  Time: 78.7876 seconds
+Epoch 1079/2000,  Loss: 21.6668,  Time: 79.2353 seconds
+Epoch 1080/2000,  Loss: 22.3096,  Time: 78.8935 seconds
+SROCC: 0.914185848364409, KROCC: 0.7481424905183774, PLCC: 0.9237348111448009, RMSE: 8.613789558410645
+
+Epoch 1081/2000,  Loss: 19.9484,  Time: 79.3298 seconds
+Epoch 1082/2000,  Loss: 19.3038,  Time: 78.9105 seconds
+Epoch 1083/2000,  Loss: 17.7457,  Time: 78.8455 seconds
+Epoch 1084/2000,  Loss: 20.1763,  Time: 78.8549 seconds
+Epoch 1085/2000,  Loss: 21.0465,  Time: 78.8494 seconds
+Epoch 1086/2000,  Loss: 21.0277,  Time: 78.7873 seconds
+Epoch 1087/2000,  Loss: 20.8248,  Time: 78.8372 seconds
+Epoch 1088/2000,  Loss: 19.9776,  Time: 78.8076 seconds
+Epoch 1089/2000,  Loss: 19.6850,  Time: 78.7439 seconds
+Epoch 1090/2000,  Loss: 19.5021,  Time: 79.1260 seconds
+SROCC: 0.9019853400595532, KROCC: 0.7324818732031887, PLCC: 0.9139232641037204, RMSE: 8.906850814819336
+
+Epoch 1091/2000,  Loss: 22.0947,  Time: 78.8015 seconds
+Epoch 1092/2000,  Loss: 21.4704,  Time: 78.8724 seconds
+Epoch 1093/2000,  Loss: 21.8682,  Time: 78.8442 seconds
+Epoch 1094/2000,  Loss: 18.7649,  Time: 78.8397 seconds
+Epoch 1095/2000,  Loss: 21.0473,  Time: 78.7913 seconds
+Epoch 1096/2000,  Loss: 19.5802,  Time: 78.7524 seconds
+Epoch 1097/2000,  Loss: 20.5312,  Time: 78.7986 seconds
+Epoch 1098/2000,  Loss: 20.0226,  Time: 78.7947 seconds
+Epoch 1099/2000,  Loss: 19.8243,  Time: 78.7421 seconds
+Epoch 1100/2000,  Loss: 20.1392,  Time: 78.8064 seconds
+SROCC: 0.9049565005857368, KROCC: 0.7369712501668761, PLCC: 0.9152321097320516, RMSE: 8.8262357711792
+
+Epoch 1101/2000,  Loss: 21.3592,  Time: 79.0656 seconds
+Epoch 1102/2000,  Loss: 19.2877,  Time: 78.8276 seconds
+Epoch 1103/2000,  Loss: 19.2283,  Time: 78.8731 seconds
+Epoch 1104/2000,  Loss: 19.6875,  Time: 78.9133 seconds
+Epoch 1105/2000,  Loss: 21.5303,  Time: 78.8949 seconds
+Epoch 1106/2000,  Loss: 18.7759,  Time: 78.8688 seconds
+Epoch 1107/2000,  Loss: 21.0468,  Time: 78.8747 seconds
+Epoch 1108/2000,  Loss: 19.3826,  Time: 78.8533 seconds
+Epoch 1109/2000,  Loss: 18.7855,  Time: 78.8084 seconds
+Epoch 1110/2000,  Loss: 20.6198,  Time: 78.8245 seconds
+SROCC: 0.9155213080888998, KROCC: 0.748699312467362, PLCC: 0.9254071103516952, RMSE: 8.438431739807129
+
+Epoch 1111/2000,  Loss: 20.2697,  Time: 78.9450 seconds
+Epoch 1112/2000,  Loss: 21.1047,  Time: 78.9488 seconds
+Epoch 1113/2000,  Loss: 19.9638,  Time: 78.8647 seconds
+Epoch 1114/2000,  Loss: 20.5790,  Time: 78.8030 seconds
+Epoch 1115/2000,  Loss: 22.4339,  Time: 78.7845 seconds
+Epoch 1116/2000,  Loss: 20.1454,  Time: 78.8383 seconds
+Epoch 1117/2000,  Loss: 20.4098,  Time: 78.8814 seconds
+Epoch 1118/2000,  Loss: 19.2043,  Time: 78.7864 seconds
+Epoch 1119/2000,  Loss: 19.8598,  Time: 78.9488 seconds
+Epoch 1120/2000,  Loss: 19.8904,  Time: 78.7872 seconds
+SROCC: 0.9080013379067959, KROCC: 0.7381892981802798, PLCC: 0.9167105473759498, RMSE: 8.90355396270752
+
+Epoch 1121/2000,  Loss: 20.7748,  Time: 78.9411 seconds
+Epoch 1122/2000,  Loss: 19.2758,  Time: 78.8501 seconds
+Epoch 1123/2000,  Loss: 20.4955,  Time: 78.7730 seconds
+Epoch 1124/2000,  Loss: 19.6156,  Time: 78.7681 seconds
+Epoch 1125/2000,  Loss: 20.3850,  Time: 78.8414 seconds
+Epoch 1126/2000,  Loss: 20.7031,  Time: 78.7889 seconds
+Epoch 1127/2000,  Loss: 20.4337,  Time: 78.7977 seconds
+Epoch 1128/2000,  Loss: 18.6701,  Time: 78.8558 seconds
+Epoch 1129/2000,  Loss: 19.0259,  Time: 79.0210 seconds
+Epoch 1130/2000,  Loss: 18.3646,  Time: 78.7678 seconds
+SROCC: 0.9122043332103333, KROCC: 0.7432006957211401, PLCC: 0.9214510226563564, RMSE: 8.80717945098877
+
+Epoch 1131/2000,  Loss: 19.3618,  Time: 78.8934 seconds
+Epoch 1132/2000,  Loss: 19.1776,  Time: 78.8338 seconds
+Epoch 1133/2000,  Loss: 20.7779,  Time: 78.8750 seconds
+Epoch 1134/2000,  Loss: 20.5806,  Time: 78.8137 seconds
+Epoch 1135/2000,  Loss: 19.7463,  Time: 79.1303 seconds
+Epoch 1136/2000,  Loss: 19.1622,  Time: 79.0239 seconds
+Epoch 1137/2000,  Loss: 18.8237,  Time: 78.9476 seconds
+Epoch 1138/2000,  Loss: 19.2839,  Time: 78.8456 seconds
+Epoch 1139/2000,  Loss: 20.2612,  Time: 78.8894 seconds
+Epoch 1140/2000,  Loss: 18.2682,  Time: 79.0704 seconds
+SROCC: 0.9154545215392006, KROCC: 0.7472202541653719, PLCC: 0.9245361251069886, RMSE: 8.498795509338379
+
+Epoch 1141/2000,  Loss: 19.0329,  Time: 78.9768 seconds
+Epoch 1142/2000,  Loss: 17.6516,  Time: 79.3297 seconds
+Epoch 1143/2000,  Loss: 19.1938,  Time: 78.9402 seconds
+Epoch 1144/2000,  Loss: 19.5394,  Time: 78.8609 seconds
+Epoch 1145/2000,  Loss: 20.1565,  Time: 78.8587 seconds
+Epoch 1146/2000,  Loss: 21.2922,  Time: 78.7890 seconds
+Epoch 1147/2000,  Loss: 19.9132,  Time: 78.7776 seconds
+Epoch 1148/2000,  Loss: 19.1609,  Time: 78.9467 seconds
+Epoch 1149/2000,  Loss: 17.8516,  Time: 78.8253 seconds
+Epoch 1150/2000,  Loss: 18.1088,  Time: 78.8353 seconds
+SROCC: 0.911617360276786, KROCC: 0.7433399012083862, PLCC: 0.9224320928131219, RMSE: 8.565049171447754
+
+Epoch 1151/2000,  Loss: 19.3655,  Time: 78.8870 seconds
+Epoch 1152/2000,  Loss: 17.8871,  Time: 78.8211 seconds
+Epoch 1153/2000,  Loss: 18.4910,  Time: 78.9049 seconds
+Epoch 1154/2000,  Loss: 19.5020,  Time: 78.8370 seconds
+Epoch 1155/2000,  Loss: 19.7560,  Time: 78.8556 seconds
+Epoch 1156/2000,  Loss: 17.9188,  Time: 78.9078 seconds
+Epoch 1157/2000,  Loss: 20.6047,  Time: 78.8221 seconds
+Epoch 1158/2000,  Loss: 19.0749,  Time: 78.9710 seconds
+Epoch 1159/2000,  Loss: 18.7583,  Time: 78.7907 seconds
+Epoch 1160/2000,  Loss: 18.1513,  Time: 78.8297 seconds
+SROCC: 0.9067200235735319, KROCC: 0.7371800583977454, PLCC: 0.9165606796282795, RMSE: 8.795003890991211
+
+Epoch 1161/2000,  Loss: 18.8447,  Time: 78.9684 seconds
+Epoch 1162/2000,  Loss: 16.3060,  Time: 78.8448 seconds
+Epoch 1163/2000,  Loss: 17.6463,  Time: 79.0445 seconds
+Epoch 1164/2000,  Loss: 18.0208,  Time: 78.9741 seconds
+Epoch 1165/2000,  Loss: 17.8100,  Time: 78.7525 seconds
+Epoch 1166/2000,  Loss: 19.0235,  Time: 78.9098 seconds
+Epoch 1167/2000,  Loss: 18.8456,  Time: 78.9970 seconds
+Epoch 1168/2000,  Loss: 17.9517,  Time: 79.1489 seconds
+Epoch 1169/2000,  Loss: 18.1580,  Time: 78.9731 seconds
+Epoch 1170/2000,  Loss: 19.3433,  Time: 78.8897 seconds
+SROCC: 0.9081851501166913, KROCC: 0.7426090724003441, PLCC: 0.9205427131964661, RMSE: 8.79893970489502
+
+Epoch 1171/2000,  Loss: 18.0195,  Time: 78.9843 seconds
+Epoch 1172/2000,  Loss: 18.3111,  Time: 79.1705 seconds
+Epoch 1173/2000,  Loss: 21.5317,  Time: 78.9189 seconds
+Epoch 1174/2000,  Loss: 19.0311,  Time: 78.8227 seconds
+Epoch 1175/2000,  Loss: 17.7189,  Time: 78.8043 seconds
+Epoch 1176/2000,  Loss: 18.5241,  Time: 78.8087 seconds
+Epoch 1177/2000,  Loss: 18.3824,  Time: 78.8219 seconds
+Epoch 1178/2000,  Loss: 17.8271,  Time: 79.0810 seconds
+Epoch 1179/2000,  Loss: 17.8269,  Time: 78.9678 seconds
+Epoch 1180/2000,  Loss: 19.8630,  Time: 78.7510 seconds
+SROCC: 0.9045246938034001, KROCC: 0.7349353699159016, PLCC: 0.9141788152425411, RMSE: 9.03887939453125
+
+Epoch 1181/2000,  Loss: 19.1012,  Time: 78.4649 seconds
+Epoch 1182/2000,  Loss: 16.5095,  Time: 78.4498 seconds
+Epoch 1183/2000,  Loss: 18.5410,  Time: 78.4112 seconds
+Epoch 1184/2000,  Loss: 21.3722,  Time: 78.3905 seconds
+Epoch 1185/2000,  Loss: 20.2054,  Time: 78.4092 seconds
+Epoch 1186/2000,  Loss: 18.2457,  Time: 78.4361 seconds
+Epoch 1187/2000,  Loss: 18.7545,  Time: 78.4713 seconds
+Epoch 1188/2000,  Loss: 17.5474,  Time: 78.5499 seconds
+Epoch 1189/2000,  Loss: 17.7609,  Time: 78.4696 seconds
+Epoch 1190/2000,  Loss: 17.4693,  Time: 78.3780 seconds
+SROCC: 0.9088339182412276, KROCC: 0.7391115345332853, PLCC: 0.9195869832747422, RMSE: 8.873839378356934
+
+Epoch 1191/2000,  Loss: 18.2635,  Time: 78.6102 seconds
+Epoch 1192/2000,  Loss: 18.3173,  Time: 78.5362 seconds
+Epoch 1193/2000,  Loss: 19.1629,  Time: 78.4848 seconds
+Epoch 1194/2000,  Loss: 20.4359,  Time: 78.4562 seconds
+Epoch 1195/2000,  Loss: 18.1581,  Time: 78.5705 seconds
+Epoch 1196/2000,  Loss: 18.6088,  Time: 78.4740 seconds
+Epoch 1197/2000,  Loss: 19.7851,  Time: 78.5357 seconds
+Epoch 1198/2000,  Loss: 18.2051,  Time: 79.3126 seconds
+Epoch 1199/2000,  Loss: 17.5621,  Time: 79.0354 seconds
+Epoch 1200/2000,  Loss: 17.2626,  Time: 78.6087 seconds
+SROCC: 0.913649928349844, KROCC: 0.7453757814593609, PLCC: 0.9217335600245811, RMSE: 8.539117813110352
+
+Epoch 1201/2000,  Loss: 16.6176,  Time: 78.4788 seconds
+Epoch 1202/2000,  Loss: 18.2775,  Time: 78.4953 seconds
+Epoch 1203/2000,  Loss: 16.3458,  Time: 78.3521 seconds
+Epoch 1204/2000,  Loss: 17.3104,  Time: 78.4195 seconds
+Epoch 1205/2000,  Loss: 18.6319,  Time: 79.0229 seconds
+Epoch 1206/2000,  Loss: 17.5374,  Time: 78.7645 seconds
+Epoch 1207/2000,  Loss: 16.7317,  Time: 78.4031 seconds
+Epoch 1208/2000,  Loss: 16.8433,  Time: 78.4521 seconds
+Epoch 1209/2000,  Loss: 18.1464,  Time: 78.5134 seconds
+Epoch 1210/2000,  Loss: 18.0376,  Time: 78.4564 seconds
+SROCC: 0.911319506371141, KROCC: 0.7443491409909206, PLCC: 0.9213550798716282, RMSE: 8.552421569824219
+
+Epoch 1211/2000,  Loss: 18.6383,  Time: 78.5887 seconds
+Epoch 1212/2000,  Loss: 18.5355,  Time: 78.3811 seconds
+Epoch 1213/2000,  Loss: 16.8666,  Time: 78.4380 seconds
+Epoch 1214/2000,  Loss: 18.2261,  Time: 78.4611 seconds
+Epoch 1215/2000,  Loss: 16.9077,  Time: 78.3890 seconds
+Epoch 1216/2000,  Loss: 18.7933,  Time: 78.4274 seconds
+Epoch 1217/2000,  Loss: 16.5063,  Time: 78.4691 seconds
+Epoch 1218/2000,  Loss: 17.8276,  Time: 78.5761 seconds
+Epoch 1219/2000,  Loss: 17.6122,  Time: 78.7366 seconds
+Epoch 1220/2000,  Loss: 17.5205,  Time: 78.7931 seconds
+SROCC: 0.9060103283203909, KROCC: 0.736397027531986, PLCC: 0.9179892561018145, RMSE: 8.767426490783691
+
+Epoch 1221/2000,  Loss: 16.2577,  Time: 79.1459 seconds
+Epoch 1222/2000,  Loss: 18.5507,  Time: 79.0517 seconds
+Epoch 1223/2000,  Loss: 18.5732,  Time: 78.5721 seconds
+Epoch 1224/2000,  Loss: 16.5331,  Time: 78.6287 seconds
+Epoch 1225/2000,  Loss: 17.5155,  Time: 78.5571 seconds
+Epoch 1226/2000,  Loss: 17.4796,  Time: 78.4736 seconds
+Epoch 1227/2000,  Loss: 18.8900,  Time: 78.4908 seconds
+Epoch 1228/2000,  Loss: 16.5906,  Time: 78.6033 seconds
+Epoch 1229/2000,  Loss: 17.7222,  Time: 78.4659 seconds
+Epoch 1230/2000,  Loss: 16.4545,  Time: 78.4904 seconds
+SROCC: 0.908532971863338, KROCC: 0.7367798426219128, PLCC: 0.918335796392904, RMSE: 8.691295623779297
+
+Epoch 1231/2000,  Loss: 15.9051,  Time: 78.3576 seconds
+Epoch 1232/2000,  Loss: 17.3022,  Time: 78.3753 seconds
+Epoch 1233/2000,  Loss: 17.1482,  Time: 78.4396 seconds
+Epoch 1234/2000,  Loss: 17.1327,  Time: 78.3768 seconds
+Epoch 1235/2000,  Loss: 17.6484,  Time: 78.4540 seconds
+Epoch 1236/2000,  Loss: 18.5556,  Time: 79.1983 seconds
+Epoch 1237/2000,  Loss: 17.0226,  Time: 78.8100 seconds
+Epoch 1238/2000,  Loss: 17.5816,  Time: 78.6378 seconds
+Epoch 1239/2000,  Loss: 16.3493,  Time: 78.9974 seconds
+Epoch 1240/2000,  Loss: 16.6336,  Time: 78.7096 seconds
+SROCC: 0.9133618401460233, KROCC: 0.7450451684271513, PLCC: 0.9219117314371341, RMSE: 8.610657691955566
+
+Epoch 1241/2000,  Loss: 15.3630,  Time: 78.4437 seconds
+Epoch 1242/2000,  Loss: 17.1441,  Time: 78.6481 seconds
+Epoch 1243/2000,  Loss: 17.6167,  Time: 78.5305 seconds
+Epoch 1244/2000,  Loss: 16.8516,  Time: 78.3420 seconds
+Epoch 1245/2000,  Loss: 17.9263,  Time: 78.4075 seconds
+Epoch 1246/2000,  Loss: 18.1025,  Time: 78.4138 seconds
+Epoch 1247/2000,  Loss: 18.3067,  Time: 78.3698 seconds
+Epoch 1248/2000,  Loss: 16.8518,  Time: 78.4597 seconds
+Epoch 1249/2000,  Loss: 18.3576,  Time: 78.5363 seconds
+Epoch 1250/2000,  Loss: 16.6645,  Time: 79.0152 seconds
+SROCC: 0.904691904320194, KROCC: 0.7341697397360479, PLCC: 0.9159323296254323, RMSE: 9.020622253417969
+
+Epoch 1251/2000,  Loss: 17.0542,  Time: 78.9996 seconds
+Epoch 1252/2000,  Loss: 16.2425,  Time: 78.6796 seconds
+Epoch 1253/2000,  Loss: 15.6188,  Time: 78.4309 seconds
+Epoch 1254/2000,  Loss: 16.2541,  Time: 78.5455 seconds
+Epoch 1255/2000,  Loss: 16.2918,  Time: 78.4727 seconds
+Epoch 1256/2000,  Loss: 18.3336,  Time: 78.5191 seconds
+Epoch 1257/2000,  Loss: 17.4877,  Time: 78.4692 seconds
+Epoch 1258/2000,  Loss: 18.9408,  Time: 78.3629 seconds
+Epoch 1259/2000,  Loss: 18.5639,  Time: 78.3515 seconds
+Epoch 1260/2000,  Loss: 17.2837,  Time: 78.4906 seconds
+SROCC: 0.9093413549588046, KROCC: 0.7417042367332443, PLCC: 0.9214635524459912, RMSE: 8.781290054321289
+
+Epoch 1261/2000,  Loss: 15.2877,  Time: 78.3892 seconds
+Epoch 1262/2000,  Loss: 16.4206,  Time: 78.4365 seconds
+Epoch 1263/2000,  Loss: 16.6217,  Time: 78.4639 seconds
+Epoch 1264/2000,  Loss: 15.7499,  Time: 78.7186 seconds
+Epoch 1265/2000,  Loss: 17.5867,  Time: 78.3686 seconds
+Epoch 1266/2000,  Loss: 17.8327,  Time: 79.1302 seconds
+Epoch 1267/2000,  Loss: 16.3088,  Time: 78.7335 seconds
+Epoch 1268/2000,  Loss: 17.6459,  Time: 78.4822 seconds
+Epoch 1269/2000,  Loss: 16.6238,  Time: 78.3875 seconds
+Epoch 1270/2000,  Loss: 15.7555,  Time: 78.5091 seconds
+SROCC: 0.916571283796723, KROCC: 0.7503871790002211, PLCC: 0.923509891340476, RMSE: 8.607208251953125
+
+Epoch 1271/2000,  Loss: 17.1539,  Time: 79.0840 seconds
+Epoch 1272/2000,  Loss: 16.7848,  Time: 78.6787 seconds
+Epoch 1273/2000,  Loss: 17.4882,  Time: 78.5455 seconds
+Epoch 1274/2000,  Loss: 16.7130,  Time: 78.3838 seconds
+Epoch 1275/2000,  Loss: 16.5464,  Time: 78.3228 seconds
+Epoch 1276/2000,  Loss: 16.6421,  Time: 78.4967 seconds
+Epoch 1277/2000,  Loss: 16.7161,  Time: 78.4594 seconds
+Epoch 1278/2000,  Loss: 15.9384,  Time: 78.3534 seconds
+Epoch 1279/2000,  Loss: 16.4622,  Time: 78.3643 seconds
+Epoch 1280/2000,  Loss: 15.8127,  Time: 78.3835 seconds
+SROCC: 0.9132515962232053, KROCC: 0.7473246582808065, PLCC: 0.9240417109623538, RMSE: 8.43775749206543
+
+Epoch 1281/2000,  Loss: 16.4451,  Time: 78.5512 seconds
+Epoch 1282/2000,  Loss: 18.7846,  Time: 78.3911 seconds
+Epoch 1283/2000,  Loss: 15.5437,  Time: 78.4828 seconds
+Epoch 1284/2000,  Loss: 16.6123,  Time: 78.4651 seconds
+Epoch 1285/2000,  Loss: 16.2596,  Time: 78.4106 seconds
+Epoch 1286/2000,  Loss: 18.1757,  Time: 78.3272 seconds
+Epoch 1287/2000,  Loss: 16.4539,  Time: 78.4689 seconds
+Epoch 1288/2000,  Loss: 15.5090,  Time: 78.8010 seconds
+Epoch 1289/2000,  Loss: 15.9722,  Time: 78.5964 seconds
+Epoch 1290/2000,  Loss: 17.0208,  Time: 78.2820 seconds
+SROCC: 0.9158153099677142, KROCC: 0.7476900726848276, PLCC: 0.926032023403872, RMSE: 8.295645713806152
+
+Epoch 1291/2000,  Loss: 16.7025,  Time: 78.3492 seconds
+Epoch 1292/2000,  Loss: 16.1894,  Time: 78.3943 seconds
+Epoch 1293/2000,  Loss: 17.3986,  Time: 78.4984 seconds
+Epoch 1294/2000,  Loss: 17.1666,  Time: 78.3961 seconds
+Epoch 1295/2000,  Loss: 16.5842,  Time: 78.3914 seconds
+Epoch 1296/2000,  Loss: 15.5404,  Time: 78.6073 seconds
+Epoch 1297/2000,  Loss: 15.8487,  Time: 78.5847 seconds
+Epoch 1298/2000,  Loss: 14.6892,  Time: 78.3622 seconds
+Epoch 1299/2000,  Loss: 15.3397,  Time: 78.4499 seconds
+Epoch 1300/2000,  Loss: 16.7726,  Time: 78.5147 seconds
+SROCC: 0.9086220025116374, KROCC: 0.7427482778875902, PLCC: 0.9216719597830394, RMSE: 8.543352127075195
+
+Epoch 1301/2000,  Loss: 15.4195,  Time: 78.7634 seconds
+Epoch 1302/2000,  Loss: 16.0554,  Time: 78.5478 seconds
+Epoch 1303/2000,  Loss: 15.9228,  Time: 78.4252 seconds
+Epoch 1304/2000,  Loss: 15.7327,  Time: 78.3941 seconds
+Epoch 1305/2000,  Loss: 17.1809,  Time: 78.3367 seconds
+Epoch 1306/2000,  Loss: 16.9357,  Time: 78.3987 seconds
+Epoch 1307/2000,  Loss: 15.4221,  Time: 78.3576 seconds
+Epoch 1308/2000,  Loss: 16.1478,  Time: 78.4033 seconds
+Epoch 1309/2000,  Loss: 17.2686,  Time: 78.5442 seconds
+Epoch 1310/2000,  Loss: 15.8579,  Time: 78.4727 seconds
+SROCC: 0.9087796643422029, KROCC: 0.7432876991506691, PLCC: 0.9207275298460422, RMSE: 8.633833885192871
+
+Epoch 1311/2000,  Loss: 16.1147,  Time: 78.3254 seconds
+Epoch 1312/2000,  Loss: 16.0297,  Time: 78.4600 seconds
+Epoch 1313/2000,  Loss: 16.7292,  Time: 78.4959 seconds
+Epoch 1314/2000,  Loss: 16.4858,  Time: 78.4217 seconds
+Epoch 1315/2000,  Loss: 16.7741,  Time: 78.3468 seconds
+Epoch 1316/2000,  Loss: 15.2284,  Time: 78.4229 seconds
+Epoch 1317/2000,  Loss: 15.3752,  Time: 78.3371 seconds
+Epoch 1318/2000,  Loss: 15.5480,  Time: 78.4008 seconds
+Epoch 1319/2000,  Loss: 15.8500,  Time: 78.4207 seconds
+Epoch 1320/2000,  Loss: 15.9658,  Time: 78.4637 seconds
+SROCC: 0.9155756162418235, KROCC: 0.7534322990337301, PLCC: 0.9257228537089847, RMSE: 8.35326862335205
+
+Epoch 1321/2000,  Loss: 15.3462,  Time: 78.6664 seconds
+Epoch 1322/2000,  Loss: 16.5770,  Time: 78.6441 seconds
+Epoch 1323/2000,  Loss: 15.9798,  Time: 78.4605 seconds
+Epoch 1324/2000,  Loss: 14.4242,  Time: 78.5096 seconds
+Epoch 1325/2000,  Loss: 15.9846,  Time: 78.5031 seconds
+Epoch 1326/2000,  Loss: 15.4488,  Time: 78.3809 seconds
+Epoch 1327/2000,  Loss: 15.4782,  Time: 78.3406 seconds
+Epoch 1328/2000,  Loss: 17.2154,  Time: 78.4260 seconds
+Epoch 1329/2000,  Loss: 15.6583,  Time: 78.6174 seconds
+Epoch 1330/2000,  Loss: 15.7571,  Time: 78.5462 seconds
+SROCC: 0.9087355016683969, KROCC: 0.7366754385064781, PLCC: 0.9200168661769903, RMSE: 8.673381805419922
+
+Epoch 1331/2000,  Loss: 15.4923,  Time: 78.4458 seconds
+Epoch 1332/2000,  Loss: 17.7999,  Time: 78.4508 seconds
+Epoch 1333/2000,  Loss: 16.1915,  Time: 78.4593 seconds
+Epoch 1334/2000,  Loss: 13.9301,  Time: 78.4048 seconds
+Epoch 1335/2000,  Loss: 17.8920,  Time: 78.8418 seconds
+Epoch 1336/2000,  Loss: 15.1568,  Time: 78.5512 seconds
+Epoch 1337/2000,  Loss: 15.8671,  Time: 78.3424 seconds
+Epoch 1338/2000,  Loss: 14.8294,  Time: 78.2891 seconds
+Epoch 1339/2000,  Loss: 15.1282,  Time: 78.4612 seconds
+Epoch 1340/2000,  Loss: 15.7372,  Time: 78.4754 seconds
+SROCC: 0.9137986382870705, KROCC: 0.7451669732284917, PLCC: 0.9229196608938005, RMSE: 8.581033706665039
+
+Epoch 1341/2000,  Loss: 14.7326,  Time: 78.5485 seconds
+Epoch 1342/2000,  Loss: 15.1065,  Time: 78.5414 seconds
+Epoch 1343/2000,  Loss: 15.2001,  Time: 78.5065 seconds
+Epoch 1344/2000,  Loss: 15.7276,  Time: 78.4406 seconds
+Epoch 1345/2000,  Loss: 16.3059,  Time: 78.5745 seconds
+Epoch 1346/2000,  Loss: 15.3316,  Time: 78.6392 seconds
+Epoch 1347/2000,  Loss: 15.9816,  Time: 78.4866 seconds
+Epoch 1348/2000,  Loss: 14.8119,  Time: 78.6679 seconds
+Epoch 1349/2000,  Loss: 14.9364,  Time: 78.4118 seconds
+Epoch 1350/2000,  Loss: 14.8482,  Time: 78.5039 seconds
+SROCC: 0.9121016848333786, KROCC: 0.7437227162983131, PLCC: 0.9220366720577076, RMSE: 8.574895858764648
+
+Epoch 1351/2000,  Loss: 14.6536,  Time: 78.5684 seconds
+Epoch 1352/2000,  Loss: 14.6776,  Time: 78.3775 seconds
+Epoch 1353/2000,  Loss: 15.3488,  Time: 78.5447 seconds
+Epoch 1354/2000,  Loss: 16.4363,  Time: 78.3040 seconds
+Epoch 1355/2000,  Loss: 14.9809,  Time: 78.4063 seconds
+Epoch 1356/2000,  Loss: 15.6963,  Time: 78.3566 seconds
+Epoch 1357/2000,  Loss: 14.4816,  Time: 78.6266 seconds
+Epoch 1358/2000,  Loss: 15.1835,  Time: 78.4973 seconds
+Epoch 1359/2000,  Loss: 15.3922,  Time: 78.4610 seconds
+Epoch 1360/2000,  Loss: 14.7199,  Time: 78.3934 seconds
+SROCC: 0.9159855587028535, KROCC: 0.7509788023210172, PLCC: 0.9254548764972268, RMSE: 8.627372741699219
+
+Epoch 1361/2000,  Loss: 14.4945,  Time: 78.3166 seconds
+Epoch 1362/2000,  Loss: 14.9777,  Time: 78.4178 seconds
+Epoch 1363/2000,  Loss: 16.7878,  Time: 78.4251 seconds
+Epoch 1364/2000,  Loss: 14.1803,  Time: 78.3402 seconds
+Epoch 1365/2000,  Loss: 14.4056,  Time: 78.3641 seconds
+Epoch 1366/2000,  Loss: 14.7445,  Time: 78.4372 seconds
+Epoch 1367/2000,  Loss: 14.7705,  Time: 78.4207 seconds
+Epoch 1368/2000,  Loss: 15.6963,  Time: 78.4082 seconds
+Epoch 1369/2000,  Loss: 15.2673,  Time: 78.5669 seconds
+Epoch 1370/2000,  Loss: 15.8001,  Time: 78.3695 seconds
+SROCC: 0.9170231645216991, KROCC: 0.7522838537639497, PLCC: 0.9260767768696871, RMSE: 8.283209800720215
+
+Epoch 1371/2000,  Loss: 14.9977,  Time: 79.2007 seconds
+Epoch 1372/2000,  Loss: 13.2999,  Time: 78.6122 seconds
+Epoch 1373/2000,  Loss: 15.7433,  Time: 78.4506 seconds
+Epoch 1374/2000,  Loss: 15.3216,  Time: 78.5393 seconds
+Epoch 1375/2000,  Loss: 15.1819,  Time: 78.4938 seconds
+Epoch 1376/2000,  Loss: 13.8892,  Time: 78.6562 seconds
+Epoch 1377/2000,  Loss: 14.3351,  Time: 78.4224 seconds
+Epoch 1378/2000,  Loss: 14.0309,  Time: 78.3970 seconds
+Epoch 1379/2000,  Loss: 15.3020,  Time: 78.5358 seconds
+Epoch 1380/2000,  Loss: 13.7460,  Time: 78.6175 seconds
+SROCC: 0.9206460771368653, KROCC: 0.754406737444453, PLCC: 0.9288622303453798, RMSE: 8.176764488220215
+
+Epoch 1381/2000,  Loss: 13.7926,  Time: 78.3983 seconds
+Epoch 1382/2000,  Loss: 14.0501,  Time: 78.4816 seconds
+Epoch 1383/2000,  Loss: 15.2997,  Time: 78.3914 seconds
+Epoch 1384/2000,  Loss: 15.6438,  Time: 78.3640 seconds
+Epoch 1385/2000,  Loss: 16.0765,  Time: 78.4187 seconds
+Epoch 1386/2000,  Loss: 14.6469,  Time: 78.3600 seconds
+Epoch 1387/2000,  Loss: 13.9295,  Time: 78.4031 seconds
+Epoch 1388/2000,  Loss: 13.8472,  Time: 78.4579 seconds
+Epoch 1389/2000,  Loss: 14.6156,  Time: 78.3590 seconds
+Epoch 1390/2000,  Loss: 14.9645,  Time: 78.3763 seconds
+SROCC: 0.9115495971569043, KROCC: 0.7409386065533906, PLCC: 0.9224983108165462, RMSE: 8.459715843200684
+
+Epoch 1391/2000,  Loss: 14.2254,  Time: 78.3706 seconds
+Epoch 1392/2000,  Loss: 15.0858,  Time: 78.3318 seconds
+Epoch 1393/2000,  Loss: 14.5502,  Time: 78.3325 seconds
+Epoch 1394/2000,  Loss: 14.7118,  Time: 78.3609 seconds
+Epoch 1395/2000,  Loss: 14.1879,  Time: 78.3754 seconds
+Epoch 1396/2000,  Loss: 15.3960,  Time: 78.3672 seconds
+Epoch 1397/2000,  Loss: 14.9669,  Time: 78.4908 seconds
+Epoch 1398/2000,  Loss: 14.8532,  Time: 78.4425 seconds
+Epoch 1399/2000,  Loss: 13.6889,  Time: 78.3726 seconds
+Epoch 1400/2000,  Loss: 14.4897,  Time: 78.3786 seconds
+SROCC: 0.9180537715875704, KROCC: 0.755885795746443, PLCC: 0.9264146868418066, RMSE: 8.578081130981445
+
+Epoch 1401/2000,  Loss: 15.3339,  Time: 78.3757 seconds
+Epoch 1402/2000,  Loss: 15.6182,  Time: 78.4243 seconds
+Epoch 1403/2000,  Loss: 14.5899,  Time: 78.4727 seconds
+Epoch 1404/2000,  Loss: 14.2780,  Time: 78.4056 seconds
+Epoch 1405/2000,  Loss: 14.1660,  Time: 78.5223 seconds
+Epoch 1406/2000,  Loss: 16.9770,  Time: 78.3166 seconds
+Epoch 1407/2000,  Loss: 14.2237,  Time: 78.4349 seconds
+Epoch 1408/2000,  Loss: 14.3746,  Time: 78.5731 seconds
+Epoch 1409/2000,  Loss: 13.2577,  Time: 78.3761 seconds
+Epoch 1410/2000,  Loss: 13.3859,  Time: 78.4650 seconds
+SROCC: 0.9135797780584052, KROCC: 0.7457237951774761, PLCC: 0.9248339685682909, RMSE: 8.444622039794922
+
+Epoch 1411/2000,  Loss: 15.3020,  Time: 78.3138 seconds
+Epoch 1412/2000,  Loss: 14.8809,  Time: 78.4286 seconds
+Epoch 1413/2000,  Loss: 14.8370,  Time: 78.3020 seconds
+Epoch 1414/2000,  Loss: 14.7800,  Time: 78.6835 seconds
+Epoch 1415/2000,  Loss: 14.7127,  Time: 78.6899 seconds
+Epoch 1416/2000,  Loss: 14.3591,  Time: 78.7491 seconds
+Epoch 1417/2000,  Loss: 13.9813,  Time: 78.5217 seconds
+Epoch 1418/2000,  Loss: 14.3023,  Time: 78.4612 seconds
+Epoch 1419/2000,  Loss: 13.5556,  Time: 78.4726 seconds
+Epoch 1420/2000,  Loss: 14.2289,  Time: 78.2895 seconds
+SROCC: 0.9117526695009535, KROCC: 0.7418086408486789, PLCC: 0.9225346626081173, RMSE: 8.482792854309082
+
+Epoch 1421/2000,  Loss: 13.8957,  Time: 78.3672 seconds
+Epoch 1422/2000,  Loss: 15.0103,  Time: 78.4502 seconds
+Epoch 1423/2000,  Loss: 14.9118,  Time: 78.4806 seconds
+Epoch 1424/2000,  Loss: 14.8286,  Time: 78.4739 seconds
+Epoch 1425/2000,  Loss: 13.4838,  Time: 78.4799 seconds
+Epoch 1426/2000,  Loss: 14.0032,  Time: 78.3547 seconds
+Epoch 1427/2000,  Loss: 14.4894,  Time: 78.4157 seconds
+Epoch 1428/2000,  Loss: 14.1894,  Time: 78.3686 seconds
+Epoch 1429/2000,  Loss: 13.6900,  Time: 78.5126 seconds
+Epoch 1430/2000,  Loss: 14.2456,  Time: 78.3551 seconds
+SROCC: 0.9147506857071542, KROCC: 0.7466634322163874, PLCC: 0.9257192681171327, RMSE: 8.36058235168457
+
+Epoch 1431/2000,  Loss: 14.4123,  Time: 78.3752 seconds
+Epoch 1432/2000,  Loss: 15.3715,  Time: 78.4069 seconds
+Epoch 1433/2000,  Loss: 13.8921,  Time: 78.3787 seconds
+Epoch 1434/2000,  Loss: 13.6724,  Time: 78.4390 seconds
+Epoch 1435/2000,  Loss: 15.3043,  Time: 78.4253 seconds
+Epoch 1436/2000,  Loss: 14.0057,  Time: 78.3102 seconds
+Epoch 1437/2000,  Loss: 14.2116,  Time: 78.3391 seconds
+Epoch 1438/2000,  Loss: 13.8764,  Time: 78.3581 seconds
+Epoch 1439/2000,  Loss: 14.4317,  Time: 78.3214 seconds
+Epoch 1440/2000,  Loss: 13.9093,  Time: 78.3903 seconds
+SROCC: 0.9176624924678051, KROCC: 0.7518140352444939, PLCC: 0.927950019238081, RMSE: 8.758416175842285
+
+Epoch 1441/2000,  Loss: 13.2930,  Time: 78.3256 seconds
+Epoch 1442/2000,  Loss: 13.5203,  Time: 78.3787 seconds
+Epoch 1443/2000,  Loss: 12.6169,  Time: 78.5558 seconds
+Epoch 1444/2000,  Loss: 15.3209,  Time: 78.6929 seconds
+Epoch 1445/2000,  Loss: 13.6646,  Time: 78.3953 seconds
+Epoch 1446/2000,  Loss: 12.9187,  Time: 78.4543 seconds
+Epoch 1447/2000,  Loss: 14.1342,  Time: 78.3411 seconds
+Epoch 1448/2000,  Loss: 13.1390,  Time: 78.3640 seconds
+Epoch 1449/2000,  Loss: 12.5547,  Time: 78.4548 seconds
+Epoch 1450/2000,  Loss: 15.1708,  Time: 78.3247 seconds
+SROCC: 0.9142487828872775, KROCC: 0.7448363601962821, PLCC: 0.9233943907582151, RMSE: 8.477532386779785
+
+Epoch 1451/2000,  Loss: 12.6713,  Time: 78.4197 seconds
+Epoch 1452/2000,  Loss: 14.3191,  Time: 78.3523 seconds
+Epoch 1453/2000,  Loss: 13.9009,  Time: 78.2858 seconds
+Epoch 1454/2000,  Loss: 13.4493,  Time: 78.3653 seconds
+Epoch 1455/2000,  Loss: 13.6535,  Time: 78.3613 seconds
+Epoch 1456/2000,  Loss: 13.5344,  Time: 78.2918 seconds
+Epoch 1457/2000,  Loss: 14.3340,  Time: 78.3516 seconds
+Epoch 1458/2000,  Loss: 16.1701,  Time: 78.3404 seconds
+Epoch 1459/2000,  Loss: 13.2737,  Time: 78.3880 seconds
+Epoch 1460/2000,  Loss: 13.9095,  Time: 78.4392 seconds
+SROCC: 0.9159180125985678, KROCC: 0.7492387337304407, PLCC: 0.9255885906683735, RMSE: 8.605242729187012
+
+Epoch 1461/2000,  Loss: 13.9114,  Time: 78.4125 seconds
+Epoch 1462/2000,  Loss: 12.6496,  Time: 78.2991 seconds
+Epoch 1463/2000,  Loss: 13.5322,  Time: 78.3967 seconds
+Epoch 1464/2000,  Loss: 15.6692,  Time: 78.3820 seconds
+Epoch 1465/2000,  Loss: 12.8377,  Time: 78.3993 seconds
+Epoch 1466/2000,  Loss: 12.9407,  Time: 78.2676 seconds
+Epoch 1467/2000,  Loss: 13.9080,  Time: 78.4827 seconds
+Epoch 1468/2000,  Loss: 13.6468,  Time: 78.4417 seconds
+Epoch 1469/2000,  Loss: 13.7683,  Time: 78.3945 seconds
+Epoch 1470/2000,  Loss: 14.5300,  Time: 78.3130 seconds
+SROCC: 0.9179096732317611, KROCC: 0.7534148983478244, PLCC: 0.9281050519644745, RMSE: 8.320219039916992
+
+Epoch 1471/2000,  Loss: 14.1008,  Time: 78.3000 seconds
+Epoch 1472/2000,  Loss: 12.9327,  Time: 78.3723 seconds
+Epoch 1473/2000,  Loss: 13.6352,  Time: 78.3160 seconds
+Epoch 1474/2000,  Loss: 14.2622,  Time: 78.4131 seconds
+Epoch 1475/2000,  Loss: 12.5660,  Time: 78.3375 seconds
+Epoch 1476/2000,  Loss: 13.4235,  Time: 78.3692 seconds
+Epoch 1477/2000,  Loss: 13.2100,  Time: 78.3243 seconds
+Epoch 1478/2000,  Loss: 12.8637,  Time: 78.3394 seconds
+Epoch 1479/2000,  Loss: 12.7726,  Time: 78.3470 seconds
+Epoch 1480/2000,  Loss: 14.5256,  Time: 78.4263 seconds
+SROCC: 0.9062265301080039, KROCC: 0.7391811372769084, PLCC: 0.9200767849614381, RMSE: 8.657179832458496
+
+Epoch 1481/2000,  Loss: 13.7669,  Time: 78.3753 seconds
+Epoch 1482/2000,  Loss: 12.6458,  Time: 78.3013 seconds
+Epoch 1483/2000,  Loss: 12.9398,  Time: 78.3079 seconds
+Epoch 1484/2000,  Loss: 14.3038,  Time: 78.2923 seconds
+Epoch 1485/2000,  Loss: 12.6345,  Time: 78.3800 seconds
+Epoch 1486/2000,  Loss: 13.6272,  Time: 78.2645 seconds
+Epoch 1487/2000,  Loss: 12.9138,  Time: 78.2166 seconds
+Epoch 1488/2000,  Loss: 13.5390,  Time: 78.4233 seconds
+Epoch 1489/2000,  Loss: 12.9709,  Time: 78.1458 seconds
+Epoch 1490/2000,  Loss: 13.3901,  Time: 78.0104 seconds
+SROCC: 0.9129990985771448, KROCC: 0.7457063944915704, PLCC: 0.9230719339285685, RMSE: 8.51170539855957
+
+Epoch 1491/2000,  Loss: 13.1856,  Time: 77.9938 seconds
+Epoch 1492/2000,  Loss: 13.8326,  Time: 78.3521 seconds
+Epoch 1493/2000,  Loss: 13.1170,  Time: 78.8215 seconds
+Epoch 1494/2000,  Loss: 12.9050,  Time: 79.0195 seconds
+Epoch 1495/2000,  Loss: 12.3151,  Time: 78.7860 seconds
+Epoch 1496/2000,  Loss: 13.5831,  Time: 78.7154 seconds
+Epoch 1497/2000,  Loss: 13.7870,  Time: 78.6624 seconds
+Epoch 1498/2000,  Loss: 14.0101,  Time: 78.7113 seconds
+Epoch 1499/2000,  Loss: 14.0244,  Time: 78.6424 seconds
+Epoch 1500/2000,  Loss: 12.9343,  Time: 78.7460 seconds
+SROCC: 0.9183155466503641, KROCC: 0.7537629120659396, PLCC: 0.9287328505681761, RMSE: 8.228039741516113
+
+Epoch 1501/2000,  Loss: 13.2630,  Time: 78.8574 seconds
+Epoch 1502/2000,  Loss: 13.1016,  Time: 78.8177 seconds
+Epoch 1503/2000,  Loss: 14.8979,  Time: 78.5580 seconds
+Epoch 1504/2000,  Loss: 13.7229,  Time: 78.5784 seconds
+Epoch 1505/2000,  Loss: 13.0314,  Time: 78.6057 seconds
+Epoch 1506/2000,  Loss: 12.8339,  Time: 78.6189 seconds
+Epoch 1507/2000,  Loss: 12.7628,  Time: 78.7191 seconds
+Epoch 1508/2000,  Loss: 12.9301,  Time: 78.6445 seconds
+Epoch 1509/2000,  Loss: 11.4407,  Time: 78.6722 seconds
+Epoch 1510/2000,  Loss: 12.3471,  Time: 78.6144 seconds
+SROCC: 0.9163424951045364, KROCC: 0.7508569975196769, PLCC: 0.9276935286841665, RMSE: 8.181931495666504
+
+Epoch 1511/2000,  Loss: 12.5228,  Time: 78.6877 seconds
+Epoch 1512/2000,  Loss: 12.4492,  Time: 78.7441 seconds
+Epoch 1513/2000,  Loss: 13.7175,  Time: 78.7064 seconds
+Epoch 1514/2000,  Loss: 13.7867,  Time: 78.7342 seconds
+Epoch 1515/2000,  Loss: 13.1783,  Time: 78.7231 seconds
+Epoch 1516/2000,  Loss: 13.4536,  Time: 78.7400 seconds
+Epoch 1517/2000,  Loss: 13.1385,  Time: 78.7010 seconds
+Epoch 1518/2000,  Loss: 15.0681,  Time: 78.7013 seconds
+Epoch 1519/2000,  Loss: 12.1037,  Time: 78.6970 seconds
+Epoch 1520/2000,  Loss: 12.2072,  Time: 79.2971 seconds
+SROCC: 0.9091297647526088, KROCC: 0.7424002641694749, PLCC: 0.9221644011037495, RMSE: 8.518685340881348
+
+Epoch 1521/2000,  Loss: 12.8748,  Time: 78.6128 seconds
+Epoch 1522/2000,  Loss: 12.6349,  Time: 78.8443 seconds
+Epoch 1523/2000,  Loss: 13.4472,  Time: 78.6355 seconds
+Epoch 1524/2000,  Loss: 14.3759,  Time: 78.6660 seconds
+Epoch 1525/2000,  Loss: 13.2796,  Time: 78.5946 seconds
+Epoch 1526/2000,  Loss: 13.8412,  Time: 78.6775 seconds
+Epoch 1527/2000,  Loss: 13.4307,  Time: 78.8830 seconds
+Epoch 1528/2000,  Loss: 11.9695,  Time: 78.6309 seconds
+Epoch 1529/2000,  Loss: 11.9907,  Time: 78.7403 seconds
+Epoch 1530/2000,  Loss: 12.9381,  Time: 78.7313 seconds
+SROCC: 0.907520865377034, KROCC: 0.7363448254742686, PLCC: 0.9192789722060597, RMSE: 8.964875221252441
+
+Epoch 1531/2000,  Loss: 12.9216,  Time: 78.7644 seconds
+Epoch 1532/2000,  Loss: 13.0543,  Time: 78.7389 seconds
+Epoch 1533/2000,  Loss: 13.2017,  Time: 78.6782 seconds
+Epoch 1534/2000,  Loss: 12.4669,  Time: 78.6251 seconds
+Epoch 1535/2000,  Loss: 12.0542,  Time: 78.6650 seconds
+Epoch 1536/2000,  Loss: 12.2364,  Time: 78.6919 seconds
+Epoch 1537/2000,  Loss: 12.1183,  Time: 78.6912 seconds
+Epoch 1538/2000,  Loss: 11.8316,  Time: 78.7196 seconds
+Epoch 1539/2000,  Loss: 12.5893,  Time: 78.7250 seconds
+Epoch 1540/2000,  Loss: 13.2254,  Time: 78.6702 seconds
+SROCC: 0.9130689775990886, KROCC: 0.745654192433853, PLCC: 0.9241012972565418, RMSE: 8.425127029418945
+
+Epoch 1541/2000,  Loss: 12.6230,  Time: 78.6828 seconds
+Epoch 1542/2000,  Loss: 12.6551,  Time: 78.6728 seconds
+Epoch 1543/2000,  Loss: 13.4391,  Time: 78.6771 seconds
+Epoch 1544/2000,  Loss: 12.0667,  Time: 78.7107 seconds
+Epoch 1545/2000,  Loss: 11.9601,  Time: 78.8323 seconds
+Epoch 1546/2000,  Loss: 12.6772,  Time: 78.6642 seconds
+Epoch 1547/2000,  Loss: 12.8473,  Time: 78.5901 seconds
+Epoch 1548/2000,  Loss: 12.2661,  Time: 78.6332 seconds
+Epoch 1549/2000,  Loss: 12.2858,  Time: 78.6709 seconds
+Epoch 1550/2000,  Loss: 14.1721,  Time: 78.6780 seconds
+SROCC: 0.9146075639215274, KROCC: 0.7500043639102943, PLCC: 0.9246851871702297, RMSE: 8.375570297241211
+
+Epoch 1551/2000,  Loss: 12.6138,  Time: 78.7770 seconds
+Epoch 1552/2000,  Loss: 11.9985,  Time: 78.6001 seconds
+Epoch 1553/2000,  Loss: 12.8749,  Time: 78.6153 seconds
+Epoch 1554/2000,  Loss: 12.4540,  Time: 78.6809 seconds
+Epoch 1555/2000,  Loss: 12.5092,  Time: 78.6693 seconds
+Epoch 1556/2000,  Loss: 12.1464,  Time: 78.6677 seconds
+Epoch 1557/2000,  Loss: 13.7689,  Time: 78.6833 seconds
+Epoch 1558/2000,  Loss: 10.9295,  Time: 78.8081 seconds
+Epoch 1559/2000,  Loss: 12.4802,  Time: 79.5911 seconds
+Epoch 1560/2000,  Loss: 13.2496,  Time: 78.6864 seconds
+SROCC: 0.9110269693476002, KROCC: 0.7419130449641135, PLCC: 0.9210745010111304, RMSE: 8.540168762207031
+
+Epoch 1561/2000,  Loss: 12.7732,  Time: 78.7108 seconds
+Epoch 1562/2000,  Loss: 12.1712,  Time: 78.6416 seconds
+Epoch 1563/2000,  Loss: 12.1621,  Time: 78.6505 seconds
+Epoch 1564/2000,  Loss: 11.6730,  Time: 78.5837 seconds
+Epoch 1565/2000,  Loss: 12.4195,  Time: 78.6935 seconds
+Epoch 1566/2000,  Loss: 12.6623,  Time: 78.5102 seconds
+Epoch 1567/2000,  Loss: 12.1778,  Time: 78.6086 seconds
+Epoch 1568/2000,  Loss: 11.8174,  Time: 78.7160 seconds
+Epoch 1569/2000,  Loss: 13.2060,  Time: 78.7132 seconds
+Epoch 1570/2000,  Loss: 12.2777,  Time: 78.7072 seconds
+SROCC: 0.9145335073493588, KROCC: 0.7477248740566391, PLCC: 0.9248089930557671, RMSE: 8.46557331085205
+
+Epoch 1571/2000,  Loss: 12.3812,  Time: 78.6542 seconds
+Epoch 1572/2000,  Loss: 13.0763,  Time: 78.6922 seconds
+Epoch 1573/2000,  Loss: 12.5686,  Time: 78.6647 seconds
+Epoch 1574/2000,  Loss: 11.7940,  Time: 78.5803 seconds
+Epoch 1575/2000,  Loss: 12.5300,  Time: 78.7159 seconds
+Epoch 1576/2000,  Loss: 11.2093,  Time: 78.6027 seconds
+Epoch 1577/2000,  Loss: 12.8161,  Time: 78.6318 seconds
+Epoch 1578/2000,  Loss: 12.6697,  Time: 78.7110 seconds
+Epoch 1579/2000,  Loss: 11.8770,  Time: 78.9635 seconds
+Epoch 1580/2000,  Loss: 11.4601,  Time: 78.7708 seconds
+SROCC: 0.9182663926178478, KROCC: 0.7527188709115937, PLCC: 0.9269470633087588, RMSE: 8.27193832397461
+
+Epoch 1581/2000,  Loss: 12.5258,  Time: 78.8863 seconds
+Epoch 1582/2000,  Loss: 11.8326,  Time: 78.8449 seconds
+Epoch 1583/2000,  Loss: 12.4613,  Time: 78.7414 seconds
+Epoch 1584/2000,  Loss: 11.7080,  Time: 78.8098 seconds
+Epoch 1585/2000,  Loss: 11.0135,  Time: 78.7710 seconds
+Epoch 1586/2000,  Loss: 12.0077,  Time: 78.7095 seconds
+Epoch 1587/2000,  Loss: 13.3257,  Time: 78.7522 seconds
+Epoch 1588/2000,  Loss: 12.1822,  Time: 78.7911 seconds
+Epoch 1589/2000,  Loss: 11.6909,  Time: 78.7843 seconds
+Epoch 1590/2000,  Loss: 10.8902,  Time: 78.7999 seconds
+SROCC: 0.9166270025510213, KROCC: 0.7510136036928288, PLCC: 0.9273008246386839, RMSE: 8.308412551879883
+
+Epoch 1591/2000,  Loss: 12.6236,  Time: 78.8805 seconds
+Epoch 1592/2000,  Loss: 12.4612,  Time: 79.0755 seconds
+Epoch 1593/2000,  Loss: 12.1195,  Time: 78.7919 seconds
+Epoch 1594/2000,  Loss: 13.2339,  Time: 78.7629 seconds
+Epoch 1595/2000,  Loss: 10.8449,  Time: 79.3347 seconds
+Epoch 1596/2000,  Loss: 11.3062,  Time: 79.4697 seconds
+Epoch 1597/2000,  Loss: 12.1657,  Time: 78.5189 seconds
+Epoch 1598/2000,  Loss: 10.9775,  Time: 78.6720 seconds
+Epoch 1599/2000,  Loss: 12.3162,  Time: 79.1544 seconds
+Epoch 1600/2000,  Loss: 12.5621,  Time: 79.1097 seconds
+SROCC: 0.9158823135330095, KROCC: 0.7508047954619596, PLCC: 0.9274645617059266, RMSE: 8.366667747497559
+
+Epoch 1601/2000,  Loss: 11.7380,  Time: 79.2391 seconds
+Epoch 1602/2000,  Loss: 10.8875,  Time: 79.1064 seconds
+Epoch 1603/2000,  Loss: 12.2090,  Time: 78.7316 seconds
+Epoch 1604/2000,  Loss: 12.5844,  Time: 78.7722 seconds
+Epoch 1605/2000,  Loss: 12.2235,  Time: 79.2712 seconds
+Epoch 1606/2000,  Loss: 12.4600,  Time: 79.0590 seconds
+Epoch 1607/2000,  Loss: 12.1576,  Time: 78.9339 seconds
+Epoch 1608/2000,  Loss: 13.2044,  Time: 79.0022 seconds
+Epoch 1609/2000,  Loss: 11.6100,  Time: 78.8349 seconds
+Epoch 1610/2000,  Loss: 11.9965,  Time: 78.8021 seconds
+SROCC: 0.9159397141581775, KROCC: 0.7496215488203675, PLCC: 0.9259857997737992, RMSE: 8.298029899597168
+
+Epoch 1611/2000,  Loss: 13.4673,  Time: 78.7989 seconds
+Epoch 1612/2000,  Loss: 11.6167,  Time: 79.0152 seconds
+Epoch 1613/2000,  Loss: 12.4984,  Time: 78.9756 seconds
+Epoch 1614/2000,  Loss: 12.3635,  Time: 79.1718 seconds
+Epoch 1615/2000,  Loss: 13.0977,  Time: 78.9675 seconds
+Epoch 1616/2000,  Loss: 11.2940,  Time: 78.8799 seconds
+Epoch 1617/2000,  Loss: 12.1888,  Time: 78.8463 seconds
+Epoch 1618/2000,  Loss: 12.9098,  Time: 78.7696 seconds
+Epoch 1619/2000,  Loss: 12.1150,  Time: 78.7860 seconds
+Epoch 1620/2000,  Loss: 12.2174,  Time: 78.7881 seconds
+SROCC: 0.9179407064620032, KROCC: 0.7513964187827556, PLCC: 0.9276655463226475, RMSE: 8.26044750213623
+
+Epoch 1621/2000,  Loss: 11.8572,  Time: 78.7565 seconds
+Epoch 1622/2000,  Loss: 11.4691,  Time: 78.8126 seconds
+Epoch 1623/2000,  Loss: 11.1256,  Time: 78.7948 seconds
+Epoch 1624/2000,  Loss: 13.0125,  Time: 78.6442 seconds
+Epoch 1625/2000,  Loss: 12.6997,  Time: 79.0084 seconds
+Epoch 1626/2000,  Loss: 11.3627,  Time: 79.3505 seconds
+Epoch 1627/2000,  Loss: 13.1559,  Time: 78.6660 seconds
+Epoch 1628/2000,  Loss: 11.7016,  Time: 78.9259 seconds
+Epoch 1629/2000,  Loss: 11.8501,  Time: 78.8858 seconds
+Epoch 1630/2000,  Loss: 12.2238,  Time: 78.8638 seconds
+SROCC: 0.9157822693432082, KROCC: 0.7492561344163464, PLCC: 0.9242546536619468, RMSE: 8.43298625946045
+
+Epoch 1631/2000,  Loss: 10.8917,  Time: 78.9268 seconds
+Epoch 1632/2000,  Loss: 11.8617,  Time: 78.8870 seconds
+Epoch 1633/2000,  Loss: 11.4838,  Time: 78.8573 seconds
+Epoch 1634/2000,  Loss: 11.0500,  Time: 78.8829 seconds
+Epoch 1635/2000,  Loss: 12.0931,  Time: 78.7949 seconds
+Epoch 1636/2000,  Loss: 12.3733,  Time: 78.7217 seconds
+Epoch 1637/2000,  Loss: 11.3818,  Time: 78.7134 seconds
+Epoch 1638/2000,  Loss: 11.3974,  Time: 78.8288 seconds
+Epoch 1639/2000,  Loss: 11.2006,  Time: 78.6985 seconds
+Epoch 1640/2000,  Loss: 11.2987,  Time: 78.7675 seconds
+SROCC: 0.9212269193798226, KROCC: 0.7572082478752812, PLCC: 0.9302665976612049, RMSE: 8.130098342895508
+
+Epoch 1641/2000,  Loss: 12.3113,  Time: 78.7404 seconds
+Epoch 1642/2000,  Loss: 12.3847,  Time: 78.8006 seconds
+Epoch 1643/2000,  Loss: 11.6817,  Time: 78.8458 seconds
+Epoch 1644/2000,  Loss: 12.2085,  Time: 78.8069 seconds
+Epoch 1645/2000,  Loss: 11.4930,  Time: 78.7599 seconds
+Epoch 1646/2000,  Loss: 11.1845,  Time: 78.9101 seconds
+Epoch 1647/2000,  Loss: 11.4877,  Time: 78.8589 seconds
+Epoch 1648/2000,  Loss: 10.6930,  Time: 78.8101 seconds
+Epoch 1649/2000,  Loss: 12.3517,  Time: 78.8469 seconds
+Epoch 1650/2000,  Loss: 11.5751,  Time: 78.7928 seconds
+SROCC: 0.9152595330261061, KROCC: 0.7489429220700426, PLCC: 0.9260646782426512, RMSE: 8.349905967712402
+
+Epoch 1651/2000,  Loss: 11.7776,  Time: 78.8769 seconds
+Epoch 1652/2000,  Loss: 11.3914,  Time: 78.8490 seconds
+Epoch 1653/2000,  Loss: 11.8351,  Time: 78.8124 seconds
+Epoch 1654/2000,  Loss: 10.9338,  Time: 78.8944 seconds
+Epoch 1655/2000,  Loss: 10.9474,  Time: 78.7440 seconds
+Epoch 1656/2000,  Loss: 11.4730,  Time: 78.7843 seconds
+Epoch 1657/2000,  Loss: 11.2918,  Time: 78.8851 seconds
+Epoch 1658/2000,  Loss: 11.8272,  Time: 78.7855 seconds
+Epoch 1659/2000,  Loss: 11.6968,  Time: 78.8391 seconds
+Epoch 1660/2000,  Loss: 11.0583,  Time: 78.8149 seconds
+SROCC: 0.9151620387695588, KROCC: 0.7484905042364928, PLCC: 0.9253032895703269, RMSE: 8.743968963623047
+
+Epoch 1661/2000,  Loss: 11.2399,  Time: 78.8997 seconds
+Epoch 1662/2000,  Loss: 11.1807,  Time: 78.8607 seconds
+Epoch 1663/2000,  Loss: 11.4049,  Time: 78.8673 seconds
+Epoch 1664/2000,  Loss: 12.5088,  Time: 78.8400 seconds
+Epoch 1665/2000,  Loss: 11.8781,  Time: 78.7972 seconds
+Epoch 1666/2000,  Loss: 10.9292,  Time: 78.8402 seconds
+Epoch 1667/2000,  Loss: 11.6444,  Time: 78.8264 seconds
+Epoch 1668/2000,  Loss: 12.3166,  Time: 78.7931 seconds
+Epoch 1669/2000,  Loss: 11.8381,  Time: 78.7528 seconds
+Epoch 1670/2000,  Loss: 11.4369,  Time: 78.8482 seconds
+SROCC: 0.914004857357263, KROCC: 0.7447841581385648, PLCC: 0.9234933308790336, RMSE: 8.502065658569336
+
+Epoch 1671/2000,  Loss: 11.4228,  Time: 78.9402 seconds
+Epoch 1672/2000,  Loss: 11.7626,  Time: 78.8421 seconds
+Epoch 1673/2000,  Loss: 10.9752,  Time: 78.8171 seconds
+Epoch 1674/2000,  Loss: 12.0356,  Time: 78.8123 seconds
+Epoch 1675/2000,  Loss: 12.3070,  Time: 78.8136 seconds
+Epoch 1676/2000,  Loss: 11.7275,  Time: 78.8552 seconds
+Epoch 1677/2000,  Loss: 10.8070,  Time: 78.8400 seconds
+Epoch 1678/2000,  Loss: 11.7421,  Time: 78.7929 seconds
+Epoch 1679/2000,  Loss: 11.4923,  Time: 78.8545 seconds
+Epoch 1680/2000,  Loss: 11.0828,  Time: 78.7571 seconds
+SROCC: 0.9122247869302655, KROCC: 0.7456715931197587, PLCC: 0.9240154530640696, RMSE: 8.695648193359375
+
+Epoch 1681/2000,  Loss: 12.3959,  Time: 78.7629 seconds
+Epoch 1682/2000,  Loss: 10.5390,  Time: 78.9868 seconds
+Epoch 1683/2000,  Loss: 11.2038,  Time: 78.8630 seconds
+Epoch 1684/2000,  Loss: 12.8887,  Time: 78.8887 seconds
+Epoch 1685/2000,  Loss: 11.0943,  Time: 78.8962 seconds
+Epoch 1686/2000,  Loss: 10.9876,  Time: 78.7344 seconds
+Epoch 1687/2000,  Loss: 10.9860,  Time: 78.8055 seconds
+Epoch 1688/2000,  Loss: 11.1248,  Time: 78.7958 seconds
+Epoch 1689/2000,  Loss: 11.3949,  Time: 78.9179 seconds
+Epoch 1690/2000,  Loss: 11.7379,  Time: 78.8078 seconds
+SROCC: 0.9165101396525224, KROCC: 0.7506655899747134, PLCC: 0.9262734152961454, RMSE: 8.503396987915039
+
+Epoch 1691/2000,  Loss: 11.2424,  Time: 78.9281 seconds
+Epoch 1692/2000,  Loss: 10.8243,  Time: 78.8617 seconds
+Epoch 1693/2000,  Loss: 10.5912,  Time: 78.8198 seconds
+Epoch 1694/2000,  Loss: 11.0688,  Time: 78.7672 seconds
+Epoch 1695/2000,  Loss: 11.4689,  Time: 78.8146 seconds
+Epoch 1696/2000,  Loss: 10.2543,  Time: 78.8100 seconds
+Epoch 1697/2000,  Loss: 11.2664,  Time: 78.8630 seconds
+Epoch 1698/2000,  Loss: 11.3469,  Time: 78.8876 seconds
+Epoch 1699/2000,  Loss: 10.7465,  Time: 78.8840 seconds
+Epoch 1700/2000,  Loss: 10.1254,  Time: 78.8497 seconds
+SROCC: 0.916460660096612, KROCC: 0.749221333044535, PLCC: 0.9259865996719561, RMSE: 8.328444480895996
+
+Epoch 1701/2000,  Loss: 11.4072,  Time: 78.8757 seconds
+Epoch 1702/2000,  Loss: 10.9298,  Time: 78.8206 seconds
+Epoch 1703/2000,  Loss: 11.0395,  Time: 78.8487 seconds
+Epoch 1704/2000,  Loss: 10.9082,  Time: 78.8340 seconds
+Epoch 1705/2000,  Loss: 11.2281,  Time: 78.8337 seconds
+Epoch 1706/2000,  Loss: 11.5772,  Time: 78.8682 seconds
+Epoch 1707/2000,  Loss: 11.1694,  Time: 78.8193 seconds
+Epoch 1708/2000,  Loss: 10.6588,  Time: 78.8743 seconds
+Epoch 1709/2000,  Loss: 11.7776,  Time: 79.0614 seconds
+Epoch 1710/2000,  Loss: 12.0094,  Time: 78.7706 seconds
+SROCC: 0.9094698824455939, KROCC: 0.7383807057252432, PLCC: 0.921549352950438, RMSE: 8.530523300170898
+
+Epoch 1711/2000,  Loss: 11.2293,  Time: 78.8525 seconds
+Epoch 1712/2000,  Loss: 10.4401,  Time: 78.7977 seconds
+Epoch 1713/2000,  Loss: 10.9805,  Time: 78.7640 seconds
+Epoch 1714/2000,  Loss: 10.5875,  Time: 78.8288 seconds
+Epoch 1715/2000,  Loss: 12.1058,  Time: 78.8001 seconds
+Epoch 1716/2000,  Loss: 11.5711,  Time: 78.8997 seconds
+Epoch 1717/2000,  Loss: 10.3353,  Time: 78.8842 seconds
+Epoch 1718/2000,  Loss: 10.6518,  Time: 78.8571 seconds
+Epoch 1719/2000,  Loss: 11.8670,  Time: 78.8755 seconds
+Epoch 1720/2000,  Loss: 10.4155,  Time: 78.8527 seconds
+SROCC: 0.9077002287672093, KROCC: 0.7357706028393783, PLCC: 0.9188290912404247, RMSE: 8.694181442260742
+
+Epoch 1721/2000,  Loss: 10.7021,  Time: 78.8410 seconds
+Epoch 1722/2000,  Loss: 10.9240,  Time: 78.7782 seconds
+Epoch 1723/2000,  Loss: 10.7908,  Time: 78.8126 seconds
+Epoch 1724/2000,  Loss: 12.1914,  Time: 78.8874 seconds
+Epoch 1725/2000,  Loss: 12.2556,  Time: 78.8881 seconds
+Epoch 1726/2000,  Loss: 10.4196,  Time: 78.8567 seconds
+Epoch 1727/2000,  Loss: 10.0600,  Time: 78.8939 seconds
+Epoch 1728/2000,  Loss: 12.0326,  Time: 78.9292 seconds
+Epoch 1729/2000,  Loss: 12.0636,  Time: 78.8414 seconds
+Epoch 1730/2000,  Loss: 10.3519,  Time: 78.8246 seconds
+SROCC: 0.9188812520554939, KROCC: 0.7539195182390915, PLCC: 0.9292858124080952, RMSE: 8.105135917663574
+
+Epoch 1731/2000,  Loss: 10.6382,  Time: 78.8140 seconds
+Epoch 1732/2000,  Loss: 10.9531,  Time: 78.8527 seconds
+Epoch 1733/2000,  Loss: 10.7966,  Time: 78.9172 seconds
+Epoch 1734/2000,  Loss: 10.1561,  Time: 78.8123 seconds
+Epoch 1735/2000,  Loss: 11.2472,  Time: 78.7871 seconds
+Epoch 1736/2000,  Loss: 11.3545,  Time: 78.8832 seconds
+Epoch 1737/2000,  Loss:  9.4540,  Time: 78.9056 seconds
+Epoch 1738/2000,  Loss: 11.1171,  Time: 78.9634 seconds
+Epoch 1739/2000,  Loss: 10.8526,  Time: 79.0453 seconds
+Epoch 1740/2000,  Loss: 10.6331,  Time: 78.8408 seconds
+SROCC: 0.9163733655730811, KROCC: 0.7498825591089541, PLCC: 0.9278074865419803, RMSE: 8.241519927978516
+
+Epoch 1741/2000,  Loss: 11.2339,  Time: 78.8637 seconds
+Epoch 1742/2000,  Loss: 11.1698,  Time: 78.8967 seconds
+Epoch 1743/2000,  Loss: 10.8386,  Time: 78.8483 seconds
+Epoch 1744/2000,  Loss: 10.6561,  Time: 78.9480 seconds
+Epoch 1745/2000,  Loss: 11.4252,  Time: 78.8252 seconds
+Epoch 1746/2000,  Loss: 11.5742,  Time: 78.8527 seconds
+Epoch 1747/2000,  Loss: 11.3433,  Time: 78.8941 seconds
+Epoch 1748/2000,  Loss: 10.5281,  Time: 78.8141 seconds
+Epoch 1749/2000,  Loss: 10.1964,  Time: 78.8008 seconds
+Epoch 1750/2000,  Loss: 10.8194,  Time: 78.8735 seconds
+SROCC: 0.9135420173446841, KROCC: 0.7488733193264197, PLCC: 0.9244936738303096, RMSE: 8.44363021850586
+
+Epoch 1751/2000,  Loss: 11.3337,  Time: 78.7354 seconds
+Epoch 1752/2000,  Loss: 10.0181,  Time: 78.8504 seconds
+Epoch 1753/2000,  Loss: 10.7712,  Time: 78.8089 seconds
+Epoch 1754/2000,  Loss: 10.6435,  Time: 78.8419 seconds
+Epoch 1755/2000,  Loss: 10.2989,  Time: 78.8458 seconds
+Epoch 1756/2000,  Loss: 11.4153,  Time: 78.9141 seconds
+Epoch 1757/2000,  Loss: 11.0305,  Time: 78.8899 seconds
+Epoch 1758/2000,  Loss: 10.4658,  Time: 78.8819 seconds
+Epoch 1759/2000,  Loss:  9.5302,  Time: 79.0265 seconds
+Epoch 1760/2000,  Loss: 10.7272,  Time: 78.7607 seconds
+SROCC: 0.9137449269270361, KROCC: 0.7462806171264607, PLCC: 0.9248100673599309, RMSE: 8.852893829345703
+
+Epoch 1761/2000,  Loss: 10.9373,  Time: 78.7503 seconds
+Epoch 1762/2000,  Loss: 10.0900,  Time: 78.9157 seconds
+Epoch 1763/2000,  Loss: 11.1770,  Time: 78.8769 seconds
+Epoch 1764/2000,  Loss: 11.1768,  Time: 78.7603 seconds
+Epoch 1765/2000,  Loss: 10.6939,  Time: 78.6859 seconds
+Epoch 1766/2000,  Loss: 10.4693,  Time: 78.7286 seconds
+Epoch 1767/2000,  Loss: 10.7362,  Time: 78.7642 seconds
+Epoch 1768/2000,  Loss: 11.4653,  Time: 78.9176 seconds
+Epoch 1769/2000,  Loss: 12.0296,  Time: 78.8455 seconds
+Epoch 1770/2000,  Loss: 11.4054,  Time: 78.8559 seconds
+SROCC: 0.9171579312068762, KROCC: 0.7503697783143154, PLCC: 0.9276032461102297, RMSE: 8.182969093322754
+
+Epoch 1771/2000,  Loss: 10.4479,  Time: 78.8605 seconds
+Epoch 1772/2000,  Loss:  9.3434,  Time: 78.9718 seconds
+Epoch 1773/2000,  Loss: 10.8886,  Time: 78.9306 seconds
+Epoch 1774/2000,  Loss: 10.3626,  Time: 78.7670 seconds
+Epoch 1775/2000,  Loss: 10.0142,  Time: 78.8556 seconds
+Epoch 1776/2000,  Loss: 10.2643,  Time: 78.8718 seconds
+Epoch 1777/2000,  Loss:  9.7870,  Time: 78.8662 seconds
+Epoch 1778/2000,  Loss: 11.1139,  Time: 78.8804 seconds
+Epoch 1779/2000,  Loss: 10.3900,  Time: 79.1167 seconds
+Epoch 1780/2000,  Loss: 10.0520,  Time: 78.7927 seconds
+SROCC: 0.917693579951946, KROCC: 0.7514660215263786, PLCC: 0.9280240077598746, RMSE: 8.21869945526123
+
+Epoch 1781/2000,  Loss: 10.9728,  Time: 78.8751 seconds
+Epoch 1782/2000,  Loss: 10.4999,  Time: 78.8946 seconds
+Epoch 1783/2000,  Loss:  9.7058,  Time: 78.8457 seconds
+Epoch 1784/2000,  Loss: 10.6806,  Time: 78.9276 seconds
+Epoch 1785/2000,  Loss: 10.4013,  Time: 78.8771 seconds
+Epoch 1786/2000,  Loss:  9.9827,  Time: 78.8468 seconds
+Epoch 1787/2000,  Loss: 11.1804,  Time: 78.8205 seconds
+Epoch 1788/2000,  Loss:  9.4529,  Time: 78.7654 seconds
+Epoch 1789/2000,  Loss: 10.3959,  Time: 78.8495 seconds
+Epoch 1790/2000,  Loss: 10.8665,  Time: 78.8408 seconds
+SROCC: 0.9196087968414138, KROCC: 0.7534496997196358, PLCC: 0.9304632853253247, RMSE: 8.062409400939941
+
+Epoch 1791/2000,  Loss:  9.8919,  Time: 78.9240 seconds
+Epoch 1792/2000,  Loss: 11.1484,  Time: 78.7780 seconds
+Epoch 1793/2000,  Loss: 10.6706,  Time: 78.8966 seconds
+Epoch 1794/2000,  Loss:  9.9340,  Time: 78.8412 seconds
+Epoch 1795/2000,  Loss: 11.0019,  Time: 78.7783 seconds
+Epoch 1796/2000,  Loss: 10.2799,  Time: 78.8246 seconds
+Epoch 1797/2000,  Loss:  9.9227,  Time: 78.8452 seconds
+Epoch 1798/2000,  Loss:  9.6302,  Time: 78.8408 seconds
+Epoch 1799/2000,  Loss:  9.1592,  Time: 78.7432 seconds
+Epoch 1800/2000,  Loss: 10.6663,  Time: 78.7878 seconds
+SROCC: 0.9128353603098885, KROCC: 0.7461240109533087, PLCC: 0.9242109852384872, RMSE: 8.42011547088623
+
+Epoch 1801/2000,  Loss: 11.3116,  Time: 80.5669 seconds
+Epoch 1802/2000,  Loss: 11.1642,  Time: 78.7593 seconds
+Epoch 1803/2000,  Loss: 11.7207,  Time: 78.8381 seconds
+Epoch 1804/2000,  Loss: 10.9081,  Time: 79.0240 seconds
+Epoch 1805/2000,  Loss: 10.1176,  Time: 78.9316 seconds
+Epoch 1806/2000,  Loss: 10.8645,  Time: 78.9561 seconds
+Epoch 1807/2000,  Loss:  9.7322,  Time: 79.3476 seconds
+Epoch 1808/2000,  Loss: 10.3683,  Time: 79.0780 seconds
+Epoch 1809/2000,  Loss:  9.9212,  Time: 78.9428 seconds
+Epoch 1810/2000,  Loss: 10.1104,  Time: 79.2861 seconds
+SROCC: 0.9175128059603961, KROCC: 0.7525274633666303, PLCC: 0.9280200655540276, RMSE: 8.322203636169434
+
+Epoch 1811/2000,  Loss:  9.9462,  Time: 79.2793 seconds
+Epoch 1812/2000,  Loss:  9.2274,  Time: 79.2076 seconds
+Epoch 1813/2000,  Loss:  9.8469,  Time: 79.3384 seconds
+Epoch 1814/2000,  Loss: 10.8122,  Time: 79.5186 seconds
+Epoch 1815/2000,  Loss: 12.2369,  Time: 79.0948 seconds
+Epoch 1816/2000,  Loss: 10.8160,  Time: 78.9941 seconds
+Epoch 1817/2000,  Loss: 11.2472,  Time: 78.9834 seconds
+Epoch 1818/2000,  Loss: 10.1611,  Time: 79.1427 seconds
+Epoch 1819/2000,  Loss: 10.6390,  Time: 79.0939 seconds
+Epoch 1820/2000,  Loss: 10.1183,  Time: 79.4956 seconds
+SROCC: 0.9139292816759217, KROCC: 0.7465938294727644, PLCC: 0.924219583821605, RMSE: 8.57092571258545
+
+Epoch 1821/2000,  Loss:  9.8187,  Time: 79.1572 seconds
+Epoch 1822/2000,  Loss:  9.5054,  Time: 78.9643 seconds
+Epoch 1823/2000,  Loss: 10.3380,  Time: 78.9620 seconds
+Epoch 1824/2000,  Loss: 10.6529,  Time: 79.1553 seconds
+Epoch 1825/2000,  Loss:  9.9865,  Time: 79.1795 seconds
+Epoch 1826/2000,  Loss: 10.8929,  Time: 78.9794 seconds
+Epoch 1827/2000,  Loss:  9.9362,  Time: 78.9838 seconds
+Epoch 1828/2000,  Loss: 10.4363,  Time: 79.2360 seconds
+Epoch 1829/2000,  Loss: 10.1674,  Time: 79.0416 seconds
+Epoch 1830/2000,  Loss: 10.3236,  Time: 79.0402 seconds
+SROCC: 0.9148597360441937, KROCC: 0.7479510829734141, PLCC: 0.9252291957422831, RMSE: 8.313312530517578
+
+Epoch 1831/2000,  Loss:  9.5831,  Time: 78.8672 seconds
+Epoch 1832/2000,  Loss: 10.3715,  Time: 79.0801 seconds
+Epoch 1833/2000,  Loss: 10.0332,  Time: 79.0401 seconds
+Epoch 1834/2000,  Loss:  9.8165,  Time: 79.0861 seconds
+Epoch 1835/2000,  Loss:  9.8153,  Time: 79.2922 seconds
+Epoch 1836/2000,  Loss: 10.2963,  Time: 79.1437 seconds
+Epoch 1837/2000,  Loss:  9.4019,  Time: 88.7730 seconds
+Epoch 1838/2000,  Loss: 10.3823,  Time: 79.2250 seconds
+Epoch 1839/2000,  Loss:  9.9360,  Time: 79.6099 seconds
+Epoch 1840/2000,  Loss:  8.7116,  Time: 79.2206 seconds
+SROCC: 0.9150462066951413, KROCC: 0.7468548397613508, PLCC: 0.9255020779485925, RMSE: 8.367439270019531
+
+Epoch 1841/2000,  Loss:  9.7909,  Time: 78.8954 seconds
+Epoch 1842/2000,  Loss: 11.3222,  Time: 78.9802 seconds
+Epoch 1843/2000,  Loss:  9.6487,  Time: 79.1912 seconds
+Epoch 1844/2000,  Loss:  9.7357,  Time: 78.7254 seconds
+Epoch 1845/2000,  Loss:  9.4224,  Time: 78.7900 seconds
+Epoch 1846/2000,  Loss: 12.4422,  Time: 78.6414 seconds
+Epoch 1847/2000,  Loss:  9.4899,  Time: 78.9019 seconds
+Epoch 1848/2000,  Loss:  9.5305,  Time: 79.0230 seconds
+Epoch 1849/2000,  Loss: 10.3312,  Time: 78.5624 seconds
+Epoch 1850/2000,  Loss:  8.3826,  Time: 78.9385 seconds
+SROCC: 0.9142519296134209, KROCC: 0.7457237951774761, PLCC: 0.9250810863668697, RMSE: 8.379741668701172
+
+Epoch 1851/2000,  Loss:  8.9405,  Time: 79.0465 seconds
+Epoch 1852/2000,  Loss:  9.2751,  Time: 79.0343 seconds
+Epoch 1853/2000,  Loss: 10.3907,  Time: 78.7152 seconds
+Epoch 1854/2000,  Loss: 10.5176,  Time: 78.5888 seconds
+Epoch 1855/2000,  Loss:  9.9933,  Time: 78.6948 seconds
+Epoch 1856/2000,  Loss: 10.2658,  Time: 78.9715 seconds
+Epoch 1857/2000,  Loss:  8.9354,  Time: 78.6067 seconds
+Epoch 1858/2000,  Loss: 10.5463,  Time: 78.7979 seconds
+Epoch 1859/2000,  Loss:  9.7499,  Time: 79.1254 seconds
+Epoch 1860/2000,  Loss:  9.2597,  Time: 79.0510 seconds
+SROCC: 0.9176811015551705, KROCC: 0.7514138194686614, PLCC: 0.9268142798636465, RMSE: 8.335866928100586
+
+Epoch 1861/2000,  Loss:  9.8724,  Time: 79.2348 seconds
+Epoch 1862/2000,  Loss:  9.2609,  Time: 79.1024 seconds
+Epoch 1863/2000,  Loss: 11.6987,  Time: 78.8866 seconds
+Epoch 1864/2000,  Loss:  9.7139,  Time: 78.7835 seconds
+Epoch 1865/2000,  Loss:  9.0688,  Time: 78.6776 seconds
+Epoch 1866/2000,  Loss: 10.0105,  Time: 78.7057 seconds
+Epoch 1867/2000,  Loss: 10.1856,  Time: 78.8556 seconds
+Epoch 1868/2000,  Loss: 10.9174,  Time: 79.0614 seconds
+Epoch 1869/2000,  Loss:  9.6422,  Time: 78.8364 seconds
+Epoch 1870/2000,  Loss:  9.6757,  Time: 78.7768 seconds
+SROCC: 0.9181379736388567, KROCC: 0.7510832064364519, PLCC: 0.9277485553767367, RMSE: 8.194314956665039
+
+Epoch 1871/2000,  Loss:  8.9631,  Time: 79.2500 seconds
+Epoch 1872/2000,  Loss:  9.6980,  Time: 79.1131 seconds
+Epoch 1873/2000,  Loss:  9.9821,  Time: 79.0559 seconds
+Epoch 1874/2000,  Loss:  9.1174,  Time: 79.1686 seconds
+Epoch 1875/2000,  Loss:  9.7874,  Time: 78.9619 seconds
+Epoch 1876/2000,  Loss: 10.7960,  Time: 78.9285 seconds
+Epoch 1877/2000,  Loss:  9.1336,  Time: 78.8481 seconds
+Epoch 1878/2000,  Loss:  9.3426,  Time: 79.0337 seconds
+Epoch 1879/2000,  Loss:  9.8077,  Time: 79.0867 seconds
+Epoch 1880/2000,  Loss: 10.0057,  Time: 79.1472 seconds
+SROCC: 0.9179317794692659, KROCC: 0.7507645590837981, PLCC: 0.9282832806682297, RMSE: 8.21247386932373
+
+Epoch 1881/2000,  Loss:  9.7084,  Time: 78.9598 seconds
+Epoch 1882/2000,  Loss:  9.3995,  Time: 79.3864 seconds
+Epoch 1883/2000,  Loss:  9.0621,  Time: 79.6933 seconds
+Epoch 1884/2000,  Loss:  8.8482,  Time: 79.2947 seconds
+Epoch 1885/2000,  Loss:  9.3002,  Time: 79.1600 seconds
+Epoch 1886/2000,  Loss:  9.6720,  Time: 78.9848 seconds
+Epoch 1887/2000,  Loss: 10.8467,  Time: 79.2568 seconds
+Epoch 1888/2000,  Loss:  9.4064,  Time: 79.2497 seconds
+Epoch 1889/2000,  Loss: 10.6839,  Time: 79.0391 seconds
+Epoch 1890/2000,  Loss:  8.8357,  Time: 79.0756 seconds
+SROCC: 0.9158563259153767, KROCC: 0.7496041481344617, PLCC: 0.9280882375931149, RMSE: 8.281464576721191
+
+Epoch 1891/2000,  Loss:  9.2864,  Time: 78.9986 seconds
+Epoch 1892/2000,  Loss:  8.7279,  Time: 79.1794 seconds
+Epoch 1893/2000,  Loss:  9.8194,  Time: 79.1187 seconds
+Epoch 1894/2000,  Loss:  9.1871,  Time: 79.2968 seconds
+Epoch 1895/2000,  Loss:  8.9155,  Time: 79.4340 seconds
+Epoch 1896/2000,  Loss:  9.4403,  Time: 79.2903 seconds
+Epoch 1897/2000,  Loss:  8.8592,  Time: 79.1429 seconds
+Epoch 1898/2000,  Loss:  9.8947,  Time: 79.0470 seconds
+Epoch 1899/2000,  Loss:  8.4507,  Time: 79.0161 seconds
+Epoch 1900/2000,  Loss: 10.1927,  Time: 79.0939 seconds
+SROCC: 0.9190488423495807, KROCC: 0.7536237065786936, PLCC: 0.9294209141859808, RMSE: 8.116217613220215
+
+Epoch 1901/2000,  Loss: 10.6591,  Time: 79.3636 seconds
+Epoch 1902/2000,  Loss:  9.6450,  Time: 79.1795 seconds
+Epoch 1903/2000,  Loss: 10.2978,  Time: 78.9719 seconds
+Epoch 1904/2000,  Loss:  8.9199,  Time: 78.8873 seconds
+Epoch 1905/2000,  Loss:  8.9677,  Time: 78.8674 seconds
+Epoch 1906/2000,  Loss: 10.5892,  Time: 78.8608 seconds
+Epoch 1907/2000,  Loss:  9.6580,  Time: 79.4078 seconds
+Epoch 1908/2000,  Loss: 10.1327,  Time: 79.3204 seconds
+Epoch 1909/2000,  Loss:  9.4043,  Time: 79.6274 seconds
+Epoch 1910/2000,  Loss:  8.6835,  Time: 79.5408 seconds
+SROCC: 0.9172068682237963, KROCC: 0.753066884629709, PLCC: 0.9288446493367941, RMSE: 8.13369369506836
+
+Epoch 1911/2000,  Loss:  9.0137,  Time: 79.4097 seconds
+Epoch 1912/2000,  Loss:  9.4481,  Time: 79.1569 seconds
+Epoch 1913/2000,  Loss:  9.5811,  Time: 79.4171 seconds
+Epoch 1914/2000,  Loss:  9.2534,  Time: 79.0694 seconds
+Epoch 1915/2000,  Loss: 10.4320,  Time: 79.1954 seconds
+Epoch 1916/2000,  Loss:  9.3114,  Time: 79.3696 seconds
+Epoch 1917/2000,  Loss:  9.3509,  Time: 78.9847 seconds
+Epoch 1918/2000,  Loss:  8.9986,  Time: 79.2045 seconds
+Epoch 1919/2000,  Loss:  9.2876,  Time: 79.0382 seconds
+Epoch 1920/2000,  Loss:  8.4890,  Time: 79.1495 seconds
+SROCC: 0.9193286839607497, KROCC: 0.7531016860015206, PLCC: 0.9289265446754156, RMSE: 8.286456108093262
+
+Epoch 1921/2000,  Loss:  9.5476,  Time: 79.4080 seconds
+Epoch 1922/2000,  Loss:  9.2637,  Time: 78.7253 seconds
+Epoch 1923/2000,  Loss:  9.9968,  Time: 78.6108 seconds
+Epoch 1924/2000,  Loss: 10.7553,  Time: 78.7551 seconds
+Epoch 1925/2000,  Loss: 10.3058,  Time: 79.2002 seconds
+Epoch 1926/2000,  Loss:  9.5648,  Time: 79.4861 seconds
+Epoch 1927/2000,  Loss:  9.2300,  Time: 79.3796 seconds
+Epoch 1928/2000,  Loss:  9.1966,  Time: 78.7516 seconds
+Epoch 1929/2000,  Loss:  9.4681,  Time: 78.7630 seconds
+Epoch 1930/2000,  Loss:  9.2084,  Time: 79.1917 seconds
+SROCC: 0.9180784028577276, KROCC: 0.7546677477330395, PLCC: 0.9277715678615895, RMSE: 8.229061126708984
+
+Epoch 1931/2000,  Loss:  8.6402,  Time: 78.6344 seconds
+Epoch 1932/2000,  Loss:  9.0441,  Time: 78.7197 seconds
+Epoch 1933/2000,  Loss:  8.7116,  Time: 79.3896 seconds
+Epoch 1934/2000,  Loss:  9.0463,  Time: 78.9853 seconds
+Epoch 1935/2000,  Loss: 10.1295,  Time: 79.1270 seconds
+Epoch 1936/2000,  Loss:  9.1928,  Time: 78.9091 seconds
+Epoch 1937/2000,  Loss:  9.7110,  Time: 78.7146 seconds
+Epoch 1938/2000,  Loss:  9.1532,  Time: 79.0051 seconds
+Epoch 1939/2000,  Loss:  9.4237,  Time: 79.1438 seconds
+Epoch 1940/2000,  Loss:  8.5007,  Time: 78.8980 seconds
+SROCC: 0.9161078469912547, KROCC: 0.7493083364740637, PLCC: 0.926617051308066, RMSE: 8.251372337341309
+
+Epoch 1941/2000,  Loss:  9.4648,  Time: 79.4932 seconds
+Epoch 1942/2000,  Loss:  8.7213,  Time: 79.2800 seconds
+Epoch 1943/2000,  Loss: 10.6331,  Time: 79.3253 seconds
+Epoch 1944/2000,  Loss:  9.7953,  Time: 79.1171 seconds
+Epoch 1945/2000,  Loss:  8.7420,  Time: 79.0589 seconds
+Epoch 1946/2000,  Loss:  8.7537,  Time: 79.0361 seconds
+Epoch 1947/2000,  Loss:  9.0938,  Time: 78.9431 seconds
+Epoch 1948/2000,  Loss:  8.7406,  Time: 78.9807 seconds
+Epoch 1949/2000,  Loss:  8.4896,  Time: 79.0253 seconds
+Epoch 1950/2000,  Loss:  8.8468,  Time: 79.0218 seconds
+SROCC: 0.9146875884225887, KROCC: 0.7469940452485969, PLCC: 0.9254484604744793, RMSE: 8.489145278930664
+
+Epoch 1951/2000,  Loss:  9.3929,  Time: 79.1776 seconds
+Epoch 1952/2000,  Loss:  9.0023,  Time: 78.9679 seconds
+Epoch 1953/2000,  Loss:  8.9646,  Time: 79.2606 seconds
+Epoch 1954/2000,  Loss:  9.1113,  Time: 79.6251 seconds
+Epoch 1955/2000,  Loss:  9.7143,  Time: 78.9413 seconds
+Epoch 1956/2000,  Loss:  8.9693,  Time: 79.1908 seconds
+Epoch 1957/2000,  Loss:  9.4617,  Time: 79.3570 seconds
+Epoch 1958/2000,  Loss:  9.3299,  Time: 79.0416 seconds
+Epoch 1959/2000,  Loss:  8.7632,  Time: 79.0931 seconds
+Epoch 1960/2000,  Loss:  8.8994,  Time: 79.1672 seconds
+SROCC: 0.9147519878007309, KROCC: 0.7476378706271103, PLCC: 0.9252086848404035, RMSE: 8.32607364654541
+
+Epoch 1961/2000,  Loss:  8.4263,  Time: 78.8083 seconds
+Epoch 1962/2000,  Loss:  8.4083,  Time: 78.7606 seconds
+Epoch 1963/2000,  Loss:  9.3898,  Time: 78.7457 seconds
+Epoch 1964/2000,  Loss:  9.8353,  Time: 78.7345 seconds
+Epoch 1965/2000,  Loss:  9.1532,  Time: 78.6430 seconds
+Epoch 1966/2000,  Loss:  9.6177,  Time: 78.6732 seconds
+Epoch 1967/2000,  Loss:  8.8225,  Time: 78.6247 seconds
+Epoch 1968/2000,  Loss:  9.0293,  Time: 79.1492 seconds
+Epoch 1969/2000,  Loss:  9.7970,  Time: 79.0952 seconds
+Epoch 1970/2000,  Loss:  8.3108,  Time: 78.6675 seconds
+SROCC: 0.9191534981207993, KROCC: 0.7538325148095627, PLCC: 0.9279903949340034, RMSE: 8.26053524017334
+
+Epoch 1971/2000,  Loss:  8.8410,  Time: 78.6309 seconds
+Epoch 1972/2000,  Loss:  9.0790,  Time: 78.6238 seconds
+Epoch 1973/2000,  Loss:  8.2798,  Time: 78.6702 seconds
+Epoch 1974/2000,  Loss:  9.1152,  Time: 78.6051 seconds
+Epoch 1975/2000,  Loss:  9.2607,  Time: 78.7727 seconds
+Epoch 1976/2000,  Loss: 10.1396,  Time: 78.7801 seconds
+Epoch 1977/2000,  Loss:  9.1587,  Time: 79.0761 seconds
+Epoch 1978/2000,  Loss:  8.7246,  Time: 78.9319 seconds
+Epoch 1979/2000,  Loss:  8.9542,  Time: 78.9485 seconds
+Epoch 1980/2000,  Loss:  9.3149,  Time: 78.7646 seconds
+SROCC: 0.9149477358684117, KROCC: 0.7496215488203675, PLCC: 0.9269508443305718, RMSE: 8.261929512023926
+
+Epoch 1981/2000,  Loss:  9.8296,  Time: 78.6550 seconds
+Epoch 1982/2000,  Loss:  8.5160,  Time: 79.0367 seconds
+Epoch 1983/2000,  Loss:  8.1190,  Time: 78.9792 seconds
+Epoch 1984/2000,  Loss:  8.8504,  Time: 78.8541 seconds
+Epoch 1985/2000,  Loss:  7.9979,  Time: 78.6066 seconds
+Epoch 1986/2000,  Loss:  8.7830,  Time: 78.6804 seconds
+Epoch 1987/2000,  Loss:  8.7169,  Time: 78.7263 seconds
+Epoch 1988/2000,  Loss:  8.6365,  Time: 78.7036 seconds
+Epoch 1989/2000,  Loss:  8.1707,  Time: 78.5791 seconds
+Epoch 1990/2000,  Loss:  9.7177,  Time: 78.7914 seconds
+SROCC: 0.9175955974103076, KROCC: 0.7512050112377922, PLCC: 0.9292150210761074, RMSE: 8.165115356445312
+
+Epoch 1991/2000,  Loss:  9.0341,  Time: 78.8443 seconds
+Epoch 1992/2000,  Loss:  8.7560,  Time: 78.8647 seconds
+Epoch 1993/2000,  Loss:  9.4731,  Time: 78.7176 seconds
+Epoch 1994/2000,  Loss:  8.9769,  Time: 78.6945 seconds
+Epoch 1995/2000,  Loss:  9.5421,  Time: 78.8547 seconds
+Epoch 1996/2000,  Loss:  9.4472,  Time: 79.1844 seconds
+Epoch 1997/2000,  Loss:  9.1302,  Time: 78.6747 seconds
+Epoch 1998/2000,  Loss:  8.7126,  Time: 78.7894 seconds
+Epoch 1999/2000,  Loss:  8.9019,  Time: 78.6644 seconds
+Epoch 2000/2000,  Loss:  9.3138,  Time: 78.8797 seconds
+SROCC: 0.919862813596647, KROCC: 0.7557987923169143, PLCC: 0.9299349252049736, RMSE: 8.223154067993164
+
